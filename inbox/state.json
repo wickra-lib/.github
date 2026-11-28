@@ -1,17 +1,7 @@
 {
-  "scanned_at": "2026-11-28T14:01:42Z",
+  "scanned_at": "2026-11-28T22:45:05Z",
   "repos": 77,
-  "dependabot": [
-    {
-      "repo": "wickra-playground",
-      "number": 47,
-      "title": "deps(npm): bump minimatch, eslint, @typescript-eslint/parser, @typescript-eslint/utils and typescript-eslint",
-      "url": "https://github.com/wickra-lib/wickra-playground/pull/47",
-      "created": "2026-11-27T10:10:37Z",
-      "failing": [],
-      "checks": 9
-    }
-  ],
+  "dependabot": [],
   "waiting": 0,
   "people": [],
   "alerts": [
@@ -32,24 +22,6 @@
       "url": "https://github.com/wickra-lib/wickra-exchange/security/code-scanning/113",
       "created": "2026-11-27T02:44:10Z",
       "title": "Scorecard: Pinned-Dependencies"
-    },
-    {
-      "repo": "wickra-playground",
-      "kind": "Dependabot",
-      "severity": "medium",
-      "number": 22,
-      "url": "https://github.com/wickra-lib/wickra-playground/security/dependabot/22",
-      "created": "2026-11-26T06:29:40Z",
-      "title": "minimatch in package-lock.json: minimatch has potential denial of service via globparts amplification"
-    },
-    {
-      "repo": "wickra-proof",
-      "kind": "code scanning",
-      "severity": "medium",
-      "number": 8,
-      "url": "https://github.com/wickra-lib/wickra-proof/security/code-scanning/8",
-      "created": "2026-07-10T21:26:43Z",
-      "title": "Scorecard: SAST"
     },
     {
       "repo": "wickra-exchange",
