@@ -1,23 +1,23 @@
 {
-  "scanned_at": "2026-11-28T22:54:44Z",
+  "scanned_at": "2026-11-29T03:52:40Z",
   "org": "wickra-lib",
   "token": "GITHUB_TOKEN",
   "skipped": [],
   "logs_readable": true,
   "summary": {
     "repositories": 77,
-    "green": 75,
-    "running": 2,
+    "green": 76,
+    "running": 1,
     "red": []
   },
   "mains": [
     {
       "repo": ".github",
       "branch": "main",
-      "sha": "041948c5",
-      "full_sha": "041948c5d2a0fa9b0113071463f0aae8a2c5e055",
-      "subject": "chore: refresh inbox",
-      "committed_at": "2026-11-28T22:45:07Z",
+      "sha": "0dee8c35",
+      "full_sha": "0dee8c350d1bcc06596239b907522f905125a2a9",
+      "subject": "chore: refresh version snapshot",
+      "committed_at": "2026-11-29T03:21:19Z",
       "passed": [],
       "failed": [],
       "running": [
@@ -34,6 +34,8 @@
       "subject": "chore: sync the indicator counts and the released version (2.2.1)",
       "committed_at": "2026-11-27T22:57:25Z",
       "passed": [
+        "Pull the counts and the released version",
+        "refresh",
         "Pull the counts and the released version",
         "refresh",
         "Pull the counts and the released version",
@@ -235,6 +237,7 @@
         "Pull the released engine versions",
         "Pull the released engine versions",
         "Pull the released engine versions",
+        "Pull the released engine versions",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -250,6 +253,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-27T22:55:46Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -362,15 +367,11 @@
     {
       "repo": "wickra-benchmark-site",
       "branch": "main",
-      "sha": "6f57f071",
-      "full_sha": "6f57f0712dc64566578095a296f90271d0513ff3",
+      "sha": "75ad5a56",
+      "full_sha": "75ad5a568eb1d0bda27483a4dd247cc24e836c38",
       "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-11-28T02:42:21Z",
+      "committed_at": "2026-11-29T01:17:55Z",
       "passed": [
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
         "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
@@ -525,6 +526,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:53:20Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -678,6 +681,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:53:34Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -832,6 +837,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:52:36Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -847,6 +854,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-27T23:33:11Z",
       "passed": [
+        "refresh",
+        "Pull the counts and the released version",
         "refresh",
         "Pull the counts and the released version",
         "refresh",
@@ -914,6 +923,8 @@
       "subject": "chore: sync the released version to 0.1.4 and the indicator counts",
       "committed_at": "2026-11-27T22:54:33Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -1031,6 +1042,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-27T23:25:54Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -1191,6 +1204,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:53:46Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -1345,6 +1360,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:52:40Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -1464,11 +1481,12 @@
     {
       "repo": "wickra-gym-site",
       "branch": "main",
-      "sha": "6808f440",
-      "full_sha": "6808f440b53805e16a85138a2bb8e0592b0ee18c",
-      "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
-      "committed_at": "2026-11-28T21:53:38Z",
+      "sha": "9883eeed",
+      "full_sha": "9883eeedf3ad184aacd5a015bf36bd2413b552b2",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-11-29T00:39:27Z",
       "passed": [
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -1583,6 +1601,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -1613,6 +1633,8 @@
       "subject": "chore: follow the released engine versions and the indicator count",
       "committed_at": "2026-11-27T22:54:49Z",
       "passed": [
+        "Pull the released engine versions and the indicator count",
+        "refresh",
         "Pull the released engine versions and the indicator count",
         "refresh",
         "Pull the released engine versions and the indicator count",
@@ -1690,6 +1712,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -1705,6 +1729,8 @@
       "subject": "deps(npm): bump minimatch, eslint, @typescript-eslint/parser, @typescrip",
       "committed_at": "2026-11-28T21:22:37Z",
       "passed": [
+        "Build and prove the wheel",
+        "Pull the released engine versions",
         "Cloudflare Pages",
         "Audit workflows",
         "Scorecard analysis",
@@ -1727,6 +1753,8 @@
       "subject": "deps(actions): bump the github-actions group with 2 updates (#15)",
       "committed_at": "2026-11-01T17:00:43Z",
       "passed": [
+        "Pull the indicator counts",
+        "refresh",
         "Pull the indicator counts",
         "refresh",
         "Pull the indicator counts",
@@ -2025,15 +2053,11 @@
     {
       "repo": "wickra-proof-site",
       "branch": "main",
-      "sha": "1fc7974e",
-      "full_sha": "1fc7974e27da735977247e3c3aabf5310cad8772",
+      "sha": "f7246991",
+      "full_sha": "f72469919404351a7ad7f1490bbcb248f2457344",
       "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-11-28T01:58:52Z",
+      "committed_at": "2026-11-29T00:37:34Z",
       "passed": [
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
         "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
@@ -2186,6 +2210,8 @@
       "committed_at": "2026-11-28T21:53:24Z",
       "passed": [
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -2295,6 +2321,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-28T01:58:52Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -2453,6 +2481,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:52:15Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -2463,75 +2493,75 @@
     {
       "repo": "wickra-strategy-ci",
       "branch": "main",
-      "sha": "0ada2361",
-      "full_sha": "0ada23612b67df881926342bd742b57f95ee77ff",
-      "subject": "ci: move the @vN major tag with a token that may cross workflow changes ",
-      "committed_at": "2026-11-28T21:49:45Z",
+      "sha": "533ca051",
+      "full_sha": "533ca051faea8a829c0303527d8f04c37dfaeb70",
+      "subject": "ci: run the release on a full version tag only, not on the @v0 major tag",
+      "committed_at": "2026-11-29T00:06:03Z",
       "passed": [
         "ci-ok",
-        "Python 3.13 on ubuntu-latest",
-        "Python 3.12 on windows-latest",
-        "Node 24 on ubuntu-latest",
+        "action passes on the golden corpus",
         "Node 22 on ubuntu-latest",
-        "Python 3.9 on windows-latest",
-        "Python 3.11 on ubuntu-latest",
-        "C ABI on macos-latest",
-        "R on windows-latest",
-        "C ABI on ubuntu-latest",
-        "Node 22 on macos-latest",
-        "R on ubuntu-latest",
-        "R on macos-latest",
-        "C# on macos-latest",
-        "C ABI on windows-latest",
-        "Test (windows-latest, --no-default-features)",
-        "Go on macos-latest",
-        "Go on ubuntu-latest",
-        "Public API (cargo-semver-checks)",
-        "Java on macos-latest",
-        "Test (macos-latest, --all-features)",
-        "Node 22 on windows-latest",
-        "Node 24 on macos-latest",
-        "C# on ubuntu-latest",
-        "MSRV workspace (1.86)",
-        "WASM",
-        "Python 3.9 on macos-latest",
         "Java on ubuntu-latest",
-        "Test (macos-latest, --no-default-features)",
-        "Node 24 on windows-latest",
-        "Go on windows-latest",
+        "action fails on a broken test",
+        "WASM",
+        "Node 24 on macos-latest",
+        "R on ubuntu-latest",
+        "C ABI on macos-latest",
+        "Go on ubuntu-latest",
+        "Node 22 on windows-latest",
         "Java on windows-latest",
-        "Test (windows-latest, --all-features)",
-        "Test (ubuntu-latest, --no-default-features)",
-        "Binding surface parity",
+        "External links (non-blocking)",
+        "C# on macos-latest",
+        "Node 22 on macos-latest",
         "Examples build",
+        "Java on macos-latest",
+        "R on windows-latest",
+        "R on macos-latest",
+        "C ABI on ubuntu-latest",
+        "Node 24 on windows-latest",
+        "Node 24 on ubuntu-latest",
+        "C ABI on windows-latest",
+        "Public API (cargo-semver-checks)",
+        "C# on windows-latest",
         "Fuzz (smoke)",
+        "Go on windows-latest",
+        "Python 3.13 on windows-latest",
+        "Python 3.13 on ubuntu-latest",
+        "Python 3.11 on windows-latest",
+        "Python 3.9 on windows-latest",
+        "C# on ubuntu-latest",
+        "Test (windows-latest, --no-default-features)",
+        "Test (macos-latest, --no-default-features)",
+        "Python 3.9 on ubuntu-24.04",
+        "Python 3.12 on macos-latest",
+        "Test (ubuntu-latest, --no-default-features)",
+        "Python 3.9 on macos-latest",
+        "Python 3.12 on ubuntu-latest",
+        "Python 3.11 on ubuntu-latest",
+        "Test (windows-latest, --all-features)",
+        "Binding surface parity",
+        "Python 3.11 on macos-latest",
         "Python wheel (musllinux_1_2 smoke)",
+        "MSRV node (1.88)",
+        "MSRV workspace (1.86)",
+        "Python 3.12 on windows-latest",
+        "Python 3.13 on macos-latest",
         "Format & Clippy",
+        "Coverage",
+        "Go on macos-latest",
         "Test (ubuntu-latest, --all-features)",
         "Python wheel (auto smoke)",
-        "External links (non-blocking)",
-        "Python 3.11 on windows-latest",
-        "Python 3.13 on macos-latest",
-        "MSRV node (1.88)",
+        "Test (macos-latest, --all-features)",
         "Supply-chain (cargo-deny + osv-scanner)",
-        "Python 3.12 on macos-latest",
-        "Python 3.12 on ubuntu-latest",
-        "C# on windows-latest",
-        "Python 3.11 on macos-latest",
-        "Python 3.13 on windows-latest",
-        "Python 3.9 on ubuntu-24.04",
-        "Coverage",
-        "Analyze (java-kotlin)",
-        "Analyze (javascript-typescript)",
-        "Analyze (csharp)",
-        "Analyze (python)",
-        "action passes on the golden corpus",
-        "Audit workflows",
-        "Scorecard analysis",
         "Analyze (rust)",
-        "action fails on a broken test",
-        "metadata audit",
+        "Analyze (python)",
+        "Analyze (javascript-typescript)",
+        "Analyze (java-kotlin)",
         "Lint workflows",
+        "Scorecard analysis",
+        "Analyze (csharp)",
+        "metadata audit",
+        "Audit workflows",
         "status: codecov/patch"
       ],
       "failed": [],
@@ -2560,6 +2590,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-28T01:57:11Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -2678,6 +2710,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-27T22:55:37Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -2840,6 +2874,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-28T22:45:35Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -2994,6 +3030,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:52:37Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -3149,6 +3187,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:52:38Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -3304,6 +3344,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T19:08:08Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -3319,22 +3361,61 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#118)",
       "committed_at": "2026-11-28T22:37:07Z",
       "passed": [
+        "Attest the jar's build provenance",
+        "Publish the GitHub Release",
+        "Attest build provenance",
+        "Attach assets to the draft GitHub Release",
+        "Publish to PyPI",
+        "Publish to npm",
+        "Mirror the Go module to wickra-zk-go",
+        "Publish to Maven Central",
+        "Publish to crates.io",
+        "Publish to NuGet",
+        "Nothing publishes before this",
+        "Build wheels (x86_64/2_28 on ubuntu-latest)",
+        "CLI binary (x86_64-unknown-linux-gnu)",
+        "Build wheels (aarch64/2_28 on ubuntu-24.04-arm)",
+        "Build wheels (aarch64/musllinux_1_2 on ubuntu-latest)",
+        "CLI binary (aarch64-apple-darwin)",
+        "Build wheels (x86_64/auto on macos-latest)",
+        "Build wheels (x86_64/musllinux_1_2 on ubuntu-latest)",
+        "C ABI library (aarch64-unknown-linux-gnu)",
+        "Build wheels (aarch64/auto on macos-latest)",
+        "CLI binary (x86_64-apple-darwin)",
+        "C ABI library (x86_64-apple-darwin)",
+        "C ABI library (aarch64-apple-darwin)",
+        "CLI binary (aarch64-unknown-linux-gnu)",
+        "C ABI library (x86_64-unknown-linux-gnu)",
+        "Node build (aarch64-apple-darwin)",
+        "Node build (aarch64-unknown-linux-gnu)",
+        "Node build (x86_64-unknown-linux-gnu)",
+        "Node build (x86_64-apple-darwin)",
+        "Build Python sdist",
+        "Guest ELF + image id",
+        "Refuse to publish from anything but a tag",
+        "ci-ok",
         "CodSpeed Performance Analysis",
         "update-pip-graph",
         "C ABI on ubuntu-latest",
         "Python 3.9 on macos-latest",
         "Node 24 on macos-latest",
         "Python 3.13 on macos-latest",
+        "Python wheel (x86_64 2_28 smoke)",
         "Python 3.12 on macos-latest",
+        "Python wheel (aarch64 2_28 smoke)",
+        "Python wheel (x86_64 musllinux_1_2 smoke)",
         "Public API (cargo-semver-checks)",
         "C# on ubuntu-latest",
+        "Examples",
         "C# on macos-latest",
+        "C ABI on macos-latest",
         "Golden hash chain (dev-mode)",
         "Repository checks",
         "Python 3.9 on ubuntu-24.04",
         "WASM",
         "R on ubuntu-latest",
         "External links (non-blocking)",
+        "Go on macos-latest",
         "Java on ubuntu-latest",
         "cargo-deny",
         "Node 24 on ubuntu-latest",
@@ -3342,12 +3423,14 @@
         "Java on macos-latest",
         "CLI roundtrip (dev-mode)",
         "Test (ubuntu-latest)",
+        "Fuzz (smoke)",
         "Instruction counts",
         "Test (macos-latest)",
         "Go on ubuntu-latest",
         "Node 22 on macos-latest",
         "Format",
         "Python 3.11 on macos-latest",
+        "Python wheel (aarch64 musllinux_1_2 smoke)",
         "R on macos-latest",
         "Python 3.11 on ubuntu-latest",
         "Binding surface parity",
@@ -3369,29 +3452,21 @@
         "Analyze (go)",
         "Lint workflows",
         "metadata audit",
-        "status: codecov/patch"
+        "status: codecov/patch",
+        "status: r-universe/wickra-lib/wickrazk/deploy"
       ],
       "failed": [],
-      "running": [
-        "Python wheel (x86_64 2_28 smoke)",
-        "Python wheel (aarch64 2_28 smoke)",
-        "Python wheel (x86_64 musllinux_1_2 smoke)",
-        "Examples",
-        "C ABI on macos-latest",
-        "Go on macos-latest",
-        "Fuzz (smoke)",
-        "Python wheel (aarch64 musllinux_1_2 smoke)"
-      ],
+      "running": [],
       "skipped": [],
       "links": []
     },
     {
       "repo": "wickra-zk-go",
       "branch": "main",
-      "sha": "cc6498cb",
-      "full_sha": "cc6498cbbfd012fe07dfa565b6da960727dd911f",
-      "subject": "Release v0.2.2",
-      "committed_at": "2026-11-27T04:29:04Z",
+      "sha": "a820c24b",
+      "full_sha": "a820c24b6481bb97c10661b90f63a70c7b3afc19",
+      "subject": "Release v0.2.3",
+      "committed_at": "2026-11-29T00:53:37Z",
       "passed": [],
       "failed": [],
       "running": [],
@@ -3401,18 +3476,11 @@
     {
       "repo": "wickra-zk-site",
       "branch": "main",
-      "sha": "644ec716",
-      "full_sha": "644ec716dfea00e93f8a03ee522eb5817c872603",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-11-27T22:01:56Z",
+      "sha": "e49d1639",
+      "full_sha": "e49d1639ed71d43f0f5ee572e6e334f49891f4a9",
+      "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
+      "committed_at": "2026-11-29T03:15:37Z",
       "passed": [
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -3440,16 +3508,16 @@
     {
       "kind": "actions",
       "repo": ".github",
-      "id": 46198895335,
+      "id": 46222218698,
       "attempt": 1,
       "name": "Refresh main status",
       "title": "Refresh main status",
       "event": "schedule",
       "branch": "main",
-      "sha": "041948c5",
+      "sha": "0dee8c35",
       "status": "in_progress",
-      "started_at": "2026-11-28T22:53:31Z",
-      "url": "https://github.com/wickra-lib/.github/actions/runs/46198895335",
+      "started_at": "2026-11-29T03:51:21Z",
+      "url": "https://github.com/wickra-lib/.github/actions/runs/46222218698",
       "stranded": false
     },
     {
@@ -3799,21 +3867,6 @@
     },
     {
       "kind": "actions",
-      "repo": "wickra-zk",
-      "id": 46197564558,
-      "attempt": 1,
-      "name": "CI",
-      "title": "release: bump 0.2.2 -> 0.2.3 (#118)",
-      "event": "push",
-      "branch": "main",
-      "sha": "0d725600",
-      "status": "in_progress",
-      "started_at": "2026-11-28T22:37:11Z",
-      "url": "https://github.com/wickra-lib/wickra-zk/actions/runs/46197564558",
-      "stranded": false
-    },
-    {
-      "kind": "actions",
       "repo": "wickra-zk-site",
       "id": 37655509922,
       "attempt": 1,
@@ -3843,7 +3896,8 @@
         "wickra-terminal",
         "wickra-timemachine",
         "wickra-verify",
-        "wickra-xray"
+        "wickra-xray",
+        "wickra-zk"
       ],
       "hits": [
         {
@@ -3943,6 +3997,15 @@
           "message": "A new Trusted Publisher for the currently running publishing workflow can be created by accessing the following link(s) while logged-in as an owner of the package(s):",
           "job": "Publish to PyPI",
           "url": "https://github.com/wickra-lib/wickra-xray/actions/runs/46153791066/job/141015285449",
+          "path": null
+        },
+        {
+          "repo": "wickra-zk",
+          "source": "main",
+          "ref": "0d725600",
+          "message": "A new Trusted Publisher for the currently running publishing workflow can be created by accessing the following link(s) while logged-in as an owner of the package(s):",
+          "job": "Publish to PyPI",
+          "url": "https://github.com/wickra-lib/wickra-zk/actions/runs/46203560137/job/141176598779",
           "path": null
         }
       ]
@@ -3960,7 +4023,8 @@
         "wickra-terminal",
         "wickra-timemachine",
         "wickra-verify",
-        "wickra-xray"
+        "wickra-xray",
+        "wickra-zk"
       ],
       "hits": [
         {
@@ -4061,14 +4125,22 @@
           "job": "Publish to PyPI",
           "url": "https://github.com/wickra-lib/wickra-xray/actions/runs/46153791066/job/141015285449",
           "path": null
+        },
+        {
+          "repo": "wickra-zk",
+          "source": "main",
+          "ref": "0d725600",
+          "message": "Trusted Publishers allows publishing packages to PyPI from automated environments like GitHub Actions without needing to use username/password combinations or API tokens to authenticate with PyPI. Read more: https://docs.pypi.org/trusted-publishers",
+          "job": "Publish to PyPI",
+          "url": "https://github.com/wickra-lib/wickra-zk/actions/runs/46203560137/job/141176598779",
+          "path": null
         }
       ]
     },
     {
       "message": "Back off 16.208 seconds before retry.",
       "repos": [
-        "wickra-pico",
-        "wickra-strategy-ci"
+        "wickra-pico"
       ],
       "hits": [
         {
@@ -4078,32 +4150,6 @@
           "message": "Back off 16.208 seconds before retry.",
           "job": "rp2040 (thumbv6m)",
           "url": "https://github.com/wickra-lib/wickra-pico/actions/runs/45861448150/job/140053234748",
-          "path": null
-        },
-        {
-          "repo": "wickra-strategy-ci",
-          "source": "main",
-          "ref": "0ada2361",
-          "message": "Back off 17.757 seconds before retry.",
-          "job": "Java on ubuntu-latest",
-          "url": "https://github.com/wickra-lib/wickra-strategy-ci/actions/runs/46193558404/job/141129582125",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "Failed to download action 'https://codeload.github.com/actions/setup-java/tar.gz/b843ebf9b913146b38da2eaa7aeddf76074ae1ad'. Error: Name or service not known (codeload.github.com:443)",
-      "repos": [
-        "wickra-strategy-ci"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-strategy-ci",
-          "source": "main",
-          "ref": "0ada2361",
-          "message": "Failed to download action 'https://codeload.github.com/actions/setup-java/tar.gz/b843ebf9b913146b38da2eaa7aeddf76074ae1ad'. Error: Name or service not known (codeload.github.com:443)",
-          "job": "Java on ubuntu-latest",
-          "url": "https://github.com/wickra-lib/wickra-strategy-ci/actions/runs/46193558404/job/141129582125",
           "path": null
         }
       ]
