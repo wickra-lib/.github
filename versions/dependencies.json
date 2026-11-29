@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-11-28T21:54:23Z",
+  "scanned_at": "2026-11-29T03:18:53Z",
   "owner": "wickra-lib",
   "stats": {
     "cargo": {
@@ -76361,7 +76361,7 @@
         "name": "blake3",
         "version": "1.8.7",
         "requiredBy": [
-          "wickra-proof-core 0.2.2"
+          "wickra-proof-core 0.2.3"
         ]
       },
       {
@@ -76650,7 +76650,7 @@
         "requiredBy": [
           "codspeed-criterion-compat 5.0.3",
           "codspeed-criterion-compat-walltime 5.0.3",
-          "wickra-zk 0.2.2"
+          "wickra-zk 0.2.3"
         ]
       },
       {
@@ -76705,7 +76705,7 @@
         "name": "codspeed-criterion-compat",
         "version": "5.0.3",
         "requiredBy": [
-          "wickra-zk-bench 0.2.2"
+          "wickra-zk-bench 0.2.3"
         ]
       },
       {
@@ -78506,7 +78506,7 @@
         "name": "napi",
         "version": "3.16.3",
         "requiredBy": [
-          "wickra-zk-node 0.2.2"
+          "wickra-zk-node 0.2.3"
         ]
       },
       {
@@ -78516,7 +78516,7 @@
         "version": "2.7.0",
         "requiredBy": [
           "napi 3.16.3",
-          "wickra-zk-node 0.2.2"
+          "wickra-zk-node 0.2.3"
         ]
       },
       {
@@ -78525,7 +78525,7 @@
         "name": "napi-derive",
         "version": "3.7.2",
         "requiredBy": [
-          "wickra-zk-node 0.2.2"
+          "wickra-zk-node 0.2.3"
         ]
       },
       {
@@ -79125,7 +79125,7 @@
         "version": "1.12.0",
         "requiredBy": [
           "ruint 1.21.1",
-          "wickra-zk-host 0.2.2"
+          "wickra-zk-host 0.2.3"
         ]
       },
       {
@@ -79161,7 +79161,7 @@
         "name": "pyo3",
         "version": "0.30.1",
         "requiredBy": [
-          "wickra-zk-python 0.2.2"
+          "wickra-zk-python 0.2.3"
         ]
       },
       {
@@ -79464,7 +79464,7 @@
           "risc0-circuit-rv32im 4.1.0",
           "risc0-zkp 3.0.6",
           "risc0-zkvm 3.1.0",
-          "wickra-core 2.2.0"
+          "wickra-core 2.2.1"
         ]
       },
       {
@@ -79753,7 +79753,7 @@
         "name": "risc0-zkvm",
         "version": "3.1.0",
         "requiredBy": [
-          "wickra-zk-host 0.2.2"
+          "wickra-zk-host 0.2.3"
         ]
       },
       {
@@ -79966,7 +79966,7 @@
         "version": "1.2.3",
         "requiredBy": [
           "serde_with 3.25.0",
-          "wickra-backtest-core 0.2.2"
+          "wickra-backtest-core 0.2.3"
         ]
       },
       {
@@ -80046,9 +80046,9 @@
           "toml_edit 0.22.27",
           "typetag 0.2.23",
           "url 2.5.9",
-          "wickra-backtest-core 0.2.2",
-          "wickra-proof-core 0.2.2",
-          "wickra-zk-host 0.2.2"
+          "wickra-backtest-core 0.2.3",
+          "wickra-proof-core 0.2.3",
+          "wickra-zk-host 0.2.3"
         ]
       },
       {
@@ -80110,13 +80110,13 @@
           "schemars 1.2.3",
           "serde_with 3.25.0",
           "tinytemplate 1.2.1",
-          "wickra-backtest-core 0.2.2",
-          "wickra-backtest-data 0.2.2",
-          "wickra-proof-core 0.2.2",
-          "wickra-zk 0.2.2",
-          "wickra-zk-bench 0.2.2",
-          "wickra-zk-example 0.2.2",
-          "wickra-zk-host 0.2.2"
+          "wickra-backtest-core 0.2.3",
+          "wickra-backtest-data 0.2.3",
+          "wickra-proof-core 0.2.3",
+          "wickra-zk 0.2.3",
+          "wickra-zk-bench 0.2.3",
+          "wickra-zk-example 0.2.3",
+          "wickra-zk-host 0.2.3"
         ]
       },
       {
@@ -80519,10 +80519,10 @@
           "quinn-proto 0.11.19",
           "redox_users 0.5.3",
           "rzup 0.5.2",
-          "wickra-backtest-core 0.2.2",
-          "wickra-core 2.2.0",
-          "wickra-proof-core 0.2.2",
-          "wickra-zk-host 0.2.2"
+          "wickra-backtest-core 0.2.3",
+          "wickra-core 2.2.1",
+          "wickra-proof-core 0.2.3",
+          "wickra-zk-host 0.2.3"
         ]
       },
       {
@@ -80641,7 +80641,7 @@
         "name": "toml",
         "version": "1.2.3+spec-1.1.0",
         "requiredBy": [
-          "wickra-proof-core 0.2.2"
+          "wickra-proof-core 0.2.3"
         ]
       },
       {
