@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-11-30T03:37:10Z",
+  "scanned_at": "2026-11-30T15:55:00Z",
   "org": "wickra-lib",
   "token": "GITHUB_TOKEN",
   "skipped": [],
@@ -14,11 +14,12 @@
     {
       "repo": ".github",
       "branch": "main",
-      "sha": "ce3171f8",
-      "full_sha": "ce3171f86ebe6e9ff2f0b39f3a7ca628f2af038b",
+      "sha": "623b2602",
+      "full_sha": "623b26021aef81fde5cb0181d94d1cfdf567d02f",
       "subject": "chore: refresh social badge snapshots",
-      "committed_at": "2026-11-30T02:54:40Z",
+      "committed_at": "2026-11-30T14:18:08Z",
       "passed": [
+        "Audit workflows",
         "refresh"
       ],
       "failed": [],
@@ -36,6 +37,9 @@
       "subject": "chore: sync the indicator counts and the released version (2.2.1)",
       "committed_at": "2026-11-27T22:57:25Z",
       "passed": [
+        "Audit workflows",
+        "Pull the counts and the released version",
+        "refresh",
         "Pull the counts and the released version",
         "refresh",
         "Pull the counts and the released version",
@@ -65,6 +69,9 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#520)",
       "committed_at": "2026-11-27T18:19:59Z",
       "passed": [
+        "Audit workflows",
+        "Cross-library benchmark report",
+        "Rust cross-library benchmark report",
         "Analyze (go)",
         "Analyze (csharp)",
         "Analyze (c-cpp)",
@@ -155,6 +162,9 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-simd 2.2.1) (#189)",
       "committed_at": "2026-11-27T21:07:52Z",
       "passed": [
+        "Audit workflows",
+        "Criterion benchmark",
+        "Cross-library benchmark report",
         "Follow family releases",
         "Analyze (rust)",
         "Analyze (javascript-typescript)",
@@ -268,6 +278,7 @@
         "Pull the released engine versions",
         "Pull the released engine versions",
         "Pull the released engine versions",
+        "Pull the released engine versions",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -283,6 +294,9 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-27T22:55:46Z",
       "passed": [
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -312,6 +326,8 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#114)",
       "committed_at": "2026-11-27T18:39:36Z",
       "passed": [
+        "Audit workflows",
+        "Criterion benchmark",
         "Follow family releases",
         "Analyze (c-cpp)",
         "Analyze (rust)",
@@ -417,6 +433,9 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-29T01:17:55Z",
       "passed": [
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -439,6 +458,8 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#104)",
       "committed_at": "2026-11-27T19:33:30Z",
       "passed": [
+        "Audit workflows",
+        "Criterion benchmark",
         "Follow family releases",
         "Analyze (rust)",
         "Analyze (csharp)",
@@ -584,6 +605,9 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:53:20Z",
       "passed": [
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -607,6 +631,8 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#175)",
       "committed_at": "2026-11-27T20:02:45Z",
       "passed": [
+        "Audit workflows",
+        "Criterion benchmark",
         "Follow family releases",
         "Analyze (python)",
         "Analyze (javascript-typescript)",
@@ -752,6 +778,9 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:53:34Z",
       "passed": [
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -775,6 +804,8 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#120)",
       "committed_at": "2026-11-27T20:03:11Z",
       "passed": [
+        "Audit workflows",
+        "Criterion benchmark",
         "Follow family releases",
         "Analyze (rust)",
         "Analyze (csharp)",
@@ -921,6 +952,9 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:52:36Z",
       "passed": [
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -944,6 +978,9 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-27T23:33:11Z",
       "passed": [
+        "refresh",
+        "Audit workflows",
+        "Pull the counts and the released version",
         "refresh",
         "Pull the counts and the released version",
         "refresh",
@@ -973,6 +1010,8 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-simd 2.2.1) (#58)",
       "committed_at": "2026-11-27T20:03:04Z",
       "passed": [
+        "Audit workflows",
+        "Criterion benchmark",
         "Follow family releases",
         "Analyze (c-cpp)",
         "Analyze (rust)",
@@ -1023,6 +1062,9 @@
       "subject": "chore: sync the released version to 0.1.4 and the indicator counts",
       "committed_at": "2026-11-27T22:54:33Z",
       "passed": [
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -1052,6 +1094,9 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-simd 2.2.1) (#295)",
       "committed_at": "2026-11-27T20:08:07Z",
       "passed": [
+        "Audit workflows",
+        "Live integration (ubuntu-latest)",
+        "Criterion benchmark",
         "Follow family releases",
         "Live integration (ubuntu-latest)",
         "Analyze (javascript-typescript)",
@@ -1158,6 +1203,9 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-27T23:25:54Z",
       "passed": [
+        "Audit workflows",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -1187,6 +1235,8 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#124)",
       "committed_at": "2026-11-27T20:03:10Z",
       "passed": [
+        "Audit workflows",
+        "Criterion benchmark",
         "Follow family releases",
         "Analyze (csharp)",
         "Analyze (python)",
@@ -1333,6 +1383,9 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:53:46Z",
       "passed": [
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -1356,6 +1409,8 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#122)",
       "committed_at": "2026-11-27T20:03:09Z",
       "passed": [
+        "Audit workflows",
+        "Criterion benchmark",
         "Follow family releases",
         "Analyze (python)",
         "Analyze (javascript-typescript)",
@@ -1502,6 +1557,9 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:52:40Z",
       "passed": [
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -1540,6 +1598,8 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#118)",
       "committed_at": "2026-11-27T18:35:03Z",
       "passed": [
+        "Audit workflows",
+        "Criterion benchmark",
         "Follow family releases",
         "Analyze (javascript-typescript)",
         "Analyze (rust)",
@@ -1641,6 +1701,9 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-29T00:39:27Z",
       "passed": [
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -1663,6 +1726,8 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#130)",
       "committed_at": "2026-11-28T14:17:32Z",
       "passed": [
+        "Audit workflows",
+        "Criterion benchmark",
         "Follow family releases",
         "Analyze (java-kotlin)",
         "Analyze (python)",
@@ -1763,6 +1828,9 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-27T23:25:53Z",
       "passed": [
+        "Audit workflows",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -1821,6 +1889,8 @@
         "refresh",
         "Pull the released engine versions and the indicator count",
         "refresh",
+        "Pull the released engine versions and the indicator count",
+        "refresh",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -1836,6 +1906,8 @@
       "subject": "release: bump 0.1.3 -> 0.1.4 (#51)",
       "committed_at": "2026-11-26T16:43:52Z",
       "passed": [
+        "Audit workflows",
+        "Criterion benchmark",
         "Follow family releases",
         "Analyze (rust)",
         "Criterion benchmark",
@@ -1888,6 +1960,9 @@
       "subject": "chore: sync the released version to 0.1.4 and the indicator counts",
       "committed_at": "2026-11-27T22:54:38Z",
       "passed": [
+        "Audit workflows",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -1918,6 +1993,9 @@
       "subject": "deps(npm): bump minimatch, eslint, @typescript-eslint/parser, @typescrip",
       "committed_at": "2026-11-28T21:22:37Z",
       "passed": [
+        "Audit workflows",
+        "Pull the released engine versions",
+        "Build and prove the wheel",
         "Pull the released engine versions",
         "Build and prove the wheel",
         "Pull the released engine versions",
@@ -1949,6 +2027,9 @@
       "subject": "deps(actions): bump the github-actions group with 2 updates (#15)",
       "committed_at": "2026-11-01T17:00:43Z",
       "passed": [
+        "Audit workflows",
+        "Pull the indicator counts",
+        "refresh",
         "Pull the indicator counts",
         "refresh",
         "Pull the indicator counts",
@@ -2164,6 +2245,8 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#147)",
       "committed_at": "2026-11-28T14:17:26Z",
       "passed": [
+        "Audit workflows",
+        "Criterion benchmark",
         "Follow family releases",
         "Analyze (java-kotlin)",
         "Analyze (rust)",
@@ -2269,6 +2352,9 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-29T00:37:34Z",
       "passed": [
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -2291,6 +2377,8 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-exchange 0.2.3, wickr",
       "committed_at": "2026-11-27T19:56:26Z",
       "passed": [
+        "Audit workflows",
+        "Criterion benchmark",
         "Follow family releases",
         "Analyze (java-kotlin)",
         "Analyze (python)",
@@ -2433,6 +2521,9 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:53:24Z",
       "passed": [
+        "Audit workflows",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -2457,6 +2548,8 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#243)",
       "committed_at": "2026-11-27T18:58:34Z",
       "passed": [
+        "Audit workflows",
+        "Criterion benchmark",
         "Follow family releases",
         "Analyze (javascript-typescript)",
         "Analyze (python)",
@@ -2558,6 +2651,9 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-28T01:58:52Z",
       "passed": [
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -2586,6 +2682,8 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#173)",
       "committed_at": "2026-11-27T19:55:28Z",
       "passed": [
+        "Audit workflows",
+        "Criterion benchmark",
         "Follow family releases",
         "Analyze (java-kotlin)",
         "Analyze (python)",
@@ -2731,6 +2829,9 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:52:15Z",
       "passed": [
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -2754,6 +2855,8 @@
       "subject": "ci: run the release on a full version tag only, not on the @v0 major tag",
       "committed_at": "2026-11-29T00:06:03Z",
       "passed": [
+        "Audit workflows",
+        "Criterion benchmark",
         "Follow family releases",
         "Analyze (rust)",
         "Analyze (java-kotlin)",
@@ -2853,6 +2956,9 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-28T01:57:11Z",
       "passed": [
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -2881,6 +2987,8 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-data 2.2.1, wickra-si",
       "committed_at": "2026-11-27T20:05:02Z",
       "passed": [
+        "Audit workflows",
+        "Criterion benchmark",
         "Follow family releases",
         "Analyze (c-cpp)",
         "Analyze (rust)",
@@ -2988,6 +3096,9 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-27T22:55:37Z",
       "passed": [
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -3017,6 +3128,10 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#183)",
       "committed_at": "2026-11-28T14:55:10Z",
       "passed": [
+        "Audit workflows",
+        "Live integration (ubuntu-latest)",
+        "Per-binding throughput",
+        "Criterion benchmark",
         "Follow family releases",
         "Live integration (ubuntu-latest)",
         "Analyze (go)",
@@ -3169,6 +3284,9 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-28T22:45:35Z",
       "passed": [
+        "Audit workflows",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -3192,6 +3310,8 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#122)",
       "committed_at": "2026-11-27T19:58:54Z",
       "passed": [
+        "Audit workflows",
+        "Criterion benchmark",
         "Follow family releases",
         "Analyze (csharp)",
         "Analyze (rust)",
@@ -3338,6 +3458,9 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:52:37Z",
       "passed": [
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -3361,6 +3484,8 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#148)",
       "committed_at": "2026-11-27T19:30:25Z",
       "passed": [
+        "Audit workflows",
+        "Criterion benchmark",
         "Follow family releases",
         "Analyze (rust)",
         "Analyze (csharp)",
@@ -3510,6 +3635,9 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:52:38Z",
       "passed": [
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -3533,6 +3661,8 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#208)",
       "committed_at": "2026-11-27T20:07:54Z",
       "passed": [
+        "Audit workflows",
+        "Criterion benchmark",
         "Follow family releases",
         "Analyze (rust)",
         "Analyze (csharp)",
@@ -3680,6 +3810,9 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T19:08:08Z",
       "passed": [
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -3703,6 +3836,8 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#118)",
       "committed_at": "2026-11-28T22:37:07Z",
       "passed": [
+        "Audit workflows",
+        "Real prove/verify roundtrip",
         "Follow family releases",
         "Criterion (exec vs prod)",
         "Real prove/verify roundtrip",
@@ -3833,6 +3968,9 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-29T03:15:37Z",
       "passed": [
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -3866,16 +4004,16 @@
     {
       "kind": "actions",
       "repo": ".github",
-      "id": 46348056327,
+      "id": 46455486342,
       "attempt": 1,
       "name": "Refresh main status",
       "title": "Refresh main status",
       "event": "schedule",
       "branch": "main",
-      "sha": "ce3171f8",
+      "sha": "623b2602",
       "status": "in_progress",
-      "started_at": "2026-11-30T03:35:51Z",
-      "url": "https://github.com/wickra-lib/.github/actions/runs/46348056327",
+      "started_at": "2026-11-30T15:53:23Z",
+      "url": "https://github.com/wickra-lib/.github/actions/runs/46455486342",
       "stranded": false
     },
     {
