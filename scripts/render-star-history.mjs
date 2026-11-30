@@ -40,7 +40,8 @@ console.log(`render-star-history: using ${tokenSource}`)
 
 // The org-wide aggregate lives beside the per-repo directories under the org
 // name, which is not a repo, so it cannot collide with one.
-const ORG_DIR = 'profile/badges/wickra-lib'
+const ORG = 'wickra-lib'
+const ORG_DIR = `profile/badges/${ORG}`
 const ORG_LABEL = 'wickra-lib · all repositories'
 
 const W = 800, H = 400
@@ -83,6 +84,26 @@ async function stargazerDates(repo) {
     if (batch.length < 100) break
   }
   return dates.filter((t) => Number.isFinite(t)).sort((a, b) => a - b)
+}
+
+// Every public, non-fork repository of the org with its current star count.
+async function orgRepos() {
+  const repos = []
+  for (let page = 1; page <= 10; page++) {
+    const res = await fetch(`https://api.github.com/orgs/${ORG}/repos?type=public&per_page=100&page=${page}`, {
+      headers: {
+        accept: 'application/vnd.github+json',
+        authorization: `Bearer ${token}`,
+        'user-agent': 'wickra-lib-badges',
+      },
+    })
+    if (!res.ok) throw new Error(`HTTP ${res.status} listing the ${ORG} repositories`)
+    const batch = await res.json()
+    if (!Array.isArray(batch)) throw new Error('unexpected repository list payload')
+    repos.push(...batch)
+    if (batch.length < 100) break
+  }
+  return repos.filter((r) => !r.fork).map((r) => ({ repo: r.full_name, stars: r.stargazers_count }))
 }
 
 // Round a count axis up to a readable maximum and pick a tick step for it.
@@ -245,6 +266,30 @@ for (const { repo, dir } of targets) {
   }
 }
 
+// The org total counts every public repository, not only the products charted
+// above: sites, live demos and Go mirrors carry stars too, and a product-only
+// sum read 160 when the org held 165. Their stars join the org curve; they get
+// no chart of their own, and a repository without stars costs no request. The
+// listed counts give the total the curve must reach.
+let expected = 0
+try {
+  const charted = new Set(targets.map((t) => t.repo))
+  for (const { repo, stars } of await orgRepos()) {
+    expected += stars
+    if (charted.has(repo) || stars === 0) continue
+    try {
+      everyStar.push(...(await stargazerDates(repo)))
+      covered++
+    } catch (err) {
+      failures++
+      console.warn(`render-star-history: ${repo} failed (${err.message}); its stars are missing from the org total`)
+    }
+  }
+} catch (err) {
+  failures++
+  console.warn(`render-star-history: ${err.message}; the org total cannot be checked`)
+}
+
 // The org-wide curve: every repo's stars on one timeline, merged in the order
 // they were actually given rather than concatenated per repo, so the shape is
 // the org's real growth. Written only when every repo was readable -- a partial
@@ -256,6 +301,12 @@ if (failures === 0 && everyStar.length) {
   const merged = everyStar.slice().sort((a, b) => a - b)
   writeFileSync(resolve(orgDir, 'star-history.svg'), render(ORG_LABEL, merged, now))
   console.log(`render-star-history: ${ORG_DIR}/star-history ok (${merged.length} stars across ${covered} repos)`)
+  // The stargazer lists and the listed counts come from two endpoints a few
+  // seconds apart; a difference means a star landed in between or a repository
+  // was missed, and either way the run should say so.
+  if (merged.length !== expected) {
+    console.log(`::warning title=Star total mismatch::the stargazer lists hold ${merged.length} stars, the repository list counts ${expected}`)
+  }
   try {
     const badge = `https://img.shields.io/badge/total%20stars-${merged.length}-ffd866?style=for-the-badge&logo=github&logoColor=white`
     const res = await fetch(badge, { redirect: 'follow' })
@@ -274,5 +325,5 @@ console.log(`render-star-history: ${covered} ok, ${failures} failure(s)`)
 // The job stays green so the other badges still commit, but a chart that kept
 // its old snapshot is stale, and that should show on the run, not only in its log.
 if (failures) {
-  console.log(`::warning title=Star history stale::${failures} of ${targets.length} repositories unreadable; their charts and the org total kept the previous snapshot`)
+  console.log(`::warning title=Star history stale::${failures} repository read(s) failed; the affected charts and the org total kept the previous snapshot`)
 }

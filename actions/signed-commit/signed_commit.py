@@ -52,6 +52,7 @@ class ApiError(Exception):
     def __init__(self, status, body):
         super().__init__(f"HTTP {status}: {body[:500]}")
         self.status = status
+        self.body = body
 
 
 def api(method, path, body=None):
@@ -180,6 +181,26 @@ def move_branch(head, commit):
         api("PATCH", f"/repos/{REPO}/git/refs/heads/{BRANCH}", {"sha": commit, "force": False})
 
 
+# Right after POST git/trees, the commit request can reach a replica the new
+# tree has not reached yet and come back 422 "Tree SHA does not exist" (Refresh
+# inbox, run 44637863033). The tree does exist -- its sha came back -- so the
+# same request is repeated after a short wait; any other 422 is an answer.
+TREE_LAG_TRIES = 5
+
+
+def create_commit(tree, parents):
+    for attempt in range(TREE_LAG_TRIES):
+        try:
+            return api("POST", f"/repos/{REPO}/git/commits",
+                       {"message": MESSAGE, "tree": tree, "parents": parents})["sha"]
+        except ApiError as err:
+            if err.status == 422 and "Tree SHA does not exist" in err.body and attempt < TREE_LAG_TRIES - 1:
+                time.sleep(3 * (attempt + 1))
+                continue
+            raise
+    raise RuntimeError("unreachable")
+
+
 def working_changes():
     """(written, deleted) paths under PATHS relative to the checked-out HEAD."""
     raw = subprocess.run(
@@ -235,8 +256,7 @@ def _commit_entries(entries, deleted):
         if tree == base:
             print("the branch already holds these contents; no commit")
             return head, False
-        commit = api("POST", f"/repos/{REPO}/git/commits",
-                     {"message": MESSAGE, "tree": tree, "parents": [head]})["sha"]
+        commit = create_commit(tree, [head])
         try:
             move_branch(head, commit)
             return commit, True
@@ -269,8 +289,7 @@ def commit_tree():
             print(f"{REPO}@{BRANCH} already holds this tree; no commit")
             return head, False
         parents = [head] if head else []
-        commit = api("POST", f"/repos/{REPO}/git/commits",
-                     {"message": MESSAGE, "tree": tree, "parents": parents})["sha"]
+        commit = create_commit(tree, parents)
         move_branch(head, commit)
         return commit, True
     finally:
