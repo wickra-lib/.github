@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-11-29T21:53:27Z",
+  "scanned_at": "2026-11-30T03:37:10Z",
   "org": "wickra-lib",
   "token": "GITHUB_TOKEN",
   "skipped": [],
@@ -14,10 +14,10 @@
     {
       "repo": ".github",
       "branch": "main",
-      "sha": "a41a5b4b",
-      "full_sha": "a41a5b4be89ab0e3915459c692ae5fad38b49e4a",
+      "sha": "ce3171f8",
+      "full_sha": "ce3171f86ebe6e9ff2f0b39f3a7ca628f2af038b",
       "subject": "chore: refresh social badge snapshots",
-      "committed_at": "2026-11-29T20:49:21Z",
+      "committed_at": "2026-11-30T02:54:40Z",
       "passed": [
         "refresh"
       ],
@@ -36,6 +36,8 @@
       "subject": "chore: sync the indicator counts and the released version (2.2.1)",
       "committed_at": "2026-11-27T22:57:25Z",
       "passed": [
+        "Pull the counts and the released version",
+        "refresh",
         "Pull the counts and the released version",
         "refresh",
         "Pull the counts and the released version",
@@ -265,6 +267,7 @@
         "Pull the released engine versions",
         "Pull the released engine versions",
         "Pull the released engine versions",
+        "Pull the released engine versions",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -280,6 +283,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-27T22:55:46Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -412,6 +417,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-29T01:17:55Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -583,6 +590,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -743,6 +752,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:53:34Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -916,6 +927,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -931,6 +944,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-27T23:33:11Z",
       "passed": [
+        "refresh",
+        "Pull the counts and the released version",
         "refresh",
         "Pull the counts and the released version",
         "refresh",
@@ -1008,6 +1023,8 @@
       "subject": "chore: sync the released version to 0.1.4 and the indicator counts",
       "committed_at": "2026-11-27T22:54:33Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -1141,6 +1158,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-27T23:25:54Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -1320,6 +1339,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -1487,6 +1508,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -1623,6 +1646,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -1750,6 +1775,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -1780,6 +1807,8 @@
       "subject": "chore: follow the released engine versions and the indicator count",
       "committed_at": "2026-11-27T22:54:49Z",
       "passed": [
+        "Pull the released engine versions and the indicator count",
+        "refresh",
         "Pull the released engine versions and the indicator count",
         "refresh",
         "Pull the released engine versions and the indicator count",
@@ -1872,6 +1901,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -1887,6 +1918,8 @@
       "subject": "deps(npm): bump minimatch, eslint, @typescript-eslint/parser, @typescrip",
       "committed_at": "2026-11-28T21:22:37Z",
       "passed": [
+        "Pull the released engine versions",
+        "Build and prove the wheel",
         "Pull the released engine versions",
         "Build and prove the wheel",
         "Analyze (javascript-typescript)",
@@ -1916,6 +1949,8 @@
       "subject": "deps(actions): bump the github-actions group with 2 updates (#15)",
       "committed_at": "2026-11-01T17:00:43Z",
       "passed": [
+        "Pull the indicator counts",
+        "refresh",
         "Pull the indicator counts",
         "refresh",
         "Pull the indicator counts",
@@ -2239,6 +2274,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -2403,6 +2440,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -2519,6 +2558,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-28T01:58:52Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -2696,6 +2737,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -2810,6 +2853,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-28T01:57:11Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -2943,6 +2988,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-27T22:55:37Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -3128,6 +3175,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -3289,6 +3338,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:52:37Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -3465,6 +3516,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -3633,6 +3686,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -3782,6 +3837,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -3809,16 +3866,16 @@
     {
       "kind": "actions",
       "repo": ".github",
-      "id": 46314547820,
+      "id": 46348056327,
       "attempt": 1,
       "name": "Refresh main status",
       "title": "Refresh main status",
       "event": "schedule",
       "branch": "main",
-      "sha": "a41a5b4b",
+      "sha": "ce3171f8",
       "status": "in_progress",
-      "started_at": "2026-11-29T21:52:17Z",
-      "url": "https://github.com/wickra-lib/.github/actions/runs/46314547820",
+      "started_at": "2026-11-30T03:35:51Z",
+      "url": "https://github.com/wickra-lib/.github/actions/runs/46348056327",
       "stranded": false
     },
     {
