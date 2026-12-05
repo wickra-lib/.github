@@ -1,24 +1,26 @@
 {
-  "scanned_at": "2026-12-05T14:37:01Z",
+  "scanned_at": "2026-12-05T22:26:05Z",
   "org": "wickra-lib",
   "token": "GITHUB_TOKEN",
   "skipped": [],
   "logs_readable": true,
   "summary": {
     "repositories": 77,
-    "green": 75,
-    "running": 2,
+    "green": 76,
+    "running": 1,
     "red": []
   },
   "mains": [
     {
       "repo": ".github",
       "branch": "main",
-      "sha": "58c7b64c",
-      "full_sha": "58c7b64cf5cb6d62f63a7ec98e9da65c67dffd39",
-      "subject": "chore: refresh inbox",
-      "committed_at": "2026-12-05T14:12:22Z",
-      "passed": [],
+      "sha": "cb953857",
+      "full_sha": "cb953857d811c58d45d647b6834fcaadd39a165f",
+      "subject": "chore: refresh social badge snapshots",
+      "committed_at": "2026-12-05T19:28:34Z",
+      "passed": [
+        "refresh"
+      ],
       "failed": [],
       "running": [
         "refresh"
@@ -34,6 +36,8 @@
       "subject": "chore: sync the indicator counts and the released version (2.2.1)",
       "committed_at": "2026-11-27T22:57:25Z",
       "passed": [
+        "Pull the counts and the released version",
+        "refresh",
         "Pull the counts and the released version",
         "refresh",
         "Pull the counts and the released version",
@@ -209,6 +213,7 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-simd 2.2.1) (#189)",
       "committed_at": "2026-11-27T21:07:52Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Cross-library benchmark report",
         "Follow family releases",
@@ -346,6 +351,7 @@
         "Pull the released engine versions",
         "Pull the released engine versions",
         "Pull the released engine versions",
+        "Pull the released engine versions",
         "Dependabot",
         "Dependabot",
         "Pull the released engine versions",
@@ -374,6 +380,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-27T22:55:46Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -428,6 +436,7 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#114)",
       "committed_at": "2026-11-27T18:39:36Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -569,6 +578,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -606,6 +617,7 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#104)",
       "committed_at": "2026-11-27T19:33:30Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -775,6 +787,8 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -821,6 +835,7 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#175)",
       "committed_at": "2026-11-27T20:02:45Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -1002,6 +1017,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -1036,6 +1053,7 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#120)",
       "committed_at": "2026-11-27T20:03:11Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -1219,6 +1237,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -1253,6 +1273,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-27T23:33:11Z",
       "passed": [
+        "refresh",
+        "Pull the counts and the released version",
         "refresh",
         "Pull the counts and the released version",
         "refresh",
@@ -1312,6 +1334,7 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-simd 2.2.1) (#58)",
       "committed_at": "2026-11-27T20:03:04Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -1393,6 +1416,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -1434,6 +1459,7 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-simd 2.2.1) (#295)",
       "committed_at": "2026-11-27T20:08:07Z",
       "passed": [
+        "Follow family releases",
         "Live integration (ubuntu-latest)",
         "Criterion benchmark",
         "Follow family releases",
@@ -1581,6 +1607,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -1626,6 +1654,7 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#124)",
       "committed_at": "2026-11-27T20:03:10Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -1808,6 +1837,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -1842,6 +1873,7 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#122)",
       "committed_at": "2026-11-27T20:03:09Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -2013,6 +2045,8 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -2078,6 +2112,7 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#118)",
       "committed_at": "2026-11-27T18:35:03Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -2216,6 +2251,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -2255,6 +2292,7 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#130)",
       "committed_at": "2026-11-28T14:17:32Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -2393,6 +2431,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -2450,6 +2490,8 @@
       "passed": [
         "refresh",
         "Pull the released engine versions and the indicator count",
+        "refresh",
+        "Pull the released engine versions and the indicator count",
         "Pull the released engine versions and the indicator count",
         "refresh",
         "Pull the released engine versions and the indicator count",
@@ -2498,6 +2540,7 @@
       "subject": "release: bump 0.1.3 -> 0.1.4 (#51)",
       "committed_at": "2026-11-26T16:43:52Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -2581,6 +2624,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -2622,6 +2667,8 @@
       "subject": "deps(npm): bump minimatch, eslint, @typescript-eslint/parser, @typescrip",
       "committed_at": "2026-11-28T21:22:37Z",
       "passed": [
+        "Build and prove the wheel",
+        "Pull the released engine versions",
         "Build and prove the wheel",
         "Pull the released engine versions",
         "Build and prove the wheel",
@@ -2680,6 +2727,8 @@
       "passed": [
         "refresh",
         "Pull the indicator counts",
+        "refresh",
+        "Pull the indicator counts",
         "Pull the indicator counts",
         "refresh",
         "Pull the indicator counts",
@@ -2704,6 +2753,7 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#147)",
       "committed_at": "2026-11-28T14:17:26Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -2845,6 +2895,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -2881,6 +2933,7 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-exchange 0.2.3, wickr",
       "committed_at": "2026-11-27T19:56:26Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -3060,6 +3113,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -3094,6 +3149,7 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#243)",
       "committed_at": "2026-11-27T18:58:34Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -3231,6 +3287,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -3271,6 +3329,7 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#173)",
       "committed_at": "2026-11-27T19:55:28Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -3452,6 +3511,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -3486,6 +3547,7 @@
       "subject": "ci: run the release on a full version tag only, not on the @v0 major tag",
       "committed_at": "2026-11-29T00:06:03Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -3621,6 +3683,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -3660,6 +3724,7 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-data 2.2.1, wickra-si",
       "committed_at": "2026-11-27T20:05:02Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -3791,6 +3856,8 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -3843,6 +3910,7 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#183)",
       "committed_at": "2026-11-28T14:55:10Z",
       "passed": [
+        "Follow family releases",
         "Live integration (ubuntu-latest)",
         "Per-binding throughput",
         "Criterion benchmark",
@@ -4044,6 +4112,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -4079,6 +4149,7 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#122)",
       "committed_at": "2026-11-27T19:58:54Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -4262,6 +4333,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -4300,6 +4373,7 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#148)",
       "committed_at": "2026-11-27T19:30:25Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -4485,6 +4559,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -4519,6 +4595,7 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#208)",
       "committed_at": "2026-11-27T20:07:54Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -4703,6 +4780,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -4737,6 +4816,8 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#118)",
       "committed_at": "2026-11-28T22:37:07Z",
       "passed": [
+        "Follow family releases",
+        "Criterion (exec vs prod)",
         "Real prove/verify roundtrip",
         "Follow family releases",
         "Criterion (exec vs prod)",
@@ -4869,9 +4950,7 @@
         "status: r-universe/wickra-lib/wickrazk/deploy"
       ],
       "failed": [],
-      "running": [
-        "Criterion (exec vs prod)"
-      ],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -4896,6 +4975,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-29T03:15:37Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -4954,16 +5035,16 @@
     {
       "kind": "actions",
       "repo": ".github",
-      "id": 47531380391,
+      "id": 47576757316,
       "attempt": 1,
       "name": "Refresh main status",
       "title": "Refresh main status",
       "event": "schedule",
       "branch": "main",
-      "sha": "58c7b64c",
+      "sha": "cb953857",
       "status": "in_progress",
-      "started_at": "2026-12-05T14:35:21Z",
-      "url": "https://github.com/wickra-lib/.github/actions/runs/47531380391",
+      "started_at": "2026-12-05T22:24:55Z",
+      "url": "https://github.com/wickra-lib/.github/actions/runs/47576757316",
       "stranded": false
     },
     {
@@ -5310,21 +5391,6 @@
       "started_at": "2026-10-07T16:57:05Z",
       "url": "https://github.com/wickra-lib/wickra-xray-site/actions/runs/37655533341",
       "stranded": true
-    },
-    {
-      "kind": "actions",
-      "repo": "wickra-zk",
-      "id": 47527786387,
-      "attempt": 1,
-      "name": "Bench (nightly)",
-      "title": "Bench (nightly)",
-      "event": "schedule",
-      "branch": "main",
-      "sha": "0d725600",
-      "status": "in_progress",
-      "started_at": "2026-12-05T13:57:22Z",
-      "url": "https://github.com/wickra-lib/wickra-zk/actions/runs/47527786387",
-      "stranded": false
     },
     {
       "kind": "actions",
