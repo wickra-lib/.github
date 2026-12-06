@@ -1,27 +1,26 @@
 {
-  "scanned_at": "2026-12-06T12:20:36Z",
+  "scanned_at": "2026-12-06T20:46:57Z",
   "org": "wickra-lib",
   "token": "GITHUB_TOKEN",
   "skipped": [],
   "logs_readable": true,
   "summary": {
     "repositories": 77,
-    "green": 71,
-    "running": 6,
-    "red": []
+    "green": 75,
+    "running": 1,
+    "red": [
+      "wickra-zk"
+    ]
   },
   "mains": [
     {
       "repo": ".github",
       "branch": "main",
-      "sha": "7d827698",
-      "full_sha": "7d8276983ad8fedaf317ff9b23a4382758a4a9b2",
-      "subject": "chore: refresh social badge snapshots",
-      "committed_at": "2026-12-06T09:24:39Z",
-      "passed": [
-        "refresh",
-        "refresh"
-      ],
+      "sha": "868660ff",
+      "full_sha": "868660ff4719d1554884e832420c16592ae680b1",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-06T19:20:26Z",
+      "passed": [],
       "failed": [],
       "running": [
         "refresh"
@@ -37,6 +36,8 @@
       "subject": "chore: sync the indicator counts and the released version (2.2.1)",
       "committed_at": "2026-11-27T22:57:25Z",
       "passed": [
+        "Pull the counts and the released version",
+        "refresh",
         "Pull the counts and the released version",
         "refresh",
         "Pull the counts and the released version",
@@ -105,6 +106,13 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#520)",
       "committed_at": "2026-11-27T18:19:59Z",
       "passed": [
+        "Analyze (csharp)",
+        "Analyze (go)",
+        "Analyze (javascript-typescript)",
+        "Analyze (c-cpp)",
+        "Analyze (java-kotlin)",
+        "Analyze (rust)",
+        "Analyze (python)",
         "Rust cross-library benchmark report",
         "Cross-library benchmark report",
         "Rust cross-library benchmark report",
@@ -220,6 +228,14 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-simd 2.2.1) (#189)",
       "committed_at": "2026-11-27T21:07:52Z",
       "passed": [
+        "Follow family releases",
+        "Analyze (go)",
+        "Analyze (c-cpp)",
+        "Analyze (csharp)",
+        "Analyze (javascript-typescript)",
+        "Analyze (java-kotlin)",
+        "Analyze (python)",
+        "Analyze (rust)",
         "Criterion benchmark",
         "Cross-library benchmark report",
         "Follow family releases",
@@ -363,6 +379,7 @@
         "Pull the released engine versions",
         "Pull the released engine versions",
         "Pull the released engine versions",
+        "Pull the released engine versions",
         "Dependabot",
         "Dependabot",
         "Pull the released engine versions",
@@ -391,6 +408,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-27T22:55:46Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -451,12 +470,14 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#114)",
       "committed_at": "2026-11-27T18:39:36Z",
       "passed": [
+        "Follow family releases",
         "Analyze (python)",
         "Analyze (go)",
         "Analyze (csharp)",
         "Analyze (javascript-typescript)",
         "Analyze (java-kotlin)",
         "Analyze (c-cpp)",
+        "Analyze (rust)",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -561,9 +582,7 @@
         "status: codecov/patch"
       ],
       "failed": [],
-      "running": [
-        "Analyze (rust)"
-      ],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -588,6 +607,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-29T01:17:55Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -645,6 +666,12 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#104)",
       "committed_at": "2026-11-27T19:33:30Z",
       "passed": [
+        "Follow family releases",
+        "Analyze (python)",
+        "Analyze (java-kotlin)",
+        "Analyze (javascript-typescript)",
+        "Analyze (rust)",
+        "Analyze (csharp)",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -789,13 +816,7 @@
         "status: r-universe/wickra-lib/wickracompile/deploy"
       ],
       "failed": [],
-      "running": [
-        "Analyze (python)",
-        "Analyze (java-kotlin)",
-        "Analyze (javascript-typescript)",
-        "Analyze (rust)",
-        "Analyze (csharp)"
-      ],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -820,6 +841,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:53:20Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -874,6 +897,12 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#175)",
       "committed_at": "2026-11-27T20:02:45Z",
       "passed": [
+        "Follow family releases",
+        "Analyze (python)",
+        "Analyze (java-kotlin)",
+        "Analyze (javascript-typescript)",
+        "Analyze (csharp)",
+        "Analyze (rust)",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -1047,6 +1076,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -1097,8 +1128,12 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#120)",
       "committed_at": "2026-11-27T20:03:11Z",
       "passed": [
+        "Follow family releases",
+        "Analyze (csharp)",
+        "Analyze (javascript-typescript)",
         "Analyze (java-kotlin)",
         "Analyze (python)",
+        "Analyze (rust)",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -1245,11 +1280,7 @@
         "status: r-universe/wickra-lib/wickradarwin/deploy"
       ],
       "failed": [],
-      "running": [
-        "Analyze (csharp)",
-        "Analyze (javascript-typescript)",
-        "Analyze (rust)"
-      ],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -1274,6 +1305,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:52:36Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -1348,6 +1381,8 @@
         "refresh",
         "Pull the counts and the released version",
         "refresh",
+        "Pull the counts and the released version",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the counts and the released version",
@@ -1392,6 +1427,9 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-simd 2.2.1) (#58)",
       "committed_at": "2026-11-27T20:03:04Z",
       "passed": [
+        "Follow family releases",
+        "Analyze (c-cpp)",
+        "Analyze (rust)",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -1481,6 +1519,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -1522,6 +1562,15 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-simd 2.2.1) (#295)",
       "committed_at": "2026-11-27T20:08:07Z",
       "passed": [
+        "Follow family releases",
+        "Live integration (ubuntu-latest)",
+        "Analyze (rust)",
+        "Analyze (csharp)",
+        "Analyze (java-kotlin)",
+        "Analyze (go)",
+        "Analyze (javascript-typescript)",
+        "Analyze (c-cpp)",
+        "Analyze (python)",
         "Criterion benchmark",
         "Follow family releases",
         "Live integration (ubuntu-latest)",
@@ -1677,6 +1726,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -1722,10 +1773,12 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#124)",
       "committed_at": "2026-11-27T20:03:10Z",
       "passed": [
+        "Follow family releases",
         "Analyze (java-kotlin)",
         "Analyze (javascript-typescript)",
         "Analyze (csharp)",
         "Analyze (python)",
+        "Analyze (rust)",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -1871,9 +1924,7 @@
         "status: r-universe/wickra-lib/wickrafeaturestore/deploy"
       ],
       "failed": [],
-      "running": [
-        "Analyze (rust)"
-      ],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -1898,6 +1949,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:53:46Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -1952,6 +2005,12 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#122)",
       "committed_at": "2026-11-27T20:03:09Z",
       "passed": [
+        "Follow family releases",
+        "Analyze (rust)",
+        "Analyze (python)",
+        "Analyze (java-kotlin)",
+        "Analyze (javascript-typescript)",
+        "Analyze (csharp)",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -2131,6 +2190,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -2196,6 +2257,12 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#118)",
       "committed_at": "2026-11-27T18:35:03Z",
       "passed": [
+        "Follow family releases",
+        "Analyze (python)",
+        "Analyze (csharp)",
+        "Analyze (rust)",
+        "Analyze (javascript-typescript)",
+        "Analyze (java-kotlin)",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -2342,6 +2409,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -2381,6 +2450,12 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#130)",
       "committed_at": "2026-11-28T14:17:32Z",
       "passed": [
+        "Follow family releases",
+        "Analyze (java-kotlin)",
+        "Analyze (python)",
+        "Analyze (csharp)",
+        "Analyze (rust)",
+        "Analyze (javascript-typescript)",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -2526,6 +2601,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -2589,6 +2666,8 @@
         "Pull the released engine versions and the indicator count",
         "refresh",
         "Pull the released engine versions and the indicator count",
+        "refresh",
+        "Pull the released engine versions and the indicator count",
         "Pull the released engine versions and the indicator count",
         "refresh",
         "Pull the released engine versions and the indicator count",
@@ -2637,6 +2716,8 @@
       "subject": "release: bump 0.1.3 -> 0.1.4 (#51)",
       "committed_at": "2026-11-26T16:43:52Z",
       "passed": [
+        "Follow family releases",
+        "Analyze (rust)",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -2728,6 +2809,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -2769,6 +2852,9 @@
       "subject": "deps(npm): bump minimatch, eslint, @typescript-eslint/parser, @typescrip",
       "committed_at": "2026-11-28T21:22:37Z",
       "passed": [
+        "Build and prove the wheel",
+        "Pull the released engine versions",
+        "Analyze (javascript-typescript)",
         "Build and prove the wheel",
         "Pull the released engine versions",
         "Build and prove the wheel",
@@ -2839,6 +2925,8 @@
         "Pull the indicator counts",
         "refresh",
         "Pull the indicator counts",
+        "refresh",
+        "Pull the indicator counts",
         "Pull the indicator counts",
         "refresh",
         "Pull the indicator counts",
@@ -2863,6 +2951,14 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#147)",
       "committed_at": "2026-11-28T14:17:26Z",
       "passed": [
+        "Follow family releases",
+        "Analyze (csharp)",
+        "Analyze (javascript-typescript)",
+        "Analyze (rust)",
+        "Analyze (python)",
+        "Analyze (go)",
+        "Analyze (c-cpp)",
+        "Analyze (java-kotlin)",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -3012,6 +3108,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -3048,6 +3146,12 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-exchange 0.2.3, wickr",
       "committed_at": "2026-11-27T19:56:26Z",
       "passed": [
+        "Follow family releases",
+        "Analyze (rust)",
+        "Analyze (python)",
+        "Analyze (java-kotlin)",
+        "Analyze (javascript-typescript)",
+        "Analyze (csharp)",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -3235,6 +3339,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -3269,6 +3375,12 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#243)",
       "committed_at": "2026-11-27T18:58:34Z",
       "passed": [
+        "Follow family releases",
+        "Analyze (rust)",
+        "Analyze (csharp)",
+        "Analyze (java-kotlin)",
+        "Analyze (python)",
+        "Analyze (javascript-typescript)",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -3414,6 +3526,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -3454,6 +3568,12 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#173)",
       "committed_at": "2026-11-27T19:55:28Z",
       "passed": [
+        "Follow family releases",
+        "Analyze (python)",
+        "Analyze (rust)",
+        "Analyze (java-kotlin)",
+        "Analyze (javascript-typescript)",
+        "Analyze (csharp)",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -3643,6 +3763,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -3677,6 +3799,12 @@
       "subject": "ci: run the release on a full version tag only, not on the @v0 major tag",
       "committed_at": "2026-11-29T00:06:03Z",
       "passed": [
+        "Follow family releases",
+        "Analyze (rust)",
+        "Analyze (java-kotlin)",
+        "Analyze (python)",
+        "Analyze (csharp)",
+        "Analyze (javascript-typescript)",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -3820,6 +3948,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -3859,6 +3989,14 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-data 2.2.1, wickra-si",
       "committed_at": "2026-11-27T20:05:02Z",
       "passed": [
+        "Follow family releases",
+        "Analyze (go)",
+        "Analyze (python)",
+        "Analyze (rust)",
+        "Analyze (javascript-typescript)",
+        "Analyze (c-cpp)",
+        "Analyze (csharp)",
+        "Analyze (java-kotlin)",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -3998,6 +4136,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -4050,6 +4190,15 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#183)",
       "committed_at": "2026-11-28T14:55:10Z",
       "passed": [
+        "Follow family releases",
+        "Live integration (ubuntu-latest)",
+        "Analyze (javascript-typescript)",
+        "Analyze (rust)",
+        "Analyze (go)",
+        "Analyze (java-kotlin)",
+        "Analyze (python)",
+        "Analyze (csharp)",
+        "Analyze (c-cpp)",
         "Per-binding throughput",
         "Criterion benchmark",
         "Follow family releases",
@@ -4260,6 +4409,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -4295,6 +4446,12 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#122)",
       "committed_at": "2026-11-27T19:58:54Z",
       "passed": [
+        "Follow family releases",
+        "Analyze (java-kotlin)",
+        "Analyze (python)",
+        "Analyze (rust)",
+        "Analyze (csharp)",
+        "Analyze (javascript-typescript)",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -4486,6 +4643,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -4524,6 +4683,14 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#148)",
       "committed_at": "2026-11-27T19:30:25Z",
       "passed": [
+        "Follow family releases",
+        "Analyze (rust)",
+        "Analyze (python)",
+        "Analyze (csharp)",
+        "Analyze (java-kotlin)",
+        "Analyze (go)",
+        "Analyze (javascript-typescript)",
+        "Analyze (c-cpp)",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -4701,6 +4868,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -4751,7 +4920,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#208)",
       "committed_at": "2026-11-27T20:07:54Z",
       "passed": [
+        "Follow family releases",
         "Analyze (javascript-typescript)",
+        "Analyze (rust)",
         "Analyze (java-kotlin)",
         "Analyze (python)",
         "Analyze (csharp)",
@@ -4902,9 +5073,7 @@
         "status: r-universe/wickra-lib/wickraxray/deploy"
       ],
       "failed": [],
-      "running": [
-        "Analyze (rust)"
-      ],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -4929,6 +5098,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T19:08:08Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -4983,6 +5154,16 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#118)",
       "committed_at": "2026-11-28T22:37:07Z",
       "passed": [
+        "Follow family releases",
+        "Criterion (exec vs prod)",
+        "Real prove/verify roundtrip",
+        "Analyze (javascript-typescript)",
+        "Analyze (go)",
+        "Analyze (rust)",
+        "Analyze (java-kotlin)",
+        "Analyze (c-cpp)",
+        "Analyze (python)",
+        "Analyze (csharp)",
         "Follow family releases",
         "Criterion (exec vs prod)",
         "Real prove/verify roundtrip",
@@ -5116,7 +5297,30 @@
         "status: codecov/patch",
         "status: r-universe/wickra-lib/wickrazk/deploy"
       ],
-      "failed": [],
+      "failed": [
+        {
+          "name": "Dependabot",
+          "conclusion": "failure",
+          "url": "https://github.com/wickra-lib/wickra-zk/actions/runs/47665143136/job/146131300107",
+          "errors": [
+            "Dependabot encountered an error performing the update Error: The updater encountered one or more errors. For more information see: https://github.com/wickra-lib/wickra-zk/network/updates/1760954395 (write access to the repository is required to view the log)",
+            "Failure running container e042b08e4b32b3890bcdc2939af2d55604de4e4766de2db88d074b947c6181d0: Error: Command failed with exit code 1: /bin/sh -c $DEPENDABOT_HOME/dependabot-updater/bin/run update_files",
+            "##[error]Dependabot encountered an error performing the update",
+            "Error: The updater encountered one or more errors."
+          ]
+        },
+        {
+          "name": "Dependabot",
+          "conclusion": "failure",
+          "url": "https://github.com/wickra-lib/wickra-zk/actions/runs/47664970114/job/146130752482",
+          "errors": [
+            "Dependabot encountered an error performing the update Error: The updater encountered one or more errors. For more information see: https://github.com/wickra-lib/wickra-zk/network/updates/1760952133 (write access to the repository is required to view the log)",
+            "Failure running container 7d1f4187b09f89a806a517b729ed76de3cd73d48ca7f6247ef0c5e6b32f1f8c8: Error: Command failed with exit code 1: /bin/sh -c $DEPENDABOT_HOME/dependabot-updater/bin/run update_files",
+            "##[error]Dependabot encountered an error performing the update",
+            "Error: The updater encountered one or more errors."
+          ]
+        }
+      ],
       "running": [],
       "skipped": [],
       "links": []
@@ -5142,6 +5346,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-29T03:15:37Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -5206,16 +5412,16 @@
     {
       "kind": "actions",
       "repo": ".github",
-      "id": 47648592933,
+      "id": 47699627826,
       "attempt": 1,
       "name": "Refresh main status",
       "title": "Refresh main status",
       "event": "schedule",
       "branch": "main",
-      "sha": "7d827698",
+      "sha": "868660ff",
       "status": "in_progress",
-      "started_at": "2026-12-06T12:19:21Z",
-      "url": "https://github.com/wickra-lib/.github/actions/runs/47648592933",
+      "started_at": "2026-12-06T20:45:41Z",
+      "url": "https://github.com/wickra-lib/.github/actions/runs/47699627826",
       "stranded": false
     },
     {
@@ -5265,21 +5471,6 @@
     },
     {
       "kind": "actions",
-      "repo": "wickra-benchmark",
-      "id": 47648346275,
-      "attempt": 1,
-      "name": "CodeQL",
-      "title": "CodeQL",
-      "event": "schedule",
-      "branch": "main",
-      "sha": "f5822b61",
-      "status": "in_progress",
-      "started_at": "2026-12-06T12:16:45Z",
-      "url": "https://github.com/wickra-lib/wickra-benchmark/actions/runs/47648346275",
-      "stranded": false
-    },
-    {
-      "kind": "actions",
       "repo": "wickra-benchmark-site",
       "id": 37655507032,
       "attempt": 1,
@@ -5292,21 +5483,6 @@
       "started_at": "2026-10-07T16:53:32Z",
       "url": "https://github.com/wickra-lib/wickra-benchmark-site/actions/runs/37655507032",
       "stranded": true
-    },
-    {
-      "kind": "actions",
-      "repo": "wickra-compile",
-      "id": 47648546203,
-      "attempt": 1,
-      "name": "CodeQL",
-      "title": "CodeQL",
-      "event": "schedule",
-      "branch": "main",
-      "sha": "bfdf76d1",
-      "status": "in_progress",
-      "started_at": "2026-12-06T12:18:52Z",
-      "url": "https://github.com/wickra-lib/wickra-compile/actions/runs/47648546203",
-      "stranded": false
     },
     {
       "kind": "actions",
@@ -5337,21 +5513,6 @@
       "started_at": "2026-10-07T16:56:26Z",
       "url": "https://github.com/wickra-lib/wickra-copilot-site/actions/runs/37655527277",
       "stranded": true
-    },
-    {
-      "kind": "actions",
-      "repo": "wickra-darwin",
-      "id": 47648510757,
-      "attempt": 1,
-      "name": "CodeQL",
-      "title": "CodeQL",
-      "event": "schedule",
-      "branch": "main",
-      "sha": "15ce85bb",
-      "status": "in_progress",
-      "started_at": "2026-12-06T12:18:30Z",
-      "url": "https://github.com/wickra-lib/wickra-darwin/actions/runs/47648510757",
-      "stranded": false
     },
     {
       "kind": "actions",
@@ -5397,21 +5558,6 @@
       "started_at": "2026-10-07T16:56:15Z",
       "url": "https://github.com/wickra-lib/wickra-exchange-site/actions/runs/37655526322",
       "stranded": true
-    },
-    {
-      "kind": "actions",
-      "repo": "wickra-feature-store",
-      "id": 47648490806,
-      "attempt": 1,
-      "name": "CodeQL",
-      "title": "CodeQL",
-      "event": "schedule",
-      "branch": "main",
-      "sha": "0f8e1c40",
-      "status": "in_progress",
-      "started_at": "2026-12-06T12:18:17Z",
-      "url": "https://github.com/wickra-lib/wickra-feature-store/actions/runs/47648490806",
-      "stranded": false
     },
     {
       "kind": "actions",
@@ -5607,21 +5753,6 @@
       "started_at": "2026-10-07T16:53:24Z",
       "url": "https://github.com/wickra-lib/wickra-verify-site/actions/runs/37655505511",
       "stranded": true
-    },
-    {
-      "kind": "actions",
-      "repo": "wickra-xray",
-      "id": 47648472657,
-      "attempt": 1,
-      "name": "CodeQL",
-      "title": "CodeQL",
-      "event": "schedule",
-      "branch": "main",
-      "sha": "baff71e9",
-      "status": "in_progress",
-      "started_at": "2026-12-06T12:18:05Z",
-      "url": "https://github.com/wickra-lib/wickra-xray/actions/runs/47648472657",
-      "stranded": false
     },
     {
       "kind": "actions",
@@ -6569,6 +6700,7 @@
       "message": "Failed to save: Unable to reserve cache with key codeql-trap-1-2.27.6-cpp-a76cb0c8c5b53c107b4ec789fb85499b9e6d313d, another job may be creating this cache.",
       "repos": [
         "wickra",
+        "wickra-exchange",
         "wickra-synth",
         "wickra-terminal"
       ],
@@ -6583,12 +6715,39 @@
           "path": null
         },
         {
+          "repo": "wickra-exchange",
+          "source": "main",
+          "ref": "1b6aa5c4",
+          "message": "Failed to save: Unable to reserve cache with key codeql-trap-1-2.27.6-cpp-1b6aa5c4b04c6114f4ea2e7f7f525939fc887b99, another job may be creating this cache.",
+          "job": "Analyze (c-cpp)",
+          "url": "https://github.com/wickra-lib/wickra-exchange/actions/runs/47648966056/job/146080368520",
+          "path": null
+        },
+        {
+          "repo": "wickra-synth",
+          "source": "main",
+          "ref": "4665f216",
+          "message": "Failed to save: Unable to reserve cache with key codeql-trap-1-2.27.6-cpp-4665f216421651154609ff883814cd48dcebd1d4, another job may be creating this cache.",
+          "job": "Analyze (c-cpp)",
+          "url": "https://github.com/wickra-lib/wickra-synth/actions/runs/47648972061/job/146080387212",
+          "path": null
+        },
+        {
           "repo": "wickra-synth",
           "source": "main",
           "ref": "4665f216",
           "message": "Failed to save: Unable to reserve cache with key codeql-trap-1-2.27.6-cpp-4665f216421651154609ff883814cd48dcebd1d4, another job may be creating this cache.",
           "job": "Analyze (c-cpp)",
           "url": "https://github.com/wickra-lib/wickra-synth/actions/runs/46261955344/job/141343418673",
+          "path": null
+        },
+        {
+          "repo": "wickra-terminal",
+          "source": "main",
+          "ref": "9bc6268c",
+          "message": "Failed to save: Unable to reserve cache with key codeql-trap-1-2.27.6-cpp-9bc6268c33437d59200cf796630dd30980c1dcc6, another job may be creating this cache.",
+          "job": "Analyze (c-cpp)",
+          "url": "https://github.com/wickra-lib/wickra-terminal/actions/runs/47648863663/job/146080050502",
           "path": null
         },
         {
