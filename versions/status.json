@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-06T20:46:57Z",
+  "scanned_at": "2026-12-07T02:44:36Z",
   "org": "wickra-lib",
   "token": "GITHUB_TOKEN",
   "skipped": [],
@@ -7,8 +7,9 @@
   "summary": {
     "repositories": 77,
     "green": 75,
-    "running": 1,
+    "running": 0,
     "red": [
+      ".github",
       "wickra-zk"
     ]
   },
@@ -16,12 +17,25 @@
     {
       "repo": ".github",
       "branch": "main",
-      "sha": "868660ff",
-      "full_sha": "868660ff4719d1554884e832420c16592ae680b1",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-06T19:20:26Z",
-      "passed": [],
-      "failed": [],
+      "sha": "95144e14",
+      "full_sha": "95144e1488cbf16c3229b29a66467f2a82830462",
+      "subject": "chore: refresh inbox",
+      "committed_at": "2026-12-06T23:14:14Z",
+      "passed": [
+        "refresh",
+        "refresh"
+      ],
+      "failed": [
+        {
+          "name": "refresh",
+          "conclusion": "failure",
+          "url": "https://github.com/wickra-lib/.github/actions/runs/47723182696/job/146315327378",
+          "errors": [
+            "Process completed with exit code 1.",
+            "##[error]Process completed with exit code 1."
+          ]
+        }
+      ],
       "running": [
         "refresh"
       ],
@@ -36,6 +50,8 @@
       "subject": "chore: sync the indicator counts and the released version (2.2.1)",
       "committed_at": "2026-11-27T22:57:25Z",
       "passed": [
+        "Pull the counts and the released version",
+        "refresh",
         "Pull the counts and the released version",
         "refresh",
         "Pull the counts and the released version",
@@ -380,6 +396,7 @@
         "Pull the released engine versions",
         "Pull the released engine versions",
         "Pull the released engine versions",
+        "Pull the released engine versions",
         "Dependabot",
         "Dependabot",
         "Pull the released engine versions",
@@ -408,6 +425,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-27T22:55:46Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -607,6 +626,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-29T01:17:55Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -851,6 +872,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -1072,6 +1095,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:53:34Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -1327,6 +1352,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -1361,6 +1388,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-27T23:33:11Z",
       "passed": [
+        "Pull the counts and the released version",
+        "refresh",
         "Pull the counts and the released version",
         "refresh",
         "Pull the counts and the released version",
@@ -1499,6 +1528,8 @@
       "subject": "chore: sync the released version to 0.1.4 and the indicator counts",
       "committed_at": "2026-11-27T22:54:33Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -1705,6 +1736,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-27T23:25:54Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -1971,6 +2004,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -2182,6 +2217,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:52:40Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -2411,6 +2448,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -2603,6 +2642,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -2658,6 +2699,8 @@
       "subject": "chore: follow the released engine versions and the indicator count",
       "committed_at": "2026-11-27T22:54:49Z",
       "passed": [
+        "refresh",
+        "Pull the released engine versions and the indicator count",
         "refresh",
         "Pull the released engine versions and the indicator count",
         "refresh",
@@ -2811,6 +2854,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -2852,6 +2897,10 @@
       "subject": "deps(npm): bump minimatch, eslint, @typescript-eslint/parser, @typescrip",
       "committed_at": "2026-11-28T21:22:37Z",
       "passed": [
+        "Build and prove the wheel",
+        "Pull the released engine versions",
+        "Dependabot",
+        "Dependabot",
         "Build and prove the wheel",
         "Pull the released engine versions",
         "Analyze (javascript-typescript)",
@@ -2917,6 +2966,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-02T17:30:11Z",
       "passed": [
+        "refresh",
+        "Pull the indicator counts",
         "refresh",
         "Pull the indicator counts",
         "refresh",
@@ -3088,6 +3139,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-29T00:37:34Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -3341,6 +3394,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -3506,6 +3561,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-28T01:58:52Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -3765,6 +3822,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -3928,6 +3987,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-11-28T01:57:11Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -4128,6 +4189,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-27T22:55:37Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -4411,6 +4474,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -4623,6 +4688,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:52:37Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -4864,6 +4931,8 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T21:52:38Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -5120,6 +5189,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Dependabot",
         "Dependabot",
         "Pull the released version and the indicator counts",
@@ -5352,6 +5423,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -5412,16 +5485,16 @@
     {
       "kind": "actions",
       "repo": ".github",
-      "id": 47699627826,
+      "id": 47737526018,
       "attempt": 1,
       "name": "Refresh main status",
       "title": "Refresh main status",
       "event": "schedule",
       "branch": "main",
-      "sha": "868660ff",
+      "sha": "95144e14",
       "status": "in_progress",
-      "started_at": "2026-12-06T20:45:41Z",
-      "url": "https://github.com/wickra-lib/.github/actions/runs/47699627826",
+      "started_at": "2026-12-07T02:43:33Z",
+      "url": "https://github.com/wickra-lib/.github/actions/runs/47737526018",
       "stranded": false
     },
     {
