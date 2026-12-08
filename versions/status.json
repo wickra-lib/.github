@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-07T13:57:29Z",
+  "scanned_at": "2026-12-08T03:42:26Z",
   "org": "wickra-lib",
   "token": "GITHUB_TOKEN",
   "skipped": [],
@@ -16,10 +16,10 @@
     {
       "repo": ".github",
       "branch": "main",
-      "sha": "c264861f",
-      "full_sha": "c264861f25549df93f22da66970d75f857fbc368",
+      "sha": "2029ad80",
+      "full_sha": "2029ad8030c2189040a65ad2827425cba012b9d7",
       "subject": "chore: refresh social badge snapshots",
-      "committed_at": "2026-12-07T08:51:44Z",
+      "committed_at": "2026-12-07T23:20:23Z",
       "passed": [
         "refresh",
         "refresh"
@@ -39,6 +39,10 @@
       "subject": "chore: sync the indicator counts and the released version (2.2.1)",
       "committed_at": "2026-11-27T22:57:25Z",
       "passed": [
+        "Pull the counts and the released version",
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
         "Pull the counts and the released version",
         "refresh",
         "Pull the counts and the released version",
@@ -93,16 +97,8 @@
       "running": [],
       "skipped": [],
       "links": [
-        "[503] <https://github.com/wickra-lib/wickra/blob/main/bindings/python/benchmarks/compare_libraries.py> (at 244:3) | Rejected status code: 503 Service Unavailable",
-        "[503] <https://github.com/wickra-lib/wickra/blob/main/BENCHMARKS.md> (at 77:1) | Rejected status code: 503 Service Unavailable",
-        "[503] <https://github.com/wickra-lib/wickra/blob/main/BENCHMARKS.md> (at 252:3) | Rejected status code: 503 Service Unavailable",
-        "[503] <https://github.com/wickra-lib/wickra/blob/main/BENCHMARKS.md> (at 229:1) | Rejected status code: 503 Service Unavailable",
-        "[503] <https://github.com/wickra-lib/wickra/blob/main/BENCHMARKS.md> (at 193:1) | Rejected status code: 503 Service Unavailable",
-        "[503] <https://github.com/wickra-lib/webpage/blob/main/.vitepress/components/WasmDemo.vue> (at 85:3) | Rejected status code: 503 Service Unavailable",
-        "[503] <https://github.com/wickra-lib/wickra/blob/main/examples/python/live_binance.py> (at 83:1) | Rejected status code: 503 Service Unavailable",
         "[403] <https://wickra-lib.r-universe.dev/> (at 78:3) | Rejected status code: 403 Forbidden",
-        "[403] <https://wickra-lib.r-universe.dev/> (at 156:40) | Error (cached)",
-        "[503] <https://github.com/wickra-lib/wickra/blob/main/CHANGELOG.md> (at 224:39) | Rejected status code: 503 Service Unavailable"
+        "[403] <https://wickra-lib.r-universe.dev/> (at 156:40) | Rejected status code: 403 Forbidden"
       ]
     },
     {
@@ -113,6 +109,8 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#520)",
       "committed_at": "2026-11-27T18:19:59Z",
       "passed": [
+        "External links (lychee)",
+        "Audit workflows",
         "Cross-library benchmark report",
         "Rust cross-library benchmark report",
         "Analyze (csharp)",
@@ -237,6 +235,9 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-simd 2.2.1) (#189)",
       "committed_at": "2026-11-27T21:07:52Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Cross-library benchmark report",
         "Criterion benchmark",
         "Follow family releases",
@@ -381,6 +382,8 @@
       "committed_at": "2026-11-27T14:22:20Z",
       "passed": [
         "Pull the released engine versions",
+        "External links (lychee)",
+        "Pull the released engine versions",
         "Pull the released engine versions",
         "Pull the released engine versions",
         "Pull the released engine versions",
@@ -421,6 +424,10 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-27T22:55:46Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
+        "External links (lychee)",
+        "Audit workflows",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -487,6 +494,9 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#114)",
       "committed_at": "2026-11-27T18:39:36Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Follow family releases",
         "Analyze (python)",
@@ -627,6 +637,10 @@
       "passed": [
         "Pull the released version and the indicator counts",
         "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -672,12 +686,8 @@
       "running": [],
       "skipped": [],
       "links": [
-        "[503] <https://github.com/wickra-lib/wickra-benchmark/blob/main/docs/CASES.md> (at 19:13) | Rejected status code: 503 Service Unavailable",
-        "[503] <https://github.com/wickra-lib/wickra-benchmark/blob/main/BENCHMARKS.md> (at 77:1) | Rejected status code: 503 Service Unavailable",
         "[403] <https://wickra-lib.r-universe.dev/wickrabenchmark> (at 42:3) | Rejected status code: 403 Forbidden",
-        "[503] <https://github.com/wickra-lib/wickra-benchmark/blob/main/bindings/c/include/wickra_benchmark.hpp> (at 44:3) | Rejected status code: 503 Service Unavailable",
-        "[403] <https://wickra-lib.r-universe.dev/> (at 116:40) | Rejected status code: 403 Forbidden",
-        "[503] <https://github.com/wickra-lib/wickra-benchmark/blob/main/CHANGELOG.md> (at 123:39) | Rejected status code: 503 Service Unavailable"
+        "[403] <https://wickra-lib.r-universe.dev/> (at 116:40) | Rejected status code: 403 Forbidden"
       ]
     },
     {
@@ -688,6 +698,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#104)",
       "committed_at": "2026-11-27T19:33:30Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Follow family releases",
         "Analyze (python)",
@@ -866,6 +879,10 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "External links (lychee)",
+        "Audit workflows",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -924,6 +941,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#175)",
       "committed_at": "2026-11-27T20:02:45Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Follow family releases",
         "Analyze (python)",
@@ -1102,6 +1122,10 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "External links (lychee)",
+        "Audit workflows",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -1160,6 +1184,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#120)",
       "committed_at": "2026-11-27T20:03:11Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Follow family releases",
         "Analyze (csharp)",
@@ -1340,6 +1367,10 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "External links (lychee)",
+        "Audit workflows",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -1399,6 +1430,10 @@
       "committed_at": "2026-11-27T23:33:11Z",
       "passed": [
         "Pull the counts and the released version",
+        "External links (lychee)",
+        "refresh",
+        "Audit workflows",
+        "Pull the counts and the released version",
         "refresh",
         "Pull the counts and the released version",
         "refresh",
@@ -1451,13 +1486,8 @@
       "running": [],
       "skipped": [],
       "links": [
-        "[503] <https://github.com/wickra-lib/wickra/blob/main/SECURITY.md> (at 36:1) | Rejected status code: 503 Service Unavailable",
-        "[503] <https://github.com/wickra-lib/wickra/blob/main/examples/c/backtest.c> (at 149:1) | Rejected status code: 503 Service Unavailable",
         "[403] <https://wickra-lib.r-universe.dev/wickra> (at 52:3) | Rejected status code: 403 Forbidden",
-        "[503] <https://github.com/wickra-lib/wickra/blob/main/bindings/python/src/lib.rs> (at 758:1) | Rejected status code: 503 Service Unavailable",
-        "[503] <https://github.com/wickra-lib/wickra/blob/main/CONTRIBUTING.md> (at 133:1) | Rejected status code: 503 Service Unavailable",
-        "[403] <https://wickra-lib.r-universe.dev/> (at 235:40) | Rejected status code: 403 Forbidden",
-        "[503] <https://github.com/wickra-lib/wickra/blob/main/CHANGELOG.md> (at 257:39) | Rejected status code: 503 Service Unavailable"
+        "[403] <https://wickra-lib.r-universe.dev/> (at 235:40) | Rejected status code: 403 Forbidden"
       ]
     },
     {
@@ -1468,6 +1498,9 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-simd 2.2.1) (#58)",
       "committed_at": "2026-11-27T20:03:04Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Follow family releases",
         "Analyze (c-cpp)",
@@ -1543,6 +1576,10 @@
       "passed": [
         "Pull the released version and the indicator counts",
         "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -1594,11 +1631,7 @@
       "failed": [],
       "running": [],
       "skipped": [],
-      "links": [
-        "[503] <https://github.com/wickra-lib/wickra-embed/blob/main/SECURITY.md> (at 23:1) | Rejected status code: 503 Service Unavailable",
-        "[503] <https://github.com/wickra-lib/wickra-embed/blob/main/BENCHMARKS.md> (at 34:3) | Rejected status code: 503 Service Unavailable",
-        "[503] <https://github.com/wickra-lib/wickra-embed/blob/main/CHANGELOG.md> (at 117:39) | Rejected status code: 503 Service Unavailable"
-      ]
+      "links": []
     },
     {
       "repo": "wickra-exchange",
@@ -1608,6 +1641,10 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-simd 2.2.1) (#295)",
       "committed_at": "2026-11-27T20:08:07Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
+        "Live integration (ubuntu-latest)",
         "Criterion benchmark",
         "Follow family releases",
         "Live integration (ubuntu-latest)",
@@ -1754,6 +1791,10 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "External links (lychee)",
+        "Audit workflows",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -1806,14 +1847,8 @@
       "running": [],
       "skipped": [],
       "links": [
-        "[503] <https://github.com/wickra-lib/wickra-exchange/blob/main/SECURITY.md> (at 23:1) | Rejected status code: 503 Service Unavailable",
-        "[503] <https://github.com/wickra-lib/wickra-exchange/blob/main/docs/EXCHANGES.md> (at 19:13) | Rejected status code: 503 Service Unavailable",
-        "[503] <https://github.com/wickra-lib/wickra-exchange/blob/main/BENCHMARKS.md> (at 116:52) | Rejected status code: 503 Service Unavailable",
         "[403] <https://wickra-lib.r-universe.dev/> (at 27:3) | Rejected status code: 403 Forbidden",
-        "[503] <https://github.com/wickra-lib/wickra-exchange/blob/main/docs/EXCHANGES.md> (at 35:3) | Rejected status code: 503 Service Unavailable",
-        "[503] <https://github.com/wickra-lib/wickra-exchange/blob/main/docs/EXCHANGES.md> (at 37:3) | Rejected status code: 503 Service Unavailable",
-        "[403] <https://wickra-lib.r-universe.dev/> (at 129:40) | Rejected status code: 403 Forbidden",
-        "[503] <https://github.com/wickra-lib/wickra-exchange/blob/main/CHANGELOG.md> (at 136:39) | Rejected status code: 503 Service Unavailable"
+        "[403] <https://wickra-lib.r-universe.dev/> (at 129:40) | Rejected status code: 403 Forbidden"
       ]
     },
     {
@@ -1824,6 +1859,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#124)",
       "committed_at": "2026-11-27T20:03:10Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Follow family releases",
         "Analyze (java-kotlin)",
@@ -2003,6 +2041,10 @@
       "passed": [
         "Pull the released version and the indicator counts",
         "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -2061,6 +2103,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#122)",
       "committed_at": "2026-11-27T20:03:09Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Follow family releases",
         "Analyze (rust)",
@@ -2241,6 +2286,10 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "External links (lychee)",
+        "Audit workflows",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -2287,9 +2336,6 @@
       "running": [],
       "skipped": [],
       "links": [
-        "[503] <https://github.com/wickra-lib/wickra-genome/blob/main/docs/FEATURES.md> (at 19:13) | Rejected status code: 503 Service Unavailable",
-        "[503] <https://github.com/wickra-lib/wickra-genome/blob/main/BENCHMARKS.md> (at 60:52) | Rejected status code: 503 Service Unavailable",
-        "[503] <https://github.com/wickra-lib/wickra-genome/blob/main/docs/FEATURES.md> (at 28:3) | Rejected status code: 503 Service Unavailable",
         "[403] <https://wickra-lib.r-universe.dev/> (at 27:3) | Rejected status code: 403 Forbidden",
         "[403] <https://wickra-lib.r-universe.dev/> (at 122:40) | Rejected status code: 403 Forbidden"
       ]
@@ -2318,6 +2364,9 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#118)",
       "committed_at": "2026-11-27T18:35:03Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Follow family releases",
         "Analyze (python)",
@@ -2453,6 +2502,10 @@
       "passed": [
         "Pull the released version and the indicator counts",
         "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -2498,14 +2551,8 @@
       "running": [],
       "skipped": [],
       "links": [
-        "[503] <https://github.com/wickra-lib/wickra-gym/blob/main/SECURITY.md> (at 23:1) | Rejected status code: 503 Service Unavailable",
-        "[503] <https://github.com/wickra-lib/wickra-gym/blob/main/BENCHMARKS.md> (at 67:52) | Rejected status code: 503 Service Unavailable",
-        "[503] <https://github.com/wickra-lib/wickra-gym/blob/main/examples/rust/src/main.rs> (at 9:1) | Rejected status code: 503 Service Unavailable",
         "[403] <https://wickra-lib.r-universe.dev/> (at 39:3) | Rejected status code: 403 Forbidden",
-        "[503] <https://github.com/wickra-lib/wickra-gym/blob/main/examples/python/rollout.py> (at 13:1) | Rejected status code: 503 Service Unavailable",
-        "[503] <https://github.com/wickra-lib/wickra-gym/blob/main/examples/c/rollout.c> (at 13:1) | Rejected status code: 503 Service Unavailable",
-        "[403] <https://wickra-lib.r-universe.dev/> (at 121:40) | Rejected status code: 403 Forbidden",
-        "[503] <https://github.com/wickra-lib/wickra-gym/blob/main/CHANGELOG.md> (at 128:39) | Rejected status code: 503 Service Unavailable"
+        "[403] <https://wickra-lib.r-universe.dev/> (at 121:40) | Rejected status code: 403 Forbidden"
       ]
     },
     {
@@ -2516,6 +2563,9 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#130)",
       "committed_at": "2026-11-28T14:17:32Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Follow family releases",
         "Analyze (java-kotlin)",
@@ -2649,6 +2699,10 @@
       "committed_at": "2026-11-27T23:25:53Z",
       "passed": [
         "Pull the released version and the indicator counts",
+        "External links (lychee)",
+        "Audit workflows",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -2701,7 +2755,6 @@
       "running": [],
       "skipped": [],
       "links": [
-        "[503] <https://github.com/wickra-lib/wickra-impact/blob/main/SECURITY.md> (at 23:1) | Rejected status code: 503 Service Unavailable",
         "[403] <https://wickra-lib.r-universe.dev/> (at 22:3) | Rejected status code: 403 Forbidden",
         "[403] <https://wickra-lib.r-universe.dev/> (at 122:40) | Rejected status code: 403 Forbidden"
       ]
@@ -2729,6 +2782,9 @@
       "subject": "chore: follow the released engine versions and the indicator count",
       "committed_at": "2026-11-27T22:54:49Z",
       "passed": [
+        "refresh",
+        "Pull the released engine versions and the indicator count",
+        "External links (lychee)",
         "refresh",
         "Pull the released engine versions and the indicator count",
         "refresh",
@@ -2791,6 +2847,9 @@
       "subject": "release: bump 0.1.3 -> 0.1.4 (#51)",
       "committed_at": "2026-11-26T16:43:52Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Follow family releases",
         "Analyze (rust)",
@@ -2866,6 +2925,10 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "External links (lychee)",
+        "Audit workflows",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -2918,11 +2981,7 @@
       "failed": [],
       "running": [],
       "skipped": [],
-      "links": [
-        "[503] <https://github.com/wickra-lib/wickra-pico/blob/main/SECURITY.md> (at 23:1) | Rejected status code: 503 Service Unavailable",
-        "[503] <https://github.com/wickra-lib/wickra-pico/blob/main/docs/DETERMINISM.md> (at 32:30) | Rejected status code: 503 Service Unavailable",
-        "[503] <https://github.com/wickra-lib/wickra-pico/blob/main/BENCHMARKS.md> (at 73:52) | Rejected status code: 503 Service Unavailable"
-      ]
+      "links": []
     },
     {
       "repo": "wickra-playground",
@@ -2932,6 +2991,11 @@
       "subject": "deps(npm): bump minimatch, eslint, @typescript-eslint/parser, @typescrip",
       "committed_at": "2026-11-28T21:22:37Z",
       "passed": [
+        "Build and prove the wheel",
+        "Dependabot",
+        "External links (lychee)",
+        "Pull the released engine versions",
+        "Audit workflows",
         "Build and prove the wheel",
         "Pull the released engine versions",
         "Build and prove the wheel",
@@ -3005,6 +3069,10 @@
       "passed": [
         "refresh",
         "Pull the indicator counts",
+        "External links (lychee)",
+        "Audit workflows",
+        "refresh",
+        "Pull the indicator counts",
         "refresh",
         "Pull the indicator counts",
         "refresh",
@@ -3041,6 +3109,9 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#147)",
       "committed_at": "2026-11-28T14:17:26Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Follow family releases",
         "Analyze (csharp)",
@@ -3181,6 +3252,10 @@
       "passed": [
         "Pull the released version and the indicator counts",
         "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -3226,11 +3301,8 @@
       "running": [],
       "skipped": [],
       "links": [
-        "[503] <https://github.com/wickra-lib/wickra-proof/blob/main/SECURITY.md> (at 23:1) | Rejected status code: 503 Service Unavailable",
         "[403] <https://wickra-lib.r-universe.dev/> (at 24:3) | Rejected status code: 403 Forbidden",
-        "[503] <https://github.com/wickra-lib/wickra-proof/blob/main/examples/c/prove.c> (at 10:1) | Rejected status code: 503 Service Unavailable",
-        "[403] <https://wickra-lib.r-universe.dev/> (at 121:40) | Rejected status code: 403 Forbidden",
-        "[503] <https://github.com/wickra-lib/wickra-proof/blob/main/CHANGELOG.md> (at 128:39) | Rejected status code: 503 Service Unavailable"
+        "[403] <https://wickra-lib.r-universe.dev/> (at 121:40) | Rejected status code: 403 Forbidden"
       ]
     },
     {
@@ -3241,6 +3313,9 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-exchange 0.2.3, wickr",
       "committed_at": "2026-11-27T19:56:26Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Follow family releases",
         "Analyze (rust)",
@@ -3416,6 +3491,10 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "External links (lychee)",
+        "Audit workflows",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -3475,6 +3554,9 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#243)",
       "committed_at": "2026-11-27T18:58:34Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Follow family releases",
         "Analyze (rust)",
@@ -3609,6 +3691,10 @@
       "passed": [
         "Pull the released version and the indicator counts",
         "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -3661,8 +3747,7 @@
       "skipped": [],
       "links": [
         "[403] <https://wickra-lib.r-universe.dev/> (at 26:3) | Rejected status code: 403 Forbidden",
-        "[403] <https://wickra-lib.r-universe.dev/> (at 122:40) | Rejected status code: 403 Forbidden",
-        "[503] <https://github.com/wickra-lib/wickra-screener/blob/main/CHANGELOG.md> (at 129:39) | Rejected status code: 503 Service Unavailable"
+        "[403] <https://wickra-lib.r-universe.dev/> (at 122:40) | Rejected status code: 403 Forbidden"
       ]
     },
     {
@@ -3673,6 +3758,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#173)",
       "committed_at": "2026-11-27T19:55:28Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Follow family releases",
         "Analyze (python)",
@@ -3850,6 +3938,10 @@
       "committed_at": "2026-11-28T21:52:15Z",
       "passed": [
         "Pull the released version and the indicator counts",
+        "External links (lychee)",
+        "Audit workflows",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -3909,6 +4001,9 @@
       "subject": "ci: run the release on a full version tag only, not on the @v0 major tag",
       "committed_at": "2026-11-29T00:06:03Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Follow family releases",
         "Analyze (rust)",
@@ -4040,6 +4135,10 @@
       "committed_at": "2026-11-28T01:57:11Z",
       "passed": [
         "Pull the released version and the indicator counts",
+        "External links (lychee)",
+        "Audit workflows",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -4104,6 +4203,9 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-data 2.2.1, wickra-si",
       "committed_at": "2026-11-27T20:05:02Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Follow family releases",
         "Analyze (go)",
@@ -4246,6 +4348,10 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "External links (lychee)",
+        "Audit workflows",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -4310,6 +4416,11 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#183)",
       "committed_at": "2026-11-28T14:55:10Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "wickra-core, locked against published",
+        "Audit workflows",
+        "Live integration (ubuntu-latest)",
         "Criterion benchmark",
         "Per-binding throughput",
         "Follow family releases",
@@ -4512,6 +4623,11 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "Counts match their source repositories",
+        "External links (lychee)",
+        "Audit workflows",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -4559,9 +4675,7 @@
       "running": [],
       "skipped": [],
       "links": [
-        "[503] <https://github.com/wickra-lib/wickra-terminal/blob/main/SECURITY.md> (at 23:1) | Rejected status code: 503 Service Unavailable",
-        "[403] <https://wickra-lib.r-universe.dev/> (at 38:3) | Rejected status code: 403 Forbidden",
-        "[503] <https://github.com/wickra-lib/wickra-terminal/blob/main/ROADMAP.md> (at 125:37) | Rejected status code: 503 Service Unavailable"
+        "[403] <https://wickra-lib.r-universe.dev/> (at 38:3) | Rejected status code: 403 Forbidden"
       ]
     },
     {
@@ -4572,6 +4686,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#122)",
       "committed_at": "2026-11-27T19:58:54Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Follow family releases",
         "Analyze (java-kotlin)",
@@ -4752,6 +4869,10 @@
       "passed": [
         "Pull the released version and the indicator counts",
         "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -4798,12 +4919,8 @@
       "running": [],
       "skipped": [],
       "links": [
-        "[503] <https://github.com/wickra-lib/wickra-timemachine/blob/main/SECURITY.md> (at 23:1) | Rejected status code: 503 Service Unavailable",
-        "[503] <https://github.com/wickra-lib/wickra-timemachine/blob/main/BENCHMARKS.md> (at 58:52) | Rejected status code: 503 Service Unavailable",
-        "[503] <https://github.com/wickra-lib/wickra-timemachine/blob/main/docs/SEEK.md> (at 24:3) | Rejected status code: 503 Service Unavailable",
         "[403] <https://wickra-lib.r-universe.dev/> (at 22:3) | Rejected status code: 403 Forbidden",
-        "[403] <https://wickra-lib.r-universe.dev/> (at 122:40) | Rejected status code: 403 Forbidden",
-        "[503] <https://github.com/wickra-lib/wickra-timemachine/blob/main/CHANGELOG.md> (at 129:39) | Rejected status code: 503 Service Unavailable"
+        "[403] <https://wickra-lib.r-universe.dev/> (at 122:40) | Rejected status code: 403 Forbidden"
       ]
     },
     {
@@ -4814,6 +4931,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#148)",
       "committed_at": "2026-11-27T19:30:25Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Follow family releases",
         "Analyze (rust)",
@@ -4998,6 +5118,10 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "External links (lychee)",
+        "Audit workflows",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -5056,6 +5180,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#208)",
       "committed_at": "2026-11-27T20:07:54Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Follow family releases",
         "Analyze (javascript-typescript)",
@@ -5235,6 +5362,10 @@
       "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
       "committed_at": "2026-11-28T19:08:08Z",
       "passed": [
+        "External links (lychee)",
+        "Pull the released version and the indicator counts",
+        "Audit workflows",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -5295,6 +5426,11 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#118)",
       "committed_at": "2026-11-28T22:37:07Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Criterion (exec vs prod)",
+        "Audit workflows",
+        "Real prove/verify roundtrip",
         "Follow family releases",
         "Criterion (exec vs prod)",
         "Real prove/verify roundtrip",
@@ -5489,6 +5625,10 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "External links (lychee)",
+        "Audit workflows",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -5557,16 +5697,16 @@
     {
       "kind": "actions",
       "repo": ".github",
-      "id": 47836027521,
+      "id": 47980741718,
       "attempt": 1,
       "name": "Refresh main status",
       "title": "Refresh main status",
       "event": "schedule",
       "branch": "main",
-      "sha": "c264861f",
+      "sha": "2029ad80",
       "status": "in_progress",
-      "started_at": "2026-12-07T13:56:13Z",
-      "url": "https://github.com/wickra-lib/.github/actions/runs/47836027521",
+      "started_at": "2026-12-08T03:41:11Z",
+      "url": "https://github.com/wickra-lib/.github/actions/runs/47980741718",
       "stranded": false
     },
     {
@@ -5933,253 +6073,6 @@
   "open_runs_not_scanned": [],
   "warnings": [
     {
-      "message": "lychee did not pass; the job summary lists every finding",
-      "repos": [
-        "wickra-backtest-site",
-        "wickra-benchmark-site",
-        "wickra-compile-site",
-        "wickra-copilot-site",
-        "wickra-darwin-site",
-        "wickra-docs",
-        "wickra-embed-site",
-        "wickra-exchange-site",
-        "wickra-feature-store-site",
-        "wickra-genome-site",
-        "wickra-gym-site",
-        "wickra-impact-site",
-        "wickra-pico-site",
-        "wickra-proof-site",
-        "wickra-radar-site",
-        "wickra-screener-site",
-        "wickra-shazam-site",
-        "wickra-strategy-ci-site",
-        "wickra-synth-site",
-        "wickra-terminal-site",
-        "wickra-timemachine-site",
-        "wickra-verify-site",
-        "wickra-xray-site",
-        "wickra-zk-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-backtest-site",
-          "source": "main",
-          "ref": "59782edd",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-backtest-site/actions/runs/46478750913/job/142059967925",
-          "path": null
-        },
-        {
-          "repo": "wickra-benchmark-site",
-          "source": "main",
-          "ref": "75ad5a56",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-benchmark-site/actions/runs/46486904510/job/142088790816",
-          "path": null
-        },
-        {
-          "repo": "wickra-compile-site",
-          "source": "main",
-          "ref": "e2ed183c",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-compile-site/actions/runs/46486311684/job/142086700421",
-          "path": null
-        },
-        {
-          "repo": "wickra-copilot-site",
-          "source": "main",
-          "ref": "e547653a",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-copilot-site/actions/runs/46474405449/job/142044555070",
-          "path": null
-        },
-        {
-          "repo": "wickra-darwin-site",
-          "source": "main",
-          "ref": "42af4ccc",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-darwin-site/actions/runs/46487744137/job/142091758298",
-          "path": null
-        },
-        {
-          "repo": "wickra-docs",
-          "source": "main",
-          "ref": "a0f9631c",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-docs/actions/runs/46486565222/job/142087594043",
-          "path": null
-        },
-        {
-          "repo": "wickra-embed-site",
-          "source": "main",
-          "ref": "8163efe2",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-embed-site/actions/runs/46476276077/job/142051187485",
-          "path": null
-        },
-        {
-          "repo": "wickra-exchange-site",
-          "source": "main",
-          "ref": "d850785e",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-exchange-site/actions/runs/46478449799/job/142058898395",
-          "path": null
-        },
-        {
-          "repo": "wickra-feature-store-site",
-          "source": "main",
-          "ref": "5c0a7b79",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-feature-store-site/actions/runs/46480005064/job/142064439409",
-          "path": null
-        },
-        {
-          "repo": "wickra-genome-site",
-          "source": "main",
-          "ref": "8fdc78a6",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-genome-site/actions/runs/46484858712/job/142081578559",
-          "path": null
-        },
-        {
-          "repo": "wickra-gym-site",
-          "source": "main",
-          "ref": "9883eeed",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-gym-site/actions/runs/46489269210/job/142097122823",
-          "path": null
-        },
-        {
-          "repo": "wickra-impact-site",
-          "source": "main",
-          "ref": "ab451517",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-impact-site/actions/runs/46489045164/job/142096319787",
-          "path": null
-        },
-        {
-          "repo": "wickra-pico-site",
-          "source": "main",
-          "ref": "30e1203b",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-pico-site/actions/runs/46489319214/job/142097301037",
-          "path": null
-        },
-        {
-          "repo": "wickra-proof-site",
-          "source": "main",
-          "ref": "f7246991",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-proof-site/actions/runs/46489496389/job/142097926048",
-          "path": null
-        },
-        {
-          "repo": "wickra-radar-site",
-          "source": "main",
-          "ref": "40bf5d9b",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-radar-site/actions/runs/46474113333/job/142043521421",
-          "path": null
-        },
-        {
-          "repo": "wickra-screener-site",
-          "source": "main",
-          "ref": "eeca7ee3",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-screener-site/actions/runs/46485401021/job/142083486212",
-          "path": null
-        },
-        {
-          "repo": "wickra-shazam-site",
-          "source": "main",
-          "ref": "046ab68c",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-shazam-site/actions/runs/46476765837/job/142052916049",
-          "path": null
-        },
-        {
-          "repo": "wickra-strategy-ci-site",
-          "source": "main",
-          "ref": "bba4b28b",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-strategy-ci-site/actions/runs/46477505903/job/142055531503",
-          "path": null
-        },
-        {
-          "repo": "wickra-synth-site",
-          "source": "main",
-          "ref": "019f0f92",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-synth-site/actions/runs/46474379142/job/142044457724",
-          "path": null
-        },
-        {
-          "repo": "wickra-terminal-site",
-          "source": "main",
-          "ref": "83cc09b0",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-terminal-site/actions/runs/46483444692/job/142076603463",
-          "path": null
-        },
-        {
-          "repo": "wickra-timemachine-site",
-          "source": "main",
-          "ref": "2b2b8081",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-timemachine-site/actions/runs/46479436015/job/142062447488",
-          "path": null
-        },
-        {
-          "repo": "wickra-verify-site",
-          "source": "main",
-          "ref": "e3be2b01",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-verify-site/actions/runs/46484635061/job/142080789757",
-          "path": null
-        },
-        {
-          "repo": "wickra-xray-site",
-          "source": "main",
-          "ref": "14cebb52",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-xray-site/actions/runs/46477748753/job/142056397899",
-          "path": null
-        },
-        {
-          "repo": "wickra-zk-site",
-          "source": "main",
-          "ref": "e49d1639",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-zk-site/actions/runs/46483909376/job/142078237623",
-          "path": null
-        }
-      ]
-    },
-    {
       "message": "[403] <https://wickra-lib.r-universe.dev/> (at 78:3) | Rejected status code: 403 Forbidden",
       "repos": [
         "webpage",
@@ -6213,7 +6106,16 @@
           "ref": "54ed1f7c",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 78:3) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/webpage/actions/runs/46480473876/job/142066102171",
+          "url": "https://github.com/wickra-lib/webpage/actions/runs/47887821409/job/146869592414",
+          "path": null
+        },
+        {
+          "repo": "webpage",
+          "source": "main",
+          "ref": "54ed1f7c",
+          "message": "[403] <https://wickra-lib.r-universe.dev/> (at 156:40) | Rejected status code: 403 Forbidden",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/webpage/actions/runs/47887821409/job/146869592414",
           "path": null
         },
         {
@@ -6222,7 +6124,7 @@
           "ref": "59782edd",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 27:3) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-backtest-site/actions/runs/46478750913/job/142059967925",
+          "url": "https://github.com/wickra-lib/wickra-backtest-site/actions/runs/47885311759/job/146860724021",
           "path": null
         },
         {
@@ -6231,7 +6133,7 @@
           "ref": "59782edd",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 122:40) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-backtest-site/actions/runs/46478750913/job/142059967925",
+          "url": "https://github.com/wickra-lib/wickra-backtest-site/actions/runs/47885311759/job/146860724021",
           "path": null
         },
         {
@@ -6240,7 +6142,7 @@
           "ref": "75ad5a56",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 116:40) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-benchmark-site/actions/runs/46486904510/job/142088790816",
+          "url": "https://github.com/wickra-lib/wickra-benchmark-site/actions/runs/47894220868/job/146892317596",
           "path": null
         },
         {
@@ -6249,7 +6151,7 @@
           "ref": "e2ed183c",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 27:3) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-compile-site/actions/runs/46486311684/job/142086700421",
+          "url": "https://github.com/wickra-lib/wickra-compile-site/actions/runs/47893776900/job/146890729763",
           "path": null
         },
         {
@@ -6258,7 +6160,7 @@
           "ref": "e2ed183c",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 122:40) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-compile-site/actions/runs/46486311684/job/142086700421",
+          "url": "https://github.com/wickra-lib/wickra-compile-site/actions/runs/47893776900/job/146890729763",
           "path": null
         },
         {
@@ -6267,7 +6169,7 @@
           "ref": "e547653a",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 24:3) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-copilot-site/actions/runs/46474405449/job/142044555070",
+          "url": "https://github.com/wickra-lib/wickra-copilot-site/actions/runs/47881512559/job/146847200918",
           "path": null
         },
         {
@@ -6276,7 +6178,7 @@
           "ref": "e547653a",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 122:40) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-copilot-site/actions/runs/46474405449/job/142044555070",
+          "url": "https://github.com/wickra-lib/wickra-copilot-site/actions/runs/47881512559/job/146847200918",
           "path": null
         },
         {
@@ -6285,7 +6187,7 @@
           "ref": "42af4ccc",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 26:3) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-darwin-site/actions/runs/46487744137/job/142091758298",
+          "url": "https://github.com/wickra-lib/wickra-darwin-site/actions/runs/47895112039/job/146895455115",
           "path": null
         },
         {
@@ -6294,7 +6196,7 @@
           "ref": "42af4ccc",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 122:40) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-darwin-site/actions/runs/46487744137/job/142091758298",
+          "url": "https://github.com/wickra-lib/wickra-darwin-site/actions/runs/47895112039/job/146895455115",
           "path": null
         },
         {
@@ -6303,7 +6205,7 @@
           "ref": "a0f9631c",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 235:40) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-docs/actions/runs/46486565222/job/142087594043",
+          "url": "https://github.com/wickra-lib/wickra-docs/actions/runs/47893975512/job/146891441253",
           "path": null
         },
         {
@@ -6312,7 +6214,7 @@
           "ref": "d850785e",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 27:3) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-exchange-site/actions/runs/46478449799/job/142058898395",
+          "url": "https://github.com/wickra-lib/wickra-exchange-site/actions/runs/47885099360/job/146859946292",
           "path": null
         },
         {
@@ -6321,7 +6223,7 @@
           "ref": "d850785e",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 129:40) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-exchange-site/actions/runs/46478449799/job/142058898395",
+          "url": "https://github.com/wickra-lib/wickra-exchange-site/actions/runs/47885099360/job/146859946292",
           "path": null
         },
         {
@@ -6330,7 +6232,7 @@
           "ref": "5c0a7b79",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 27:3) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-feature-store-site/actions/runs/46480005064/job/142064439409",
+          "url": "https://github.com/wickra-lib/wickra-feature-store-site/actions/runs/47887232766/job/146867495132",
           "path": null
         },
         {
@@ -6339,7 +6241,7 @@
           "ref": "5c0a7b79",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 122:40) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-feature-store-site/actions/runs/46480005064/job/142064439409",
+          "url": "https://github.com/wickra-lib/wickra-feature-store-site/actions/runs/47887232766/job/146867495132",
           "path": null
         },
         {
@@ -6348,7 +6250,7 @@
           "ref": "8fdc78a6",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 27:3) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-genome-site/actions/runs/46484858712/job/142081578559",
+          "url": "https://github.com/wickra-lib/wickra-genome-site/actions/runs/47892350840/job/146885676874",
           "path": null
         },
         {
@@ -6357,7 +6259,7 @@
           "ref": "8fdc78a6",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 122:40) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-genome-site/actions/runs/46484858712/job/142081578559",
+          "url": "https://github.com/wickra-lib/wickra-genome-site/actions/runs/47892350840/job/146885676874",
           "path": null
         },
         {
@@ -6366,7 +6268,7 @@
           "ref": "9883eeed",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 39:3) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-gym-site/actions/runs/46489269210/job/142097122823",
+          "url": "https://github.com/wickra-lib/wickra-gym-site/actions/runs/47896565872/job/146900612914",
           "path": null
         },
         {
@@ -6375,7 +6277,7 @@
           "ref": "9883eeed",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 121:40) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-gym-site/actions/runs/46489269210/job/142097122823",
+          "url": "https://github.com/wickra-lib/wickra-gym-site/actions/runs/47896565872/job/146900612914",
           "path": null
         },
         {
@@ -6384,7 +6286,7 @@
           "ref": "ab451517",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 22:3) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-impact-site/actions/runs/46489045164/job/142096319787",
+          "url": "https://github.com/wickra-lib/wickra-impact-site/actions/runs/47896351618/job/146899850006",
           "path": null
         },
         {
@@ -6393,7 +6295,7 @@
           "ref": "ab451517",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 122:40) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-impact-site/actions/runs/46489045164/job/142096319787",
+          "url": "https://github.com/wickra-lib/wickra-impact-site/actions/runs/47896351618/job/146899850006",
           "path": null
         },
         {
@@ -6402,7 +6304,7 @@
           "ref": "f7246991",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 24:3) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-proof-site/actions/runs/46489496389/job/142097926048",
+          "url": "https://github.com/wickra-lib/wickra-proof-site/actions/runs/47896825129/job/146901548688",
           "path": null
         },
         {
@@ -6411,7 +6313,7 @@
           "ref": "f7246991",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 121:40) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-proof-site/actions/runs/46489496389/job/142097926048",
+          "url": "https://github.com/wickra-lib/wickra-proof-site/actions/runs/47896825129/job/146901548688",
           "path": null
         },
         {
@@ -6420,7 +6322,7 @@
           "ref": "40bf5d9b",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 25:3) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-radar-site/actions/runs/46474113333/job/142043521421",
+          "url": "https://github.com/wickra-lib/wickra-radar-site/actions/runs/47881331408/job/146846550158",
           "path": null
         },
         {
@@ -6429,7 +6331,7 @@
           "ref": "40bf5d9b",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 122:40) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-radar-site/actions/runs/46474113333/job/142043521421",
+          "url": "https://github.com/wickra-lib/wickra-radar-site/actions/runs/47881331408/job/146846550158",
           "path": null
         },
         {
@@ -6438,7 +6340,7 @@
           "ref": "eeca7ee3",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 26:3) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-screener-site/actions/runs/46485401021/job/142083486212",
+          "url": "https://github.com/wickra-lib/wickra-screener-site/actions/runs/47892839522/job/146887392688",
           "path": null
         },
         {
@@ -6447,7 +6349,7 @@
           "ref": "eeca7ee3",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 122:40) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-screener-site/actions/runs/46485401021/job/142083486212",
+          "url": "https://github.com/wickra-lib/wickra-screener-site/actions/runs/47892839522/job/146887392688",
           "path": null
         },
         {
@@ -6456,7 +6358,7 @@
           "ref": "046ab68c",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 25:3) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-shazam-site/actions/runs/46476765837/job/142052916049",
+          "url": "https://github.com/wickra-lib/wickra-shazam-site/actions/runs/47883775764/job/146855221193",
           "path": null
         },
         {
@@ -6465,7 +6367,7 @@
           "ref": "046ab68c",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 122:40) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-shazam-site/actions/runs/46476765837/job/142052916049",
+          "url": "https://github.com/wickra-lib/wickra-shazam-site/actions/runs/47883775764/job/146855221193",
           "path": null
         },
         {
@@ -6474,7 +6376,7 @@
           "ref": "bba4b28b",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 42:3) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-strategy-ci-site/actions/runs/46477505903/job/142055531503",
+          "url": "https://github.com/wickra-lib/wickra-strategy-ci-site/actions/runs/47884396414/job/146857435273",
           "path": null
         },
         {
@@ -6483,7 +6385,7 @@
           "ref": "bba4b28b",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 118:40) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-strategy-ci-site/actions/runs/46477505903/job/142055531503",
+          "url": "https://github.com/wickra-lib/wickra-strategy-ci-site/actions/runs/47884396414/job/146857435273",
           "path": null
         },
         {
@@ -6492,7 +6394,7 @@
           "ref": "019f0f92",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 24:3) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-synth-site/actions/runs/46474379142/job/142044457724",
+          "url": "https://github.com/wickra-lib/wickra-synth-site/actions/runs/47881481492/job/146847090473",
           "path": null
         },
         {
@@ -6501,7 +6403,7 @@
           "ref": "019f0f92",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 122:40) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-synth-site/actions/runs/46474379142/job/142044457724",
+          "url": "https://github.com/wickra-lib/wickra-synth-site/actions/runs/47881481492/job/146847090473",
           "path": null
         },
         {
@@ -6510,7 +6412,7 @@
           "ref": "83cc09b0",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 38:3) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-terminal-site/actions/runs/46483444692/job/142076603463",
+          "url": "https://github.com/wickra-lib/wickra-terminal-site/actions/runs/47890785395/job/146880135219",
           "path": null
         },
         {
@@ -6519,7 +6421,7 @@
           "ref": "2b2b8081",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 22:3) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-timemachine-site/actions/runs/46479436015/job/142062447488",
+          "url": "https://github.com/wickra-lib/wickra-timemachine-site/actions/runs/47886643755/job/146865383571",
           "path": null
         },
         {
@@ -6528,7 +6430,7 @@
           "ref": "2b2b8081",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 122:40) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-timemachine-site/actions/runs/46479436015/job/142062447488",
+          "url": "https://github.com/wickra-lib/wickra-timemachine-site/actions/runs/47886643755/job/146865383571",
           "path": null
         },
         {
@@ -6537,7 +6439,7 @@
           "ref": "e3be2b01",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 30:3) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-verify-site/actions/runs/46484635061/job/142080789757",
+          "url": "https://github.com/wickra-lib/wickra-verify-site/actions/runs/47892082171/job/146884740017",
           "path": null
         },
         {
@@ -6546,7 +6448,7 @@
           "ref": "e3be2b01",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 121:40) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-verify-site/actions/runs/46484635061/job/142080789757",
+          "url": "https://github.com/wickra-lib/wickra-verify-site/actions/runs/47892082171/job/146884740017",
           "path": null
         },
         {
@@ -6555,7 +6457,7 @@
           "ref": "14cebb52",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 27:3) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-xray-site/actions/runs/46477748753/job/142056397899",
+          "url": "https://github.com/wickra-lib/wickra-xray-site/actions/runs/47884481792/job/146857734174",
           "path": null
         },
         {
@@ -6564,7 +6466,7 @@
           "ref": "14cebb52",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 123:40) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-xray-site/actions/runs/46477748753/job/142056397899",
+          "url": "https://github.com/wickra-lib/wickra-xray-site/actions/runs/47884481792/job/146857734174",
           "path": null
         },
         {
@@ -6573,7 +6475,7 @@
           "ref": "e49d1639",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 24:3) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-zk-site/actions/runs/46483909376/job/142078237623",
+          "url": "https://github.com/wickra-lib/wickra-zk-site/actions/runs/47891235583/job/146881749185",
           "path": null
         },
         {
@@ -6582,7 +6484,244 @@
           "ref": "e49d1639",
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 121:40) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-zk-site/actions/runs/46483909376/job/142078237623",
+          "url": "https://github.com/wickra-lib/wickra-zk-site/actions/runs/47891235583/job/146881749185",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "lychee did not pass; the job summary lists every finding",
+      "repos": [
+        "webpage",
+        "wickra-backtest-site",
+        "wickra-benchmark-site",
+        "wickra-compile-site",
+        "wickra-copilot-site",
+        "wickra-darwin-site",
+        "wickra-docs",
+        "wickra-exchange-site",
+        "wickra-feature-store-site",
+        "wickra-genome-site",
+        "wickra-gym-site",
+        "wickra-impact-site",
+        "wickra-proof-site",
+        "wickra-radar-site",
+        "wickra-screener-site",
+        "wickra-shazam-site",
+        "wickra-strategy-ci-site",
+        "wickra-synth-site",
+        "wickra-terminal-site",
+        "wickra-timemachine-site",
+        "wickra-verify-site",
+        "wickra-xray-site",
+        "wickra-zk-site"
+      ],
+      "hits": [
+        {
+          "repo": "webpage",
+          "source": "main",
+          "ref": "54ed1f7c",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/webpage/actions/runs/47887821409/job/146869592414",
+          "path": null
+        },
+        {
+          "repo": "wickra-backtest-site",
+          "source": "main",
+          "ref": "59782edd",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-backtest-site/actions/runs/47885311759/job/146860724021",
+          "path": null
+        },
+        {
+          "repo": "wickra-benchmark-site",
+          "source": "main",
+          "ref": "75ad5a56",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-benchmark-site/actions/runs/47894220868/job/146892317596",
+          "path": null
+        },
+        {
+          "repo": "wickra-compile-site",
+          "source": "main",
+          "ref": "e2ed183c",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-compile-site/actions/runs/47893776900/job/146890729763",
+          "path": null
+        },
+        {
+          "repo": "wickra-copilot-site",
+          "source": "main",
+          "ref": "e547653a",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-copilot-site/actions/runs/47881512559/job/146847200918",
+          "path": null
+        },
+        {
+          "repo": "wickra-darwin-site",
+          "source": "main",
+          "ref": "42af4ccc",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-darwin-site/actions/runs/47895112039/job/146895455115",
+          "path": null
+        },
+        {
+          "repo": "wickra-docs",
+          "source": "main",
+          "ref": "a0f9631c",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-docs/actions/runs/47893975512/job/146891441253",
+          "path": null
+        },
+        {
+          "repo": "wickra-exchange-site",
+          "source": "main",
+          "ref": "d850785e",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-exchange-site/actions/runs/47885099360/job/146859946292",
+          "path": null
+        },
+        {
+          "repo": "wickra-feature-store-site",
+          "source": "main",
+          "ref": "5c0a7b79",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-feature-store-site/actions/runs/47887232766/job/146867495132",
+          "path": null
+        },
+        {
+          "repo": "wickra-genome-site",
+          "source": "main",
+          "ref": "8fdc78a6",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-genome-site/actions/runs/47892350840/job/146885676874",
+          "path": null
+        },
+        {
+          "repo": "wickra-gym-site",
+          "source": "main",
+          "ref": "9883eeed",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-gym-site/actions/runs/47896565872/job/146900612914",
+          "path": null
+        },
+        {
+          "repo": "wickra-impact-site",
+          "source": "main",
+          "ref": "ab451517",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-impact-site/actions/runs/47896351618/job/146899850006",
+          "path": null
+        },
+        {
+          "repo": "wickra-proof-site",
+          "source": "main",
+          "ref": "f7246991",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-proof-site/actions/runs/47896825129/job/146901548688",
+          "path": null
+        },
+        {
+          "repo": "wickra-radar-site",
+          "source": "main",
+          "ref": "40bf5d9b",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-radar-site/actions/runs/47881331408/job/146846550158",
+          "path": null
+        },
+        {
+          "repo": "wickra-screener-site",
+          "source": "main",
+          "ref": "eeca7ee3",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-screener-site/actions/runs/47892839522/job/146887392688",
+          "path": null
+        },
+        {
+          "repo": "wickra-shazam-site",
+          "source": "main",
+          "ref": "046ab68c",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-shazam-site/actions/runs/47883775764/job/146855221193",
+          "path": null
+        },
+        {
+          "repo": "wickra-strategy-ci-site",
+          "source": "main",
+          "ref": "bba4b28b",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-strategy-ci-site/actions/runs/47884396414/job/146857435273",
+          "path": null
+        },
+        {
+          "repo": "wickra-synth-site",
+          "source": "main",
+          "ref": "019f0f92",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-synth-site/actions/runs/47881481492/job/146847090473",
+          "path": null
+        },
+        {
+          "repo": "wickra-terminal-site",
+          "source": "main",
+          "ref": "83cc09b0",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-terminal-site/actions/runs/47890785395/job/146880135219",
+          "path": null
+        },
+        {
+          "repo": "wickra-timemachine-site",
+          "source": "main",
+          "ref": "2b2b8081",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-timemachine-site/actions/runs/47886643755/job/146865383571",
+          "path": null
+        },
+        {
+          "repo": "wickra-verify-site",
+          "source": "main",
+          "ref": "e3be2b01",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-verify-site/actions/runs/47892082171/job/146884740017",
+          "path": null
+        },
+        {
+          "repo": "wickra-xray-site",
+          "source": "main",
+          "ref": "14cebb52",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-xray-site/actions/runs/47884481792/job/146857734174",
+          "path": null
+        },
+        {
+          "repo": "wickra-zk-site",
+          "source": "main",
+          "ref": "e49d1639",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-zk-site/actions/runs/47891235583/job/146881749185",
           "path": null
         }
       ]
@@ -6907,801 +7046,6 @@
       ]
     },
     {
-      "message": "[503] <https://github.com/wickra-lib/wickra/blob/main/CHANGELOG.md> (at 224:39) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "webpage",
-        "wickra-docs"
-      ],
-      "hits": [
-        {
-          "repo": "webpage",
-          "source": "main",
-          "ref": "54ed1f7c",
-          "message": "[503] <https://github.com/wickra-lib/wickra/blob/main/CHANGELOG.md> (at 224:39) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/webpage/actions/runs/46480473876/job/142066102171",
-          "path": null
-        },
-        {
-          "repo": "wickra-docs",
-          "source": "main",
-          "ref": "a0f9631c",
-          "message": "[503] <https://github.com/wickra-lib/wickra/blob/main/CHANGELOG.md> (at 257:39) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-docs/actions/runs/46486565222/job/142087594043",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/webpage/blob/main/.vitepress/components/WasmDemo.vue> (at 85:3) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "webpage"
-      ],
-      "hits": [
-        {
-          "repo": "webpage",
-          "source": "main",
-          "ref": "54ed1f7c",
-          "message": "[503] <https://github.com/wickra-lib/webpage/blob/main/.vitepress/components/WasmDemo.vue> (at 85:3) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/webpage/actions/runs/46480473876/job/142066102171",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-benchmark/blob/main/BENCHMARKS.md> (at 77:1) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-benchmark-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-benchmark-site",
-          "source": "main",
-          "ref": "75ad5a56",
-          "message": "[503] <https://github.com/wickra-lib/wickra-benchmark/blob/main/BENCHMARKS.md> (at 77:1) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-benchmark-site/actions/runs/46486904510/job/142088790816",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-benchmark/blob/main/bindings/c/include/wickra_benchmark.hpp> (at 44:3) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-benchmark-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-benchmark-site",
-          "source": "main",
-          "ref": "75ad5a56",
-          "message": "[503] <https://github.com/wickra-lib/wickra-benchmark/blob/main/bindings/c/include/wickra_benchmark.hpp> (at 44:3) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-benchmark-site/actions/runs/46486904510/job/142088790816",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-benchmark/blob/main/CHANGELOG.md> (at 123:39) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-benchmark-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-benchmark-site",
-          "source": "main",
-          "ref": "75ad5a56",
-          "message": "[503] <https://github.com/wickra-lib/wickra-benchmark/blob/main/CHANGELOG.md> (at 123:39) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-benchmark-site/actions/runs/46486904510/job/142088790816",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-benchmark/blob/main/docs/CASES.md> (at 19:13) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-benchmark-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-benchmark-site",
-          "source": "main",
-          "ref": "75ad5a56",
-          "message": "[503] <https://github.com/wickra-lib/wickra-benchmark/blob/main/docs/CASES.md> (at 19:13) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-benchmark-site/actions/runs/46486904510/job/142088790816",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-embed/blob/main/BENCHMARKS.md> (at 34:3) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-embed-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-embed-site",
-          "source": "main",
-          "ref": "8163efe2",
-          "message": "[503] <https://github.com/wickra-lib/wickra-embed/blob/main/BENCHMARKS.md> (at 34:3) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-embed-site/actions/runs/46476276077/job/142051187485",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-embed/blob/main/CHANGELOG.md> (at 117:39) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-embed-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-embed-site",
-          "source": "main",
-          "ref": "8163efe2",
-          "message": "[503] <https://github.com/wickra-lib/wickra-embed/blob/main/CHANGELOG.md> (at 117:39) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-embed-site/actions/runs/46476276077/job/142051187485",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-embed/blob/main/SECURITY.md> (at 23:1) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-embed-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-embed-site",
-          "source": "main",
-          "ref": "8163efe2",
-          "message": "[503] <https://github.com/wickra-lib/wickra-embed/blob/main/SECURITY.md> (at 23:1) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-embed-site/actions/runs/46476276077/job/142051187485",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-exchange/blob/main/BENCHMARKS.md> (at 116:52) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-exchange-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-exchange-site",
-          "source": "main",
-          "ref": "d850785e",
-          "message": "[503] <https://github.com/wickra-lib/wickra-exchange/blob/main/BENCHMARKS.md> (at 116:52) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-exchange-site/actions/runs/46478449799/job/142058898395",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-exchange/blob/main/CHANGELOG.md> (at 136:39) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-exchange-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-exchange-site",
-          "source": "main",
-          "ref": "d850785e",
-          "message": "[503] <https://github.com/wickra-lib/wickra-exchange/blob/main/CHANGELOG.md> (at 136:39) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-exchange-site/actions/runs/46478449799/job/142058898395",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-exchange/blob/main/docs/EXCHANGES.md> (at 19:13) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-exchange-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-exchange-site",
-          "source": "main",
-          "ref": "d850785e",
-          "message": "[503] <https://github.com/wickra-lib/wickra-exchange/blob/main/docs/EXCHANGES.md> (at 19:13) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-exchange-site/actions/runs/46478449799/job/142058898395",
-          "path": null
-        },
-        {
-          "repo": "wickra-exchange-site",
-          "source": "main",
-          "ref": "d850785e",
-          "message": "[503] <https://github.com/wickra-lib/wickra-exchange/blob/main/docs/EXCHANGES.md> (at 35:3) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-exchange-site/actions/runs/46478449799/job/142058898395",
-          "path": null
-        },
-        {
-          "repo": "wickra-exchange-site",
-          "source": "main",
-          "ref": "d850785e",
-          "message": "[503] <https://github.com/wickra-lib/wickra-exchange/blob/main/docs/EXCHANGES.md> (at 37:3) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-exchange-site/actions/runs/46478449799/job/142058898395",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-exchange/blob/main/SECURITY.md> (at 23:1) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-exchange-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-exchange-site",
-          "source": "main",
-          "ref": "d850785e",
-          "message": "[503] <https://github.com/wickra-lib/wickra-exchange/blob/main/SECURITY.md> (at 23:1) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-exchange-site/actions/runs/46478449799/job/142058898395",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-genome/blob/main/BENCHMARKS.md> (at 60:52) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-genome-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-genome-site",
-          "source": "main",
-          "ref": "8fdc78a6",
-          "message": "[503] <https://github.com/wickra-lib/wickra-genome/blob/main/BENCHMARKS.md> (at 60:52) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-genome-site/actions/runs/46484858712/job/142081578559",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-genome/blob/main/docs/FEATURES.md> (at 19:13) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-genome-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-genome-site",
-          "source": "main",
-          "ref": "8fdc78a6",
-          "message": "[503] <https://github.com/wickra-lib/wickra-genome/blob/main/docs/FEATURES.md> (at 19:13) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-genome-site/actions/runs/46484858712/job/142081578559",
-          "path": null
-        },
-        {
-          "repo": "wickra-genome-site",
-          "source": "main",
-          "ref": "8fdc78a6",
-          "message": "[503] <https://github.com/wickra-lib/wickra-genome/blob/main/docs/FEATURES.md> (at 28:3) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-genome-site/actions/runs/46484858712/job/142081578559",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-gym/blob/main/BENCHMARKS.md> (at 67:52) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-gym-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-gym-site",
-          "source": "main",
-          "ref": "9883eeed",
-          "message": "[503] <https://github.com/wickra-lib/wickra-gym/blob/main/BENCHMARKS.md> (at 67:52) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-gym-site/actions/runs/46489269210/job/142097122823",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-gym/blob/main/CHANGELOG.md> (at 128:39) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-gym-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-gym-site",
-          "source": "main",
-          "ref": "9883eeed",
-          "message": "[503] <https://github.com/wickra-lib/wickra-gym/blob/main/CHANGELOG.md> (at 128:39) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-gym-site/actions/runs/46489269210/job/142097122823",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-gym/blob/main/examples/c/rollout.c> (at 13:1) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-gym-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-gym-site",
-          "source": "main",
-          "ref": "9883eeed",
-          "message": "[503] <https://github.com/wickra-lib/wickra-gym/blob/main/examples/c/rollout.c> (at 13:1) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-gym-site/actions/runs/46489269210/job/142097122823",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-gym/blob/main/examples/python/rollout.py> (at 13:1) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-gym-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-gym-site",
-          "source": "main",
-          "ref": "9883eeed",
-          "message": "[503] <https://github.com/wickra-lib/wickra-gym/blob/main/examples/python/rollout.py> (at 13:1) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-gym-site/actions/runs/46489269210/job/142097122823",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-gym/blob/main/examples/rust/src/main.rs> (at 9:1) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-gym-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-gym-site",
-          "source": "main",
-          "ref": "9883eeed",
-          "message": "[503] <https://github.com/wickra-lib/wickra-gym/blob/main/examples/rust/src/main.rs> (at 9:1) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-gym-site/actions/runs/46489269210/job/142097122823",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-gym/blob/main/SECURITY.md> (at 23:1) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-gym-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-gym-site",
-          "source": "main",
-          "ref": "9883eeed",
-          "message": "[503] <https://github.com/wickra-lib/wickra-gym/blob/main/SECURITY.md> (at 23:1) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-gym-site/actions/runs/46489269210/job/142097122823",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-impact/blob/main/SECURITY.md> (at 23:1) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-impact-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-impact-site",
-          "source": "main",
-          "ref": "ab451517",
-          "message": "[503] <https://github.com/wickra-lib/wickra-impact/blob/main/SECURITY.md> (at 23:1) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-impact-site/actions/runs/46489045164/job/142096319787",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-pico/blob/main/BENCHMARKS.md> (at 73:52) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-pico-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-pico-site",
-          "source": "main",
-          "ref": "30e1203b",
-          "message": "[503] <https://github.com/wickra-lib/wickra-pico/blob/main/BENCHMARKS.md> (at 73:52) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-pico-site/actions/runs/46489319214/job/142097301037",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-pico/blob/main/docs/DETERMINISM.md> (at 32:30) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-pico-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-pico-site",
-          "source": "main",
-          "ref": "30e1203b",
-          "message": "[503] <https://github.com/wickra-lib/wickra-pico/blob/main/docs/DETERMINISM.md> (at 32:30) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-pico-site/actions/runs/46489319214/job/142097301037",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-pico/blob/main/SECURITY.md> (at 23:1) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-pico-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-pico-site",
-          "source": "main",
-          "ref": "30e1203b",
-          "message": "[503] <https://github.com/wickra-lib/wickra-pico/blob/main/SECURITY.md> (at 23:1) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-pico-site/actions/runs/46489319214/job/142097301037",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-proof/blob/main/CHANGELOG.md> (at 128:39) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-proof-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-proof-site",
-          "source": "main",
-          "ref": "f7246991",
-          "message": "[503] <https://github.com/wickra-lib/wickra-proof/blob/main/CHANGELOG.md> (at 128:39) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-proof-site/actions/runs/46489496389/job/142097926048",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-proof/blob/main/examples/c/prove.c> (at 10:1) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-proof-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-proof-site",
-          "source": "main",
-          "ref": "f7246991",
-          "message": "[503] <https://github.com/wickra-lib/wickra-proof/blob/main/examples/c/prove.c> (at 10:1) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-proof-site/actions/runs/46489496389/job/142097926048",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-proof/blob/main/SECURITY.md> (at 23:1) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-proof-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-proof-site",
-          "source": "main",
-          "ref": "f7246991",
-          "message": "[503] <https://github.com/wickra-lib/wickra-proof/blob/main/SECURITY.md> (at 23:1) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-proof-site/actions/runs/46489496389/job/142097926048",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-screener/blob/main/CHANGELOG.md> (at 129:39) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-screener-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-screener-site",
-          "source": "main",
-          "ref": "eeca7ee3",
-          "message": "[503] <https://github.com/wickra-lib/wickra-screener/blob/main/CHANGELOG.md> (at 129:39) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-screener-site/actions/runs/46485401021/job/142083486212",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-terminal/blob/main/ROADMAP.md> (at 125:37) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-terminal-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-terminal-site",
-          "source": "main",
-          "ref": "83cc09b0",
-          "message": "[503] <https://github.com/wickra-lib/wickra-terminal/blob/main/ROADMAP.md> (at 125:37) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-terminal-site/actions/runs/46483444692/job/142076603463",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-terminal/blob/main/SECURITY.md> (at 23:1) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-terminal-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-terminal-site",
-          "source": "main",
-          "ref": "83cc09b0",
-          "message": "[503] <https://github.com/wickra-lib/wickra-terminal/blob/main/SECURITY.md> (at 23:1) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-terminal-site/actions/runs/46483444692/job/142076603463",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-timemachine/blob/main/BENCHMARKS.md> (at 58:52) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-timemachine-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-timemachine-site",
-          "source": "main",
-          "ref": "2b2b8081",
-          "message": "[503] <https://github.com/wickra-lib/wickra-timemachine/blob/main/BENCHMARKS.md> (at 58:52) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-timemachine-site/actions/runs/46479436015/job/142062447488",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-timemachine/blob/main/CHANGELOG.md> (at 129:39) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-timemachine-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-timemachine-site",
-          "source": "main",
-          "ref": "2b2b8081",
-          "message": "[503] <https://github.com/wickra-lib/wickra-timemachine/blob/main/CHANGELOG.md> (at 129:39) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-timemachine-site/actions/runs/46479436015/job/142062447488",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-timemachine/blob/main/docs/SEEK.md> (at 24:3) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-timemachine-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-timemachine-site",
-          "source": "main",
-          "ref": "2b2b8081",
-          "message": "[503] <https://github.com/wickra-lib/wickra-timemachine/blob/main/docs/SEEK.md> (at 24:3) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-timemachine-site/actions/runs/46479436015/job/142062447488",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra-timemachine/blob/main/SECURITY.md> (at 23:1) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-timemachine-site"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-timemachine-site",
-          "source": "main",
-          "ref": "2b2b8081",
-          "message": "[503] <https://github.com/wickra-lib/wickra-timemachine/blob/main/SECURITY.md> (at 23:1) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-timemachine-site/actions/runs/46479436015/job/142062447488",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra/blob/main/BENCHMARKS.md> (at 77:1) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "webpage"
-      ],
-      "hits": [
-        {
-          "repo": "webpage",
-          "source": "main",
-          "ref": "54ed1f7c",
-          "message": "[503] <https://github.com/wickra-lib/wickra/blob/main/BENCHMARKS.md> (at 77:1) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/webpage/actions/runs/46480473876/job/142066102171",
-          "path": null
-        },
-        {
-          "repo": "webpage",
-          "source": "main",
-          "ref": "54ed1f7c",
-          "message": "[503] <https://github.com/wickra-lib/wickra/blob/main/BENCHMARKS.md> (at 252:3) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/webpage/actions/runs/46480473876/job/142066102171",
-          "path": null
-        },
-        {
-          "repo": "webpage",
-          "source": "main",
-          "ref": "54ed1f7c",
-          "message": "[503] <https://github.com/wickra-lib/wickra/blob/main/BENCHMARKS.md> (at 229:1) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/webpage/actions/runs/46480473876/job/142066102171",
-          "path": null
-        },
-        {
-          "repo": "webpage",
-          "source": "main",
-          "ref": "54ed1f7c",
-          "message": "[503] <https://github.com/wickra-lib/wickra/blob/main/BENCHMARKS.md> (at 193:1) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/webpage/actions/runs/46480473876/job/142066102171",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra/blob/main/bindings/python/benchmarks/compare_libraries.py> (at 244:3) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "webpage"
-      ],
-      "hits": [
-        {
-          "repo": "webpage",
-          "source": "main",
-          "ref": "54ed1f7c",
-          "message": "[503] <https://github.com/wickra-lib/wickra/blob/main/bindings/python/benchmarks/compare_libraries.py> (at 244:3) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/webpage/actions/runs/46480473876/job/142066102171",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra/blob/main/bindings/python/src/lib.rs> (at 758:1) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-docs"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-docs",
-          "source": "main",
-          "ref": "a0f9631c",
-          "message": "[503] <https://github.com/wickra-lib/wickra/blob/main/bindings/python/src/lib.rs> (at 758:1) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-docs/actions/runs/46486565222/job/142087594043",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra/blob/main/CONTRIBUTING.md> (at 133:1) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-docs"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-docs",
-          "source": "main",
-          "ref": "a0f9631c",
-          "message": "[503] <https://github.com/wickra-lib/wickra/blob/main/CONTRIBUTING.md> (at 133:1) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-docs/actions/runs/46486565222/job/142087594043",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra/blob/main/examples/c/backtest.c> (at 149:1) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-docs"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-docs",
-          "source": "main",
-          "ref": "a0f9631c",
-          "message": "[503] <https://github.com/wickra-lib/wickra/blob/main/examples/c/backtest.c> (at 149:1) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-docs/actions/runs/46486565222/job/142087594043",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra/blob/main/examples/python/live_binance.py> (at 83:1) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "webpage"
-      ],
-      "hits": [
-        {
-          "repo": "webpage",
-          "source": "main",
-          "ref": "54ed1f7c",
-          "message": "[503] <https://github.com/wickra-lib/wickra/blob/main/examples/python/live_binance.py> (at 83:1) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/webpage/actions/runs/46480473876/job/142066102171",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[503] <https://github.com/wickra-lib/wickra/blob/main/SECURITY.md> (at 36:1) | Rejected status code: 503 Service Unavailable",
-      "repos": [
-        "wickra-docs"
-      ],
-      "hits": [
-        {
-          "repo": "wickra-docs",
-          "source": "main",
-          "ref": "a0f9631c",
-          "message": "[503] <https://github.com/wickra-lib/wickra/blob/main/SECURITY.md> (at 36:1) | Rejected status code: 503 Service Unavailable",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-docs/actions/runs/46486565222/job/142087594043",
-          "path": null
-        }
-      ]
-    },
-    {
-      "message": "[403] <https://wickra-lib.r-universe.dev/> (at 156:40) | Error (cached)",
-      "repos": [
-        "webpage"
-      ],
-      "hits": [
-        {
-          "repo": "webpage",
-          "source": "main",
-          "ref": "54ed1f7c",
-          "message": "[403] <https://wickra-lib.r-universe.dev/> (at 156:40) | Error (cached)",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/webpage/actions/runs/46480473876/job/142066102171",
-          "path": null
-        }
-      ]
-    },
-    {
       "message": "[403] <https://wickra-lib.r-universe.dev/wickra> (at 52:3) | Rejected status code: 403 Forbidden",
       "repos": [
         "wickra-docs"
@@ -7713,7 +7057,7 @@
           "ref": "a0f9631c",
           "message": "[403] <https://wickra-lib.r-universe.dev/wickra> (at 52:3) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-docs/actions/runs/46486565222/job/142087594043",
+          "url": "https://github.com/wickra-lib/wickra-docs/actions/runs/47893975512/job/146891441253",
           "path": null
         }
       ]
@@ -7730,7 +7074,7 @@
           "ref": "75ad5a56",
           "message": "[403] <https://wickra-lib.r-universe.dev/wickrabenchmark> (at 42:3) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-benchmark-site/actions/runs/46486904510/job/142088790816",
+          "url": "https://github.com/wickra-lib/wickra-benchmark-site/actions/runs/47894220868/job/146892317596",
           "path": null
         }
       ]
