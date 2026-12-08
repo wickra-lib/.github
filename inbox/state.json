@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-07T16:52:56Z",
+  "scanned_at": "2026-12-08T05:38:53Z",
   "repos": 77,
   "dependabot": [
     {
@@ -1518,6 +1518,24 @@
       "repo": "wickra-playground",
       "kind": "Dependabot",
       "severity": "medium",
+      "number": 32,
+      "url": "https://github.com/wickra-lib/wickra-playground/security/dependabot/32",
+      "created": "2026-12-08T05:32:42Z",
+      "title": "filelock in .github/requirements/pyodide-build.txt: filelock: Untrusted lock waits can stall release of private async locks"
+    },
+    {
+      "repo": "wickra-playground",
+      "kind": "Dependabot",
+      "severity": "medium",
+      "number": 29,
+      "url": "https://github.com/wickra-lib/wickra-playground/security/dependabot/29",
+      "created": "2026-12-08T05:04:21Z",
+      "title": "filelock in .github/requirements/pyodide-build.txt: filelock: Failed async lock construction disables fork resets for other locks"
+    },
+    {
+      "repo": "wickra-playground",
+      "kind": "Dependabot",
+      "severity": "medium",
       "number": 23,
       "url": "https://github.com/wickra-lib/wickra-playground/security/dependabot/23",
       "created": "2026-12-06T19:12:07Z",
@@ -1576,6 +1594,42 @@
       "url": "https://github.com/wickra-lib/wickra-backtest/security/code-scanning/99",
       "created": "2026-06-28T04:00:26Z",
       "title": "Scorecard: SAST"
+    },
+    {
+      "repo": "wickra-playground",
+      "kind": "Dependabot",
+      "severity": "low",
+      "number": 31,
+      "url": "https://github.com/wickra-lib/wickra-playground/security/dependabot/31",
+      "created": "2026-12-08T05:29:31Z",
+      "title": "filelock in .github/requirements/pyodide-build.txt: filelock: Read-handle oplock stalls unrelated async tasks on Windows"
+    },
+    {
+      "repo": "wickra-playground",
+      "kind": "Dependabot",
+      "severity": "low",
+      "number": 30,
+      "url": "https://github.com/wickra-lib/wickra-playground/security/dependabot/30",
+      "created": "2026-12-08T05:26:39Z",
+      "title": "filelock in .github/requirements/pyodide-build.txt: filelock: Crafted lock database delays free ReadWriteLock acquisition"
+    },
+    {
+      "repo": "wickra-playground",
+      "kind": "Dependabot",
+      "severity": "low",
+      "number": 28,
+      "url": "https://github.com/wickra-lib/wickra-playground/security/dependabot/28",
+      "created": "2026-12-08T04:46:57Z",
+      "title": "filelock in .github/requirements/pyodide-build.txt: filelock: Planted claims delay bounded StrictSoftFileLock acquires"
+    },
+    {
+      "repo": "wickra-playground",
+      "kind": "Dependabot",
+      "severity": "low",
+      "number": 27,
+      "url": "https://github.com/wickra-lib/wickra-playground/security/dependabot/27",
+      "created": "2026-12-07T22:37:47Z",
+      "title": "filelock in .github/requirements/pyodide-build.txt: FileLock on Unix lets two processes hold one lock after another user removes the lock file"
     },
     {
       "repo": "wickra-playground",
