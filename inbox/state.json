@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-09T02:29:26Z",
+  "scanned_at": "2026-12-09T18:50:28Z",
   "repos": 77,
   "dependabot": [
     {
@@ -28,51 +28,6 @@
       "created": "2026-12-01T07:28:49Z",
       "failing": [],
       "checks": 4
-    },
-    {
-      "repo": "wickra",
-      "number": 526,
-      "title": "deps(actions): bump the github-actions group with 14 updates",
-      "url": "https://github.com/wickra-lib/wickra/pull/526",
-      "created": "2026-12-01T06:23:18Z",
-      "failing": [],
-      "checks": 68
-    },
-    {
-      "repo": "wickra",
-      "number": 525,
-      "title": "deps(nuget): Bump the nuget group with 1 update",
-      "url": "https://github.com/wickra-lib/wickra/pull/525",
-      "created": "2026-12-01T06:21:46Z",
-      "failing": [],
-      "checks": 66
-    },
-    {
-      "repo": "wickra",
-      "number": 524,
-      "title": "deps(maven): bump the maven group across 2 directories with 1 update",
-      "url": "https://github.com/wickra-lib/wickra/pull/524",
-      "created": "2026-12-01T06:20:40Z",
-      "failing": [],
-      "checks": 66
-    },
-    {
-      "repo": "wickra",
-      "number": 523,
-      "title": "deps(cargo): bump the napi group with 3 updates",
-      "url": "https://github.com/wickra-lib/wickra/pull/523",
-      "created": "2026-12-01T06:20:27Z",
-      "failing": [],
-      "checks": 68
-    },
-    {
-      "repo": "wickra",
-      "number": 522,
-      "title": "deps(npm): bump @napi-rs/cli from 3.10.9 to 3.11.1 in /bindings/node in the node-binding group",
-      "url": "https://github.com/wickra-lib/wickra/pull/522",
-      "created": "2026-12-01T06:20:26Z",
-      "failing": [],
-      "checks": 66
     },
     {
       "repo": "wickra-backtest",
