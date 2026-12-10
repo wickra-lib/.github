@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-09T18:50:28Z",
+  "scanned_at": "2026-12-10T20:48:33Z",
   "repos": 77,
   "dependabot": [
     {
@@ -741,6 +741,15 @@
     },
     {
       "repo": "wickra-playground",
+      "number": 53,
+      "title": "deps(npm): bump minimatch from 11.0.9 to 11.0.12",
+      "url": "https://github.com/wickra-lib/wickra-playground/pull/53",
+      "created": "2026-12-10T16:06:09Z",
+      "failing": [],
+      "checks": 9
+    },
+    {
+      "repo": "wickra-playground",
       "number": 52,
       "title": "deps(pip): bump filelock from 4.2.1 to 4.3.0 in /.github/requirements",
       "url": "https://github.com/wickra-lib/wickra-playground/pull/52",
@@ -1460,6 +1469,15 @@
   "waiting": 0,
   "people": [],
   "alerts": [
+    {
+      "repo": "wickra-playground",
+      "kind": "Dependabot",
+      "severity": "high",
+      "number": 55,
+      "url": "https://github.com/wickra-lib/wickra-playground/security/dependabot/55",
+      "created": "2026-12-10T16:04:59Z",
+      "title": "cross-spawn in package-lock.json: cross-spawn: Argument injection on Windows via backslashes before a double quote"
+    },
     {
       "repo": "wickra-playground",
       "kind": "code scanning",
