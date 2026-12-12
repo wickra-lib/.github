@@ -13,18 +13,18 @@
   <line x1="62" y1="46.0" x2="772" y2="46.0" stroke="#333a48" stroke-width="1"/>
   <line x1="62" y1="46" x2="62" y2="356" stroke="#8a93a6" stroke-width="1"/>
   <line x1="62" y1="356" x2="772" y2="356" stroke="#8a93a6" stroke-width="1"/>
-  <path d="M 62.0 356.0 C 71.1 343.1, 80.2 327.8, 89.3 317.3 C 103.8 300.5, 118.2 286.4, 132.7 278.5 C 197.7 243.0, 262.7 253.0, 327.7 239.8 C 373.6 230.4, 419.5 238.6, 465.4 201.0 C 473.2 194.6, 481.0 167.0, 488.9 162.3 C 553.1 123.5, 617.3 123.5, 681.5 123.5 C 711.6 123.5, 741.8 123.5, 772.0 123.5 L 772.0 356.0 L 62.0 356.0 Z" fill="#ffd866" fill-opacity="0.12"/>
-  <path d="M 62.0 356.0 C 71.1 343.1, 80.2 327.8, 89.3 317.3 C 103.8 300.5, 118.2 286.4, 132.7 278.5 C 197.7 243.0, 262.7 253.0, 327.7 239.8 C 373.6 230.4, 419.5 238.6, 465.4 201.0 C 473.2 194.6, 481.0 167.0, 488.9 162.3 C 553.1 123.5, 617.3 123.5, 681.5 123.5 C 711.6 123.5, 741.8 123.5, 772.0 123.5" fill="none" stroke="#ffd866" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M 62.0 356.0 C 71.1 343.1, 80.2 327.8, 89.3 317.3 C 103.7 300.6, 118.1 286.4, 132.5 278.5 C 197.3 243.0, 262.0 253.0, 326.8 239.8 C 372.5 230.4, 418.2 238.6, 463.9 201.0 C 471.7 194.6, 479.5 167.0, 487.3 162.3 C 551.2 123.5, 615.2 123.5, 679.1 123.5 C 710.1 123.5, 741.0 123.5, 772.0 123.5 L 772.0 356.0 L 62.0 356.0 Z" fill="#ffd866" fill-opacity="0.12"/>
+  <path d="M 62.0 356.0 C 71.1 343.1, 80.2 327.8, 89.3 317.3 C 103.7 300.6, 118.1 286.4, 132.5 278.5 C 197.3 243.0, 262.0 253.0, 326.8 239.8 C 372.5 230.4, 418.2 238.6, 463.9 201.0 C 471.7 194.6, 479.5 167.0, 487.3 162.3 C 551.2 123.5, 615.2 123.5, 679.1 123.5 C 710.1 123.5, 741.0 123.5, 772.0 123.5" fill="none" stroke="#ffd866" stroke-width="2" stroke-linejoin="round"/>
   <text x="50" y="362.0" fill="#8a93a6" font-size="17" text-anchor="end">0</text>
   <text x="50" y="284.5" fill="#8a93a6" font-size="17" text-anchor="end">2</text>
   <text x="50" y="207.0" fill="#8a93a6" font-size="17" text-anchor="end">4</text>
   <text x="50" y="129.5" fill="#8a93a6" font-size="17" text-anchor="end">6</text>
   <text x="50" y="52.0" fill="#8a93a6" font-size="17" text-anchor="end">8</text>
-  <text x="158.0" y="380" fill="#8a93a6" font-size="15" text-anchor="middle">Aug 2026</text>
-  <text x="301.2" y="380" fill="#8a93a6" font-size="15" text-anchor="middle">Sep 2026</text>
-  <text x="439.8" y="380" fill="#8a93a6" font-size="15" text-anchor="middle">Oct 2026</text>
-  <text x="583.1" y="380" fill="#8a93a6" font-size="15" text-anchor="middle">Nov 2026</text>
-  <text x="721.7" y="380" fill="#8a93a6" font-size="15" text-anchor="middle">Dec 2026</text>
+  <text x="157.7" y="380" fill="#8a93a6" font-size="15" text-anchor="middle">Aug 2026</text>
+  <text x="300.4" y="380" fill="#8a93a6" font-size="15" text-anchor="middle">Sep 2026</text>
+  <text x="438.5" y="380" fill="#8a93a6" font-size="15" text-anchor="middle">Oct 2026</text>
+  <text x="581.1" y="380" fill="#8a93a6" font-size="15" text-anchor="middle">Nov 2026</text>
+  <text x="719.2" y="380" fill="#8a93a6" font-size="15" text-anchor="middle">Dec 2026</text>
   </g>
   </g>
 </svg>
