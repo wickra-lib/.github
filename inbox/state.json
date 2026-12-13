@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-12T20:36:32Z",
+  "scanned_at": "2026-12-13T19:53:10Z",
   "repos": 77,
   "dependabot": [
     {
@@ -741,10 +741,19 @@
     },
     {
       "repo": "wickra-playground",
-      "number": 53,
-      "title": "deps(npm): bump minimatch from 11.0.9 to 11.0.12",
-      "url": "https://github.com/wickra-lib/wickra-playground/pull/53",
-      "created": "2026-12-10T16:06:09Z",
+      "number": 55,
+      "title": "deps(npm): bump minimatch from 11.0.9 to 11.0.13",
+      "url": "https://github.com/wickra-lib/wickra-playground/pull/55",
+      "created": "2026-12-13T14:20:21Z",
+      "failing": [],
+      "checks": 9
+    },
+    {
+      "repo": "wickra-playground",
+      "number": 54,
+      "title": "deps(npm): bump cross-spawn from 7.0.6 to 7.1.2",
+      "url": "https://github.com/wickra-lib/wickra-playground/pull/54",
+      "created": "2026-12-13T14:20:08Z",
       "failing": [],
       "checks": 9
     },
@@ -1469,6 +1478,15 @@
   "waiting": 0,
   "people": [],
   "alerts": [
+    {
+      "repo": "wickra-playground",
+      "kind": "Dependabot",
+      "severity": "high",
+      "number": 56,
+      "url": "https://github.com/wickra-lib/wickra-playground/security/dependabot/56",
+      "created": "2026-12-13T14:18:58Z",
+      "title": "cross-spawn in package-lock.json: cross-spawn: Command injection on Windows when the command is not a plain program name or path"
+    },
     {
       "repo": "wickra-playground",
       "kind": "Dependabot",
