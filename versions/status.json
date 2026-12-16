@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-15T14:16:18Z",
+  "scanned_at": "2026-12-16T07:05:38Z",
   "org": "wickra-lib",
   "token": "GITHUB_TOKEN",
   "skipped": [],
@@ -16,10 +16,10 @@
     {
       "repo": ".github",
       "branch": "main",
-      "sha": "2a4ef7a3",
-      "full_sha": "2a4ef7a367433d2230cca662b93c969f8afaf711",
+      "sha": "a3479913",
+      "full_sha": "a3479913270921ab891dae778bd8dbcc1ffa9cb2",
       "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-15T12:44:12Z",
+      "committed_at": "2026-12-16T06:37:29Z",
       "passed": [],
       "failed": [],
       "running": [
@@ -36,6 +36,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-08T20:25:45Z",
       "passed": [
+        "Pull the counts and the released version",
+        "refresh",
         "Pull the counts and the released version",
         "refresh",
         "External links (lychee)",
@@ -77,6 +79,9 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#520)",
       "committed_at": "2026-11-27T18:19:59Z",
       "passed": [
+        "Scorecard analysis",
+        "Cross-library benchmark report",
+        "Rust cross-library benchmark report",
         "External links (lychee)",
         "Audit workflows",
         "Rust cross-library benchmark report",
@@ -227,6 +232,10 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-simd 2.2.1) (#189)",
       "committed_at": "2026-11-27T21:07:52Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
+        "Cross-library benchmark report",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -405,6 +414,7 @@
       "committed_at": "2026-11-27T14:22:20Z",
       "passed": [
         "Pull the released engine versions",
+        "Pull the released engine versions",
         "External links (lychee)",
         "Pull the released engine versions",
         "Pull the released engine versions",
@@ -462,6 +472,8 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "External links (lychee)",
         "Audit workflows",
         "refresh",
@@ -498,6 +510,9 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#114)",
       "committed_at": "2026-11-27T18:39:36Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -665,6 +680,8 @@
       "passed": [
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -702,6 +719,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#104)",
       "committed_at": "2026-11-27T19:33:30Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -905,6 +925,8 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "External links (lychee)",
         "Audit workflows",
         "refresh",
@@ -943,6 +965,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#175)",
       "committed_at": "2026-11-27T20:02:45Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -1146,6 +1171,8 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "External links (lychee)",
         "Audit workflows",
         "refresh",
@@ -1182,6 +1209,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#120)",
       "committed_at": "2026-11-27T20:03:11Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -1387,6 +1417,8 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "External links (lychee)",
         "Audit workflows",
         "refresh",
@@ -1423,6 +1455,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-09T02:43:33Z",
       "passed": [
+        "Pull the counts and the released version",
+        "refresh",
         "Pull the counts and the released version",
         "refresh",
         "External links (lychee)",
@@ -1462,6 +1496,9 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-simd 2.2.1) (#58)",
       "committed_at": "2026-11-27T20:03:04Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -1559,6 +1596,8 @@
       "passed": [
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -1593,6 +1632,10 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-simd 2.2.1) (#295)",
       "committed_at": "2026-11-27T20:08:07Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Live integration (ubuntu-latest)",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -1767,42 +1810,17 @@
     {
       "repo": "wickra-exchange-site",
       "branch": "main",
-      "sha": "a7acb293",
-      "full_sha": "a7acb293c51278c0de7e62491b0863da6d854fe4",
+      "sha": "30869580",
+      "full_sha": "308695806cdddc828c78613078b1d3d726b6e46f",
       "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-09T01:17:59Z",
+      "committed_at": "2026-12-16T06:57:49Z",
       "passed": [
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "External links (lychee)",
-        "Audit workflows",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
       "running": [],
       "skipped": [],
-      "links": [
-        "[403] <https://wickra-lib.r-universe.dev/> (at 27:3) | Rejected status code: 403 Forbidden",
-        "[403] <https://wickra-lib.r-universe.dev/> (at 129:40) | Rejected status code: 403 Forbidden"
-      ]
+      "links": []
     },
     {
       "repo": "wickra-feature-store",
@@ -1812,6 +1830,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#124)",
       "committed_at": "2026-11-27T20:03:10Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -2016,6 +2037,8 @@
       "passed": [
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -2053,6 +2076,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#122)",
       "committed_at": "2026-11-27T20:03:09Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -2258,6 +2284,8 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "External links (lychee)",
         "Audit workflows",
         "refresh",
@@ -2298,6 +2326,7 @@
       "passed": [
         "Analyze (go)",
         "Analyze (go)",
+        "Analyze (go)",
         "Analyze (go)"
       ],
       "failed": [],
@@ -2313,6 +2342,9 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#118)",
       "committed_at": "2026-11-27T18:35:03Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -2473,6 +2505,8 @@
       "passed": [
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -2510,6 +2544,9 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#130)",
       "committed_at": "2026-11-28T14:17:32Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -2668,6 +2705,8 @@
       "committed_at": "2026-12-09T02:33:52Z",
       "passed": [
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "External links (lychee)",
         "refresh",
         "Audit workflows",
@@ -2716,32 +2755,11 @@
     {
       "repo": "wickra-live",
       "branch": "main",
-      "sha": "24719ea1",
-      "full_sha": "24719ea1d125a70af2506f7e773c0d548e718f23",
+      "sha": "f8438d21",
+      "full_sha": "f8438d21d2efd8340515677f9519548ea64f4317",
       "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-09T01:54:37Z",
+      "committed_at": "2026-12-16T07:00:12Z",
       "passed": [
-        "refresh",
-        "Pull the released engine versions and the indicator count",
-        "External links (lychee)",
-        "refresh",
-        "Pull the released engine versions and the indicator count",
-        "refresh",
-        "Pull the released engine versions and the indicator count",
-        "refresh",
-        "Pull the released engine versions and the indicator count",
-        "refresh",
-        "Pull the released engine versions and the indicator count",
-        "refresh",
-        "Pull the released engine versions and the indicator count",
-        "refresh",
-        "Pull the released engine versions and the indicator count",
-        "refresh",
-        "Pull the released engine versions and the indicator count",
-        "refresh",
-        "Pull the released engine versions and the indicator count",
-        "refresh",
-        "Pull the released engine versions and the indicator count",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -2757,6 +2775,9 @@
       "subject": "release: bump 0.1.3 -> 0.1.4 (#51)",
       "committed_at": "2026-11-26T16:43:52Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -2853,6 +2874,8 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "External links (lychee)",
         "Audit workflows",
         "refresh",
@@ -2945,6 +2968,9 @@
       "subject": "deps(npm): bump minimatch, eslint, @typescript-eslint/parser, @typescrip",
       "committed_at": "2026-11-28T21:22:37Z",
       "passed": [
+        "Scorecard analysis",
+        "Build and prove the wheel",
+        "Pull the released engine versions",
         "Build and prove the wheel",
         "External links (lychee)",
         "Pull the released engine versions",
@@ -3070,33 +3096,11 @@
     {
       "repo": "wickra-playground-site",
       "branch": "main",
-      "sha": "824c603b",
-      "full_sha": "824c603b4fd1c0d85c113676ab183caa072a2c3c",
+      "sha": "5306bcfe",
+      "full_sha": "5306bcfe46e04983df24e51068d6118d86619068",
       "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-09T01:54:11Z",
+      "committed_at": "2026-12-16T06:59:45Z",
       "passed": [
-        "refresh",
-        "Pull the indicator counts",
-        "External links (lychee)",
-        "Audit workflows",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -3112,6 +3116,9 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#147)",
       "committed_at": "2026-11-28T14:17:26Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -3279,6 +3286,8 @@
       "passed": [
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -3316,6 +3325,9 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-exchange 0.2.3, wickr",
       "committed_at": "2026-11-27T19:56:26Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -3516,6 +3528,8 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "External links (lychee)",
         "Audit workflows",
         "refresh",
@@ -3552,6 +3566,9 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#243)",
       "committed_at": "2026-11-27T18:58:34Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -3711,6 +3728,8 @@
       "passed": [
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -3748,6 +3767,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#173)",
       "committed_at": "2026-11-27T19:55:28Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -3950,6 +3972,8 @@
       "committed_at": "2026-12-09T02:34:44Z",
       "passed": [
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "External links (lychee)",
         "refresh",
         "Audit workflows",
@@ -3988,6 +4012,9 @@
       "subject": "ci: run the release on a full version tag only, not on the @v0 major tag",
       "committed_at": "2026-11-29T00:06:03Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -4144,6 +4171,8 @@
       "committed_at": "2026-12-09T02:35:00Z",
       "passed": [
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "External links (lychee)",
         "refresh",
         "Audit workflows",
@@ -4182,6 +4211,9 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-data 2.2.1, wickra-si",
       "committed_at": "2026-11-27T20:05:02Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -4344,42 +4376,17 @@
     {
       "repo": "wickra-synth-site",
       "branch": "main",
-      "sha": "f542c4e1",
-      "full_sha": "f542c4e1d504bbc0c4aedc204ab4f703545619eb",
+      "sha": "2b702a38",
+      "full_sha": "2b702a387ea669685e61e6ab5fb1ffdde11d3df3",
       "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-09T01:54:39Z",
+      "committed_at": "2026-12-16T07:00:08Z",
       "passed": [
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "External links (lychee)",
-        "Audit workflows",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
       "running": [],
       "skipped": [],
-      "links": [
-        "[403] <https://wickra-lib.r-universe.dev/> (at 24:3) | Rejected status code: 403 Forbidden",
-        "[403] <https://wickra-lib.r-universe.dev/> (at 122:40) | Rejected status code: 403 Forbidden"
-      ]
+      "links": []
     },
     {
       "repo": "wickra-terminal",
@@ -4389,6 +4396,11 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#183)",
       "committed_at": "2026-11-28T14:55:10Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Live integration (ubuntu-latest)",
+        "Criterion benchmark",
+        "Per-binding throughput",
         "Follow family releases",
         "External links (lychee)",
         "wickra-core, locked against published",
@@ -4635,6 +4647,8 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Counts match their source repositories",
         "External links (lychee)",
         "Audit workflows",
@@ -4671,6 +4685,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#122)",
       "committed_at": "2026-11-27T19:58:54Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -4876,6 +4893,8 @@
       "passed": [
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -4913,6 +4932,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#148)",
       "committed_at": "2026-11-27T19:30:25Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -5124,6 +5146,8 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "External links (lychee)",
         "Audit workflows",
         "refresh",
@@ -5160,6 +5184,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#208)",
       "committed_at": "2026-11-27T20:07:54Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -5364,6 +5391,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-09T02:34:46Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -5403,6 +5432,10 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#118)",
       "committed_at": "2026-11-28T22:37:07Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion (exec vs prod)",
+        "Real prove/verify roundtrip",
         "Follow family releases",
         "External links (lychee)",
         "Criterion (exec vs prod)",
@@ -5633,6 +5666,8 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "External links (lychee)",
         "Audit workflows",
         "refresh",
@@ -5681,16 +5716,16 @@
     {
       "kind": "actions",
       "repo": ".github",
-      "id": 49560459046,
+      "id": 49740396050,
       "attempt": 1,
       "name": "Refresh main status",
       "title": "Refresh main status",
       "event": "schedule",
       "branch": "main",
-      "sha": "2a4ef7a3",
+      "sha": "a3479913",
       "status": "in_progress",
-      "started_at": "2026-12-15T14:15:07Z",
-      "url": "https://github.com/wickra-lib/.github/actions/runs/49560459046",
+      "started_at": "2026-12-16T07:04:30Z",
+      "url": "https://github.com/wickra-lib/.github/actions/runs/49740396050",
       "stranded": false
     },
     {
@@ -6066,7 +6101,6 @@
         "wickra-copilot-site",
         "wickra-darwin-site",
         "wickra-docs",
-        "wickra-exchange-site",
         "wickra-feature-store-site",
         "wickra-genome-site",
         "wickra-gym-site",
@@ -6076,7 +6110,6 @@
         "wickra-screener-site",
         "wickra-shazam-site",
         "wickra-strategy-ci-site",
-        "wickra-synth-site",
         "wickra-terminal-site",
         "wickra-timemachine-site",
         "wickra-verify-site",
@@ -6190,24 +6223,6 @@
           "message": "[403] <https://wickra-lib.r-universe.dev/> (at 235:40) | Rejected status code: 403 Forbidden",
           "job": "External links (lychee)",
           "url": "https://github.com/wickra-lib/wickra-docs/actions/runs/49433123004/job/152163057906",
-          "path": null
-        },
-        {
-          "repo": "wickra-exchange-site",
-          "source": "main",
-          "ref": "a7acb293",
-          "message": "[403] <https://wickra-lib.r-universe.dev/> (at 27:3) | Rejected status code: 403 Forbidden",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-exchange-site/actions/runs/49424782738/job/152134204465",
-          "path": null
-        },
-        {
-          "repo": "wickra-exchange-site",
-          "source": "main",
-          "ref": "a7acb293",
-          "message": "[403] <https://wickra-lib.r-universe.dev/> (at 129:40) | Rejected status code: 403 Forbidden",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-exchange-site/actions/runs/49424782738/job/152134204465",
           "path": null
         },
         {
@@ -6373,24 +6388,6 @@
           "path": null
         },
         {
-          "repo": "wickra-synth-site",
-          "source": "main",
-          "ref": "f542c4e1",
-          "message": "[403] <https://wickra-lib.r-universe.dev/> (at 24:3) | Rejected status code: 403 Forbidden",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-synth-site/actions/runs/49421443239/job/152122625649",
-          "path": null
-        },
-        {
-          "repo": "wickra-synth-site",
-          "source": "main",
-          "ref": "f542c4e1",
-          "message": "[403] <https://wickra-lib.r-universe.dev/> (at 122:40) | Rejected status code: 403 Forbidden",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-synth-site/actions/runs/49421443239/job/152122625649",
-          "path": null
-        },
-        {
           "repo": "wickra-terminal-site",
           "source": "main",
           "ref": "edf32403",
@@ -6483,7 +6480,6 @@
         "wickra-copilot-site",
         "wickra-darwin-site",
         "wickra-docs",
-        "wickra-exchange-site",
         "wickra-feature-store-site",
         "wickra-genome-site",
         "wickra-gym-site",
@@ -6493,7 +6489,6 @@
         "wickra-screener-site",
         "wickra-shazam-site",
         "wickra-strategy-ci-site",
-        "wickra-synth-site",
         "wickra-terminal-site",
         "wickra-timemachine-site",
         "wickra-verify-site",
@@ -6562,15 +6557,6 @@
           "message": "lychee did not pass; the job summary lists every finding",
           "job": "External links (lychee)",
           "url": "https://github.com/wickra-lib/wickra-docs/actions/runs/49433123004/job/152163057906",
-          "path": null
-        },
-        {
-          "repo": "wickra-exchange-site",
-          "source": "main",
-          "ref": "a7acb293",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-exchange-site/actions/runs/49424782738/job/152134204465",
           "path": null
         },
         {
@@ -6652,15 +6638,6 @@
           "message": "lychee did not pass; the job summary lists every finding",
           "job": "External links (lychee)",
           "url": "https://github.com/wickra-lib/wickra-strategy-ci-site/actions/runs/49424125141/job/152131895101",
-          "path": null
-        },
-        {
-          "repo": "wickra-synth-site",
-          "source": "main",
-          "ref": "f542c4e1",
-          "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-synth-site/actions/runs/49421443239/job/152122625649",
           "path": null
         },
         {
