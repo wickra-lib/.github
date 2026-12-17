@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-17T13:35:58Z",
+  "scanned_at": "2026-12-17T19:11:15Z",
   "org": "wickra-lib",
   "token": "GITHUB_TOKEN",
   "skipped": [],
@@ -16,11 +16,12 @@
     {
       "repo": ".github",
       "branch": "main",
-      "sha": "bc9ac8a8",
-      "full_sha": "bc9ac8a8e14292cdc1d0bd56d48fa43a60b2c875",
-      "subject": "chore: refresh inbox",
-      "committed_at": "2026-12-17T11:36:30Z",
+      "sha": "76d93485",
+      "full_sha": "76d93485826d363b43cefe8113251e6c7c60a10e",
+      "subject": "chore: refresh social badge snapshots",
+      "committed_at": "2026-12-17T16:52:10Z",
       "passed": [
+        "refresh",
         "refresh"
       ],
       "failed": [],
@@ -38,6 +39,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-16T12:23:14Z",
       "passed": [
+        "Pull the counts and the released version",
+        "refresh",
         "Pull the counts and the released version",
         "refresh",
         "Pull the counts and the released version",
@@ -217,6 +220,7 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-simd 2.2.1) (#189)",
       "committed_at": "2026-11-27T21:07:52Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Cross-library benchmark report",
         "Follow family releases",
@@ -409,6 +413,7 @@
         "Pull the released engine versions",
         "Pull the released engine versions",
         "Pull the released engine versions",
+        "Pull the released engine versions",
         "External links (lychee)",
         "Pull the released engine versions",
         "Pull the released engine versions",
@@ -470,6 +475,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -485,6 +492,7 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#114)",
       "committed_at": "2026-11-27T18:39:36Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -668,6 +676,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -705,6 +715,7 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#104)",
       "committed_at": "2026-11-27T19:33:30Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -924,6 +935,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "External links (lychee)",
         "Audit workflows",
         "refresh",
@@ -962,6 +975,7 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#175)",
       "committed_at": "2026-11-27T20:02:45Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -1181,6 +1195,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "External links (lychee)",
         "Audit workflows",
         "refresh",
@@ -1217,6 +1233,7 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#120)",
       "committed_at": "2026-11-27T20:03:11Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -1428,6 +1445,8 @@
       "passed": [
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -1481,6 +1500,8 @@
         "Pull the counts and the released version",
         "refresh",
         "Pull the counts and the released version",
+        "refresh",
+        "Pull the counts and the released version",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -1496,6 +1517,7 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-simd 2.2.1) (#58)",
       "committed_at": "2026-11-27T20:03:04Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -1609,6 +1631,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -1643,6 +1667,7 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-simd 2.2.1) (#295)",
       "committed_at": "2026-11-27T20:08:07Z",
       "passed": [
+        "Follow family releases",
         "Live integration (ubuntu-latest)",
         "Criterion benchmark",
         "Follow family releases",
@@ -1839,6 +1864,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -1854,6 +1881,7 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#124)",
       "committed_at": "2026-11-27T20:03:10Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -2074,6 +2102,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -2111,6 +2141,7 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#122)",
       "committed_at": "2026-11-27T20:03:09Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -2332,6 +2363,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "External links (lychee)",
         "Audit workflows",
         "refresh",
@@ -2388,6 +2421,7 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#118)",
       "committed_at": "2026-11-27T18:35:03Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -2564,6 +2598,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -2601,6 +2637,7 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#130)",
       "committed_at": "2026-11-28T14:17:32Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -2775,6 +2812,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "External links (lychee)",
         "refresh",
         "Audit workflows",
@@ -2836,6 +2875,8 @@
         "Pull the released engine versions and the indicator count",
         "refresh",
         "Pull the released engine versions and the indicator count",
+        "refresh",
+        "Pull the released engine versions and the indicator count",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -2851,6 +2892,7 @@
       "subject": "release: bump 0.1.3 -> 0.1.4 (#51)",
       "committed_at": "2026-11-26T16:43:52Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -2963,6 +3005,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "External links (lychee)",
         "Audit workflows",
         "refresh",
@@ -3055,6 +3099,8 @@
       "subject": "deps(npm): bump minimatch, eslint, @typescript-eslint/parser, @typescrip",
       "committed_at": "2026-11-28T21:22:37Z",
       "passed": [
+        "Build and prove the wheel",
+        "Pull the released engine versions",
         "Build and prove the wheel",
         "Pull the released engine versions",
         "Build and prove the wheel",
@@ -3205,6 +3251,8 @@
         "Pull the indicator counts",
         "refresh",
         "Pull the indicator counts",
+        "refresh",
+        "Pull the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -3220,6 +3268,7 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#147)",
       "committed_at": "2026-11-28T14:17:26Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -3403,6 +3452,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -3440,6 +3491,7 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-exchange 0.2.3, wickr",
       "committed_at": "2026-11-27T19:56:26Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -3656,6 +3708,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "External links (lychee)",
         "Audit workflows",
         "refresh",
@@ -3692,6 +3746,7 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#243)",
       "committed_at": "2026-11-27T18:58:34Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -3867,6 +3922,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -3904,6 +3961,7 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#173)",
       "committed_at": "2026-11-27T19:55:28Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -4122,6 +4180,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "External links (lychee)",
         "refresh",
         "Audit workflows",
@@ -4160,6 +4220,7 @@
       "subject": "ci: run the release on a full version tag only, not on the @v0 major tag",
       "committed_at": "2026-11-29T00:06:03Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -4332,6 +4393,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "External links (lychee)",
         "refresh",
         "Audit workflows",
@@ -4370,6 +4433,7 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-data 2.2.1, wickra-si",
       "committed_at": "2026-11-27T20:05:02Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -4551,6 +4615,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -4566,6 +4632,7 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#183)",
       "committed_at": "2026-11-28T14:55:10Z",
       "passed": [
+        "Follow family releases",
         "Live integration (ubuntu-latest)",
         "Criterion benchmark",
         "Per-binding throughput",
@@ -4835,6 +4902,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Counts match their source repositories",
         "External links (lychee)",
         "Audit workflows",
@@ -4871,6 +4940,7 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#122)",
       "committed_at": "2026-11-27T19:58:54Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -5092,6 +5162,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -5129,6 +5201,7 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#148)",
       "committed_at": "2026-11-27T19:30:25Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -5356,6 +5429,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "External links (lychee)",
         "Audit workflows",
         "refresh",
@@ -5392,6 +5467,7 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#208)",
       "committed_at": "2026-11-27T20:07:54Z",
       "passed": [
+        "Follow family releases",
         "Criterion benchmark",
         "Follow family releases",
         "Criterion benchmark",
@@ -5612,6 +5688,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -5651,6 +5729,8 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#118)",
       "committed_at": "2026-11-28T22:37:07Z",
       "passed": [
+        "Follow family releases",
+        "Criterion (exec vs prod)",
         "Real prove/verify roundtrip",
         "Follow family releases",
         "Criterion (exec vs prod)",
@@ -5862,9 +5942,7 @@
           ]
         }
       ],
-      "running": [
-        "Criterion (exec vs prod)"
-      ],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -5889,6 +5967,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-16T18:01:40Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -5922,16 +6002,16 @@
     {
       "kind": "actions",
       "repo": ".github",
-      "id": 50065222657,
+      "id": 50134747101,
       "attempt": 1,
       "name": "Refresh main status",
       "title": "Refresh main status",
       "event": "schedule",
       "branch": "main",
-      "sha": "bc9ac8a8",
+      "sha": "76d93485",
       "status": "in_progress",
-      "started_at": "2026-12-17T13:34:50Z",
-      "url": "https://github.com/wickra-lib/.github/actions/runs/50065222657",
+      "started_at": "2026-12-17T19:09:59Z",
+      "url": "https://github.com/wickra-lib/.github/actions/runs/50134747101",
       "stranded": false
     },
     {
@@ -6278,21 +6358,6 @@
       "started_at": "2026-10-07T16:57:05Z",
       "url": "https://github.com/wickra-lib/wickra-xray-site/actions/runs/37655533341",
       "stranded": true
-    },
-    {
-      "kind": "actions",
-      "repo": "wickra-zk",
-      "id": 50041539507,
-      "attempt": 1,
-      "name": "Bench (nightly)",
-      "title": "Bench (nightly)",
-      "event": "schedule",
-      "branch": "main",
-      "sha": "0d725600",
-      "status": "in_progress",
-      "started_at": "2026-12-17T11:23:54Z",
-      "url": "https://github.com/wickra-lib/wickra-zk/actions/runs/50041539507",
-      "stranded": false
     },
     {
       "kind": "actions",
