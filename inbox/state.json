@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-16T23:25:54Z",
+  "scanned_at": "2026-12-17T11:36:27Z",
   "repos": 77,
   "dependabot": [
     {
@@ -1160,6 +1160,20 @@
     },
     {
       "repo": "wickra-terminal",
+      "number": 190,
+      "title": "deps(web): bump vite from 8.3.5 to 8.4.4 in /web",
+      "url": "https://github.com/wickra-lib/wickra-terminal/pull/190",
+      "created": "2026-12-17T00:50:03Z",
+      "failing": [
+        "ci-ok",
+        "Format & Clippy (macos-latest)",
+        "C# on macos-latest",
+        "Supply-chain (cargo-deny + osv-scanner)"
+      ],
+      "checks": 69
+    },
+    {
+      "repo": "wickra-terminal",
       "number": 189,
       "title": "deps(actions): bump the github-actions group with 13 updates",
       "url": "https://github.com/wickra-lib/wickra-terminal/pull/189",
@@ -1478,6 +1492,51 @@
   "waiting": 0,
   "people": [],
   "alerts": [
+    {
+      "repo": "wickra-playground",
+      "kind": "Dependabot",
+      "severity": "critical",
+      "number": 57,
+      "url": "https://github.com/wickra-lib/wickra-playground/security/dependabot/57",
+      "created": "2026-12-17T00:54:26Z",
+      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
+    },
+    {
+      "repo": "wickra-xray",
+      "kind": "Dependabot",
+      "severity": "critical",
+      "number": 17,
+      "url": "https://github.com/wickra-lib/wickra-xray/security/dependabot/17",
+      "created": "2026-12-17T00:49:25Z",
+      "title": "vite in web/package-lock.json: Vite: Network-exposed development server permits remote code execution"
+    },
+    {
+      "repo": "wickra-terminal",
+      "kind": "Dependabot",
+      "severity": "critical",
+      "number": 6,
+      "url": "https://github.com/wickra-lib/wickra-terminal/security/dependabot/6",
+      "created": "2026-12-17T00:48:59Z",
+      "title": "vite in web/package-lock.json: Vite: Network-exposed development server permits remote code execution"
+    },
+    {
+      "repo": "wickra-backtest-live",
+      "kind": "Dependabot",
+      "severity": "critical",
+      "number": 12,
+      "url": "https://github.com/wickra-lib/wickra-backtest-live/security/dependabot/12",
+      "created": "2026-12-17T00:47:13Z",
+      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
+    },
+    {
+      "repo": "wickra-live",
+      "kind": "Dependabot",
+      "severity": "critical",
+      "number": 12,
+      "url": "https://github.com/wickra-lib/wickra-live/security/dependabot/12",
+      "created": "2026-12-17T00:44:08Z",
+      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
+    },
     {
       "repo": "wickra-playground",
       "kind": "Dependabot",
