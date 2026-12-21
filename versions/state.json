@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-20T07:07:59Z",
+  "scanned_at": "2026-12-21T09:45:36Z",
   "owner": "wickra-lib",
   "repos": [
     {
@@ -424,7 +424,8 @@
         {
           "registry": "Maven",
           "pkg": "org.wickra:wickra",
-          "version": "2.2.1"
+          "version": null,
+          "unreachable": true
         },
         {
           "registry": "r-universe",
@@ -963,7 +964,8 @@
         {
           "registry": "Maven",
           "pkg": "org.wickra:wickra-backtest",
-          "version": "0.2.3"
+          "version": null,
+          "unreachable": true
         },
         {
           "registry": "r-universe",
@@ -1479,7 +1481,8 @@
         {
           "registry": "Maven",
           "pkg": "org.wickra:wickra-benchmark",
-          "version": "0.2.3"
+          "version": null,
+          "unreachable": true
         },
         {
           "registry": "r-universe",
@@ -1973,7 +1976,8 @@
         {
           "registry": "Maven",
           "pkg": "org.wickra:wickra-compile",
-          "version": "0.2.3"
+          "version": null,
+          "unreachable": true
         },
         {
           "registry": "r-universe",
@@ -2508,7 +2512,8 @@
         {
           "registry": "Maven",
           "pkg": "org.wickra:wickra-copilot",
-          "version": "0.2.3"
+          "version": null,
+          "unreachable": true
         },
         {
           "registry": "r-universe",
@@ -3064,7 +3069,8 @@
         {
           "registry": "Maven",
           "pkg": "org.wickra:wickra-darwin",
-          "version": "0.2.3"
+          "version": null,
+          "unreachable": true
         },
         {
           "registry": "r-universe",
@@ -3821,7 +3827,8 @@
         {
           "registry": "Maven",
           "pkg": "org.wickra:wickra-exchange",
-          "version": "0.2.3"
+          "version": null,
+          "unreachable": true
         },
         {
           "registry": "r-universe",
@@ -4312,7 +4319,8 @@
         {
           "registry": "Maven",
           "pkg": "org.wickra:wickra-feature-store",
-          "version": "0.2.3"
+          "version": null,
+          "unreachable": true
         },
         {
           "registry": "r-universe",
@@ -4805,7 +4813,8 @@
         {
           "registry": "Maven",
           "pkg": "org.wickra:wickra-genome",
-          "version": "0.2.3"
+          "version": null,
+          "unreachable": true
         },
         {
           "registry": "r-universe",
@@ -5335,7 +5344,8 @@
         {
           "registry": "Maven",
           "pkg": "org.wickra:wickra-gym",
-          "version": "0.2.3"
+          "version": null,
+          "unreachable": true
         },
         {
           "registry": "r-universe",
@@ -5891,7 +5901,8 @@
         {
           "registry": "Maven",
           "pkg": "org.wickra:wickra-impact",
-          "version": "0.2.3"
+          "version": null,
+          "unreachable": true
         },
         {
           "registry": "r-universe",
@@ -6786,7 +6797,8 @@
         {
           "registry": "Maven",
           "pkg": "org.wickra:wickra-proof",
-          "version": "0.2.3"
+          "version": null,
+          "unreachable": true
         },
         {
           "registry": "r-universe",
@@ -7277,7 +7289,8 @@
         {
           "registry": "Maven",
           "pkg": "org.wickra:wickra-radar",
-          "version": "0.2.3"
+          "version": null,
+          "unreachable": true
         },
         {
           "registry": "r-universe",
@@ -7779,7 +7792,8 @@
         {
           "registry": "Maven",
           "pkg": "org.wickra:wickra-screener",
-          "version": "0.3.3"
+          "version": null,
+          "unreachable": true
         },
         {
           "registry": "r-universe",
@@ -8318,7 +8332,8 @@
         {
           "registry": "Maven",
           "pkg": "org.wickra:wickra-shazam",
-          "version": "0.2.3"
+          "version": null,
+          "unreachable": true
         },
         {
           "registry": "r-universe",
@@ -8848,7 +8863,8 @@
         {
           "registry": "Maven",
           "pkg": "org.wickra:wickra-strategy-ci",
-          "version": "0.2.3"
+          "version": null,
+          "unreachable": true
         },
         {
           "registry": "r-universe",
@@ -9339,7 +9355,8 @@
         {
           "registry": "Maven",
           "pkg": "org.wickra:wickra-synth",
-          "version": "0.2.3"
+          "version": null,
+          "unreachable": true
         },
         {
           "registry": "r-universe",
@@ -9840,7 +9857,8 @@
         {
           "registry": "Maven",
           "pkg": "org.wickra:wickra-terminal",
-          "version": "0.2.3"
+          "version": null,
+          "unreachable": true
         },
         {
           "registry": "r-universe",
@@ -10356,7 +10374,8 @@
         {
           "registry": "Maven",
           "pkg": "org.wickra:wickra-timemachine",
-          "version": "0.2.3"
+          "version": null,
+          "unreachable": true
         },
         {
           "registry": "r-universe",
@@ -10886,7 +10905,8 @@
         {
           "registry": "Maven",
           "pkg": "org.wickra:wickra-verify",
-          "version": "0.2.3"
+          "version": null,
+          "unreachable": true
         },
         {
           "registry": "r-universe",
@@ -11379,7 +11399,8 @@
         {
           "registry": "Maven",
           "pkg": "org.wickra:wickra-xray",
-          "version": "0.2.3"
+          "version": null,
+          "unreachable": true
         },
         {
           "registry": "r-universe",
@@ -11858,7 +11879,8 @@
         {
           "registry": "Maven",
           "pkg": "org.wickra:wickra-zk",
-          "version": "0.2.3"
+          "version": null,
+          "unreachable": true
         },
         {
           "registry": "r-universe",
@@ -12223,6 +12245,12 @@
       "informational": true
     },
     {
+      "repo": "wickra",
+      "kind": "registry unreachable",
+      "subject": "Maven org.wickra:wickra",
+      "detail": "absent against the declared 2.2.1"
+    },
+    {
       "repo": "wickra-backtest",
       "kind": "no version reference",
       "subject": "crates/wickra-backtest-bench/Cargo.toml",
@@ -12335,6 +12363,12 @@
       "informational": true
     },
     {
+      "repo": "wickra-backtest",
+      "kind": "registry unreachable",
+      "subject": "Maven org.wickra:wickra-backtest",
+      "detail": "absent against the declared 0.2.3"
+    },
+    {
       "repo": "wickra-benchmark",
       "kind": "no version reference",
       "subject": "crates/benchmark-cli/Cargo.toml",
@@ -12417,6 +12451,12 @@
       "subject": "README.md",
       "detail": "present, and names no version -- legitimate for a file that only may reference one",
       "informational": true
+    },
+    {
+      "repo": "wickra-benchmark",
+      "kind": "registry unreachable",
+      "subject": "Maven org.wickra:wickra-benchmark",
+      "detail": "absent against the declared 0.2.3"
     },
     {
       "repo": "wickra-compile",
@@ -12524,6 +12564,12 @@
       "informational": true
     },
     {
+      "repo": "wickra-compile",
+      "kind": "registry unreachable",
+      "subject": "Maven org.wickra:wickra-compile",
+      "detail": "absent against the declared 0.2.3"
+    },
+    {
       "repo": "wickra-copilot",
       "kind": "no version reference",
       "subject": "crates/copilot-cli/Cargo.toml",
@@ -12615,6 +12661,12 @@
       "informational": true
     },
     {
+      "repo": "wickra-copilot",
+      "kind": "registry unreachable",
+      "subject": "Maven org.wickra:wickra-copilot",
+      "detail": "absent against the declared 0.2.3"
+    },
+    {
       "repo": "wickra-darwin",
       "kind": "no version reference",
       "subject": "crates/darwin-cli/Cargo.toml",
@@ -12697,6 +12749,12 @@
       "subject": "README.md",
       "detail": "present, and names no version -- legitimate for a file that only may reference one",
       "informational": true
+    },
+    {
+      "repo": "wickra-darwin",
+      "kind": "registry unreachable",
+      "subject": "Maven org.wickra:wickra-darwin",
+      "detail": "absent against the declared 0.2.3"
     },
     {
       "repo": "wickra-embed",
@@ -12923,6 +12981,12 @@
       "informational": true
     },
     {
+      "repo": "wickra-exchange",
+      "kind": "registry unreachable",
+      "subject": "Maven org.wickra:wickra-exchange",
+      "detail": "absent against the declared 0.2.3"
+    },
+    {
       "repo": "wickra-feature-store",
       "kind": "no version reference",
       "subject": "crates/feature-store-cli/Cargo.toml",
@@ -13014,6 +13078,12 @@
       "informational": true
     },
     {
+      "repo": "wickra-feature-store",
+      "kind": "registry unreachable",
+      "subject": "Maven org.wickra:wickra-feature-store",
+      "detail": "absent against the declared 0.2.3"
+    },
+    {
       "repo": "wickra-genome",
       "kind": "no version reference",
       "subject": "crates/genome-cli/Cargo.toml",
@@ -13098,6 +13168,12 @@
       "informational": true
     },
     {
+      "repo": "wickra-genome",
+      "kind": "registry unreachable",
+      "subject": "Maven org.wickra:wickra-genome",
+      "detail": "absent against the declared 0.2.3"
+    },
+    {
       "repo": "wickra-gym",
       "kind": "no version reference",
       "subject": "crates/gym-cli/Cargo.toml",
@@ -13173,6 +13249,12 @@
       "subject": "README.md",
       "detail": "present, and names no version -- legitimate for a file that only may reference one",
       "informational": true
+    },
+    {
+      "repo": "wickra-gym",
+      "kind": "registry unreachable",
+      "subject": "Maven org.wickra:wickra-gym",
+      "detail": "absent against the declared 0.2.3"
     },
     {
       "repo": "wickra-impact",
@@ -13257,6 +13339,12 @@
       "subject": "README.md",
       "detail": "present, and names no version -- legitimate for a file that only may reference one",
       "informational": true
+    },
+    {
+      "repo": "wickra-impact",
+      "kind": "registry unreachable",
+      "subject": "Maven org.wickra:wickra-impact",
+      "detail": "absent against the declared 0.2.3"
     },
     {
       "repo": "wickra-pico",
@@ -13567,6 +13655,12 @@
       "informational": true
     },
     {
+      "repo": "wickra-proof",
+      "kind": "registry unreachable",
+      "subject": "Maven org.wickra:wickra-proof",
+      "detail": "absent against the declared 0.2.3"
+    },
+    {
       "repo": "wickra-radar",
       "kind": "no version reference",
       "subject": "crates/radar-cli/Cargo.toml",
@@ -13658,6 +13752,12 @@
       "informational": true
     },
     {
+      "repo": "wickra-radar",
+      "kind": "registry unreachable",
+      "subject": "Maven org.wickra:wickra-radar",
+      "detail": "absent against the declared 0.2.3"
+    },
+    {
       "repo": "wickra-screener",
       "kind": "no version reference",
       "subject": "crates/screener-cli/Cargo.toml",
@@ -13742,6 +13842,12 @@
       "informational": true
     },
     {
+      "repo": "wickra-screener",
+      "kind": "registry unreachable",
+      "subject": "Maven org.wickra:wickra-screener",
+      "detail": "absent against the declared 0.3.3"
+    },
+    {
       "repo": "wickra-shazam",
       "kind": "no version reference",
       "subject": "crates/shazam-cli/Cargo.toml",
@@ -13824,6 +13930,12 @@
       "subject": "README.md",
       "detail": "present, and names no version -- legitimate for a file that only may reference one",
       "informational": true
+    },
+    {
+      "repo": "wickra-shazam",
+      "kind": "registry unreachable",
+      "subject": "Maven org.wickra:wickra-shazam",
+      "detail": "absent against the declared 0.2.3"
     },
     {
       "repo": "wickra-strategy-ci",
@@ -13924,6 +14036,12 @@
       "informational": true
     },
     {
+      "repo": "wickra-strategy-ci",
+      "kind": "registry unreachable",
+      "subject": "Maven org.wickra:wickra-strategy-ci",
+      "detail": "absent against the declared 0.2.3"
+    },
+    {
       "repo": "wickra-synth",
       "kind": "no version reference",
       "subject": "crates/synth-bench/Cargo.toml",
@@ -14022,6 +14140,12 @@
       "informational": true
     },
     {
+      "repo": "wickra-synth",
+      "kind": "registry unreachable",
+      "subject": "Maven org.wickra:wickra-synth",
+      "detail": "absent against the declared 0.2.3"
+    },
+    {
       "repo": "wickra-terminal",
       "kind": "no version reference",
       "subject": "crates/ui-tui/Cargo.toml",
@@ -14106,6 +14230,12 @@
       "informational": true
     },
     {
+      "repo": "wickra-terminal",
+      "kind": "registry unreachable",
+      "subject": "Maven org.wickra:wickra-terminal",
+      "detail": "absent against the declared 0.2.3"
+    },
+    {
       "repo": "wickra-timemachine",
       "kind": "no version reference",
       "subject": "crates/timemachine-cli/Cargo.toml",
@@ -14188,6 +14318,12 @@
       "subject": "README.md",
       "detail": "present, and names no version -- legitimate for a file that only may reference one",
       "informational": true
+    },
+    {
+      "repo": "wickra-timemachine",
+      "kind": "registry unreachable",
+      "subject": "Maven org.wickra:wickra-timemachine",
+      "detail": "absent against the declared 0.2.3"
     },
     {
       "repo": "wickra-verify",
@@ -14288,6 +14424,12 @@
       "informational": true
     },
     {
+      "repo": "wickra-verify",
+      "kind": "registry unreachable",
+      "subject": "Maven org.wickra:wickra-verify",
+      "detail": "absent against the declared 0.2.3"
+    },
+    {
       "repo": "wickra-xray",
       "kind": "no version reference",
       "subject": "crates/wickra-xray-core/Cargo.toml",
@@ -14365,6 +14507,12 @@
       "informational": true
     },
     {
+      "repo": "wickra-xray",
+      "kind": "registry unreachable",
+      "subject": "Maven org.wickra:wickra-xray",
+      "detail": "absent against the declared 0.2.3"
+    },
+    {
       "repo": "wickra-zk",
       "kind": "no version reference",
       "subject": "bindings/csharp/WickraZk.Tests/WickraZk.Tests.csproj",
@@ -14419,6 +14567,12 @@
       "subject": "README.md",
       "detail": "present, and names no version -- legitimate for a file that only may reference one",
       "informational": true
+    },
+    {
+      "repo": "wickra-zk",
+      "kind": "registry unreachable",
+      "subject": "Maven org.wickra:wickra-zk",
+      "detail": "absent against the declared 0.2.3"
     }
   ]
 }
