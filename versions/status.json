@@ -1,30 +1,32 @@
 {
-  "scanned_at": "2026-12-22T09:18:39Z",
+  "scanned_at": "2026-12-22T17:02:39Z",
   "org": "wickra-lib",
   "token": "GITHUB_TOKEN",
   "skipped": [],
   "logs_readable": true,
   "summary": {
     "repositories": 77,
-    "green": 75,
+    "green": 69,
     "running": 1,
     "red": [
-      "wickra-zk"
+      "wickra-copilot-site",
+      "wickra-exchange-site",
+      "wickra-gym-site",
+      "wickra-terminal-site",
+      "wickra-xray-site",
+      "wickra-zk",
+      "wickra-zk-site"
     ]
   },
   "mains": [
     {
       "repo": ".github",
       "branch": "main",
-      "sha": "5d9df9c9",
-      "full_sha": "5d9df9c9d532a515bd42c04f597a583d082173f9",
-      "subject": "chore: refresh social badge snapshots",
-      "committed_at": "2026-12-22T01:47:03Z",
-      "passed": [
-        "refresh",
-        "Pull the indicator counts",
-        "refresh"
-      ],
+      "sha": "f24e0fed",
+      "full_sha": "f24e0fed65baa3b829c336d0a3a9a89845574201",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-22T16:53:04Z",
+      "passed": [],
       "failed": [],
       "running": [
         "refresh"
@@ -40,6 +42,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-16T12:23:14Z",
       "passed": [
+        "refresh",
+        "Pull the counts and the released version",
         "refresh",
         "Pull the counts and the released version",
         "refresh",
@@ -110,6 +114,9 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#520)",
       "committed_at": "2026-11-27T18:19:59Z",
       "passed": [
+        "Scorecard analysis",
+        "Cross-library benchmark report",
+        "Rust cross-library benchmark report",
         "External links (lychee)",
         "Audit workflows",
         "Cross-library benchmark report",
@@ -284,6 +291,10 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-simd 2.2.1) (#189)",
       "committed_at": "2026-11-27T21:07:52Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
+        "Cross-library benchmark report",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -494,6 +505,7 @@
       "passed": [
         "Pull the released engine versions",
         "Pull the released engine versions",
+        "Pull the released engine versions",
         "External links (lychee)",
         "Pull the released engine versions",
         "Pull the released engine versions",
@@ -580,6 +592,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -643,6 +657,9 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#114)",
       "committed_at": "2026-11-27T18:39:36Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -837,6 +854,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -926,6 +945,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#104)",
       "committed_at": "2026-11-27T19:33:30Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -1154,6 +1176,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -1243,6 +1267,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#175)",
       "committed_at": "2026-11-27T20:02:45Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -1471,6 +1498,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -1542,7 +1571,19 @@
         "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
-      "failed": [],
+      "failed": [
+        {
+          "name": "Dependabot",
+          "conclusion": "failure",
+          "url": "https://github.com/wickra-lib/wickra-copilot-site/actions/runs/51077603283/job/157714050107",
+          "errors": [
+            "Dependabot encountered an error performing the update Error: The updater encountered one or more errors. For more information see: https://github.com/wickra-lib/wickra-copilot-site/network/updates/1812863529 (write access to the repository is required to view the log)",
+            "Failure running container 7244e988e92e367c9dbb344b7254c019c7b55a7076ddb4032c043be001111e55: Error: Command failed with exit code 1: /bin/sh -c $DEPENDABOT_HOME/dependabot-updater/bin/run update_files",
+            "##[error]Dependabot encountered an error performing the update",
+            "Error: The updater encountered one or more errors."
+          ]
+        }
+      ],
       "running": [],
       "skipped": [],
       "links": [
@@ -1558,6 +1599,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#120)",
       "committed_at": "2026-11-27T20:03:11Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -1788,6 +1832,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -1881,6 +1927,8 @@
         "refresh",
         "Pull the counts and the released version",
         "refresh",
+        "Pull the counts and the released version",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the counts and the released version",
@@ -1945,6 +1993,9 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-simd 2.2.1) (#58)",
       "committed_at": "2026-11-27T20:03:04Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -2064,6 +2115,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -2150,6 +2203,10 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-simd 2.2.1) (#295)",
       "committed_at": "2026-11-27T20:08:07Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Live integration (ubuntu-latest)",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -2365,6 +2422,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -2414,7 +2473,19 @@
         "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
-      "failed": [],
+      "failed": [
+        {
+          "name": "Dependabot",
+          "conclusion": "failure",
+          "url": "https://github.com/wickra-lib/wickra-exchange-site/actions/runs/51077704808/job/157714382209",
+          "errors": [
+            "Dependabot encountered an error performing the update Error: The updater encountered one or more errors. For more information see: https://github.com/wickra-lib/wickra-exchange-site/network/updates/1812864619 (write access to the repository is required to view the log)",
+            "Failure running container 87e4112efd13dda477c097c85fcfbe0bf2757172cfa3f991e922cf5987956770: Error: Command failed with exit code 1: /bin/sh -c $DEPENDABOT_HOME/dependabot-updater/bin/run update_files",
+            "##[error]Dependabot encountered an error performing the update",
+            "Error: The updater encountered one or more errors."
+          ]
+        }
+      ],
       "running": [],
       "skipped": [],
       "links": [
@@ -2430,6 +2501,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#124)",
       "committed_at": "2026-11-27T20:03:10Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -2659,6 +2733,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -2748,6 +2824,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#122)",
       "committed_at": "2026-11-27T20:03:09Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -2978,6 +3057,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -3085,6 +3166,9 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#118)",
       "committed_at": "2026-11-27T18:35:03Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -3270,6 +3354,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -3343,7 +3429,19 @@
         "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
-      "failed": [],
+      "failed": [
+        {
+          "name": "Dependabot",
+          "conclusion": "failure",
+          "url": "https://github.com/wickra-lib/wickra-gym-site/actions/runs/51078754091/job/157718035586",
+          "errors": [
+            "Dependabot encountered an error performing the update Error: The updater encountered one or more errors. For more information see: https://github.com/wickra-lib/wickra-gym-site/network/updates/1812879484 (write access to the repository is required to view the log)",
+            "Failure running container e436195f5bc293a946a143c59eea82fe6c44be38c32787420ef2eef01671e34a: Error: Command failed with exit code 1: /bin/sh -c $DEPENDABOT_HOME/dependabot-updater/bin/run update_files",
+            "##[error]Dependabot encountered an error performing the update",
+            "Error: The updater encountered one or more errors."
+          ]
+        }
+      ],
       "running": [],
       "skipped": [],
       "links": [
@@ -3359,6 +3457,9 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#130)",
       "committed_at": "2026-11-28T14:17:32Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -3543,6 +3644,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -3652,6 +3755,8 @@
         "refresh",
         "Pull the released engine versions and the indicator count",
         "refresh",
+        "Pull the released engine versions and the indicator count",
+        "refresh",
         "External links (lychee)",
         "Pull the released engine versions and the indicator count",
         "refresh",
@@ -3713,6 +3818,9 @@
       "subject": "release: bump 0.1.3 -> 0.1.4 (#51)",
       "committed_at": "2026-11-26T16:43:52Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -3825,6 +3933,8 @@
       "subject": "chore: sync the released version to 0.1.4 and the indicator counts",
       "committed_at": "2026-11-27T22:54:38Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -3973,6 +4083,9 @@
       "subject": "deps(npm): bump minimatch, eslint, @typescript-eslint/parser, @typescrip",
       "committed_at": "2026-11-28T21:22:37Z",
       "passed": [
+        "Scorecard analysis",
+        "Build and prove the wheel",
+        "Pull the released engine versions",
         "Build and prove the wheel",
         "Pull the released engine versions",
         "Build and prove the wheel",
@@ -4157,63 +4270,11 @@
     {
       "repo": "wickra-playground-site",
       "branch": "main",
-      "sha": "5306bcfe",
-      "full_sha": "5306bcfe46e04983df24e51068d6118d86619068",
+      "sha": "6fd52dad",
+      "full_sha": "6fd52dad004b42652bfdad99932808637d88ae98",
       "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-16T06:59:45Z",
+      "committed_at": "2026-12-22T16:54:00Z",
       "passed": [
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "External links (lychee)",
-        "Audit workflows",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -4229,6 +4290,9 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#147)",
       "committed_at": "2026-11-28T14:17:26Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -4423,6 +4487,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -4512,6 +4578,9 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-exchange 0.2.3, wickr",
       "committed_at": "2026-11-27T19:56:26Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -4737,6 +4806,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -4824,6 +4895,9 @@
       "subject": "ci: ci-ok fails on a draft pull request instead of skipping (#243)",
       "committed_at": "2026-11-27T18:58:34Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -5008,6 +5082,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -5097,6 +5173,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#173)",
       "committed_at": "2026-11-27T19:55:28Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -5325,6 +5404,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -5414,6 +5495,9 @@
       "subject": "ci: run the release on a full version tag only, not on the @v0 major tag",
       "committed_at": "2026-11-29T00:06:03Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -5596,6 +5680,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -5685,6 +5771,9 @@
       "subject": "deps: follow the family (wickra-core 2.2.1, wickra-data 2.2.1, wickra-si",
       "committed_at": "2026-11-27T20:05:02Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -5881,6 +5970,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -5946,6 +6037,11 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#183)",
       "committed_at": "2026-11-28T14:55:10Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Live integration (ubuntu-latest)",
+        "Per-binding throughput",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "wickra-core, locked against published",
@@ -6235,6 +6331,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Counts match their source repositories",
         "External links (lychee)",
         "Audit workflows",
@@ -6309,7 +6407,19 @@
         "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
-      "failed": [],
+      "failed": [
+        {
+          "name": "Dependabot",
+          "conclusion": "failure",
+          "url": "https://github.com/wickra-lib/wickra-terminal-site/actions/runs/51077577530/job/157713937719",
+          "errors": [
+            "Dependabot encountered an error performing the update Error: The updater encountered one or more errors. For more information see: https://github.com/wickra-lib/wickra-terminal-site/network/updates/1812863173 (write access to the repository is required to view the log)",
+            "Failure running container 160e6e01c66ebfe29290a0beed93d9d0f67e261ae7f037639e73296b9451578e: Error: Command failed with exit code 1: /bin/sh -c $DEPENDABOT_HOME/dependabot-updater/bin/run update_files",
+            "##[error]Dependabot encountered an error performing the update",
+            "Error: The updater encountered one or more errors."
+          ]
+        }
+      ],
       "running": [],
       "skipped": [],
       "links": [
@@ -6324,6 +6434,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#122)",
       "committed_at": "2026-11-27T19:58:54Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -6554,6 +6667,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -6643,6 +6758,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#148)",
       "committed_at": "2026-11-27T19:30:25Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -6881,6 +6999,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -6968,6 +7088,9 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#208)",
       "committed_at": "2026-11-27T20:07:54Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion benchmark",
         "Follow family releases",
         "External links (lychee)",
         "Audit workflows",
@@ -7200,6 +7323,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -7273,7 +7398,19 @@
         "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
-      "failed": [],
+      "failed": [
+        {
+          "name": "Dependabot",
+          "conclusion": "failure",
+          "url": "https://github.com/wickra-lib/wickra-xray-site/actions/runs/51077747300/job/157714529516",
+          "errors": [
+            "Dependabot encountered an error performing the update Error: The updater encountered one or more errors. For more information see: https://github.com/wickra-lib/wickra-xray-site/network/updates/1812864939 (write access to the repository is required to view the log)",
+            "Failure running container 7bc70c50f36544e8ebca25f51925b7d0d7792f9d93747c31990f2ec1dd85453b: Error: Command failed with exit code 1: /bin/sh -c $DEPENDABOT_HOME/dependabot-updater/bin/run update_files",
+            "##[error]Dependabot encountered an error performing the update",
+            "Error: The updater encountered one or more errors."
+          ]
+        }
+      ],
       "running": [],
       "skipped": [],
       "links": [
@@ -7289,6 +7426,10 @@
       "subject": "release: bump 0.2.2 -> 0.2.3 (#118)",
       "committed_at": "2026-11-28T22:37:07Z",
       "passed": [
+        "Scorecard analysis",
+        "Follow family releases",
+        "Criterion (exec vs prod)",
+        "Real prove/verify roundtrip",
         "Follow family releases",
         "External links (lychee)",
         "Criterion (exec vs prod)",
@@ -7553,6 +7694,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -7600,7 +7743,19 @@
         "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
-      "failed": [],
+      "failed": [
+        {
+          "name": "Dependabot",
+          "conclusion": "failure",
+          "url": "https://github.com/wickra-lib/wickra-zk-site/actions/runs/51078582347/job/157717435922",
+          "errors": [
+            "Dependabot encountered an error performing the update Error: The updater encountered one or more errors. For more information see: https://github.com/wickra-lib/wickra-zk-site/network/updates/1812876308 (write access to the repository is required to view the log)",
+            "Failure running container 6b6ac06f184d741340adbe5b9a72c3a13bbcd7e88a45ee11b4d6addc304f7a0f: Error: Command failed with exit code 1: /bin/sh -c $DEPENDABOT_HOME/dependabot-updater/bin/run update_files",
+            "##[error]Dependabot encountered an error performing the update",
+            "Error: The updater encountered one or more errors."
+          ]
+        }
+      ],
       "running": [],
       "skipped": [],
       "links": [
@@ -7628,16 +7783,16 @@
     {
       "kind": "actions",
       "repo": ".github",
-      "id": 51020173097,
+      "id": 51117108291,
       "attempt": 1,
       "name": "Refresh main status",
       "title": "Refresh main status",
       "event": "schedule",
       "branch": "main",
-      "sha": "5d9df9c9",
+      "sha": "f24e0fed",
       "status": "in_progress",
-      "started_at": "2026-12-22T09:17:17Z",
-      "url": "https://github.com/wickra-lib/.github/actions/runs/51020173097",
+      "started_at": "2026-12-22T17:01:11Z",
+      "url": "https://github.com/wickra-lib/.github/actions/runs/51117108291",
       "stranded": false
     },
     {
