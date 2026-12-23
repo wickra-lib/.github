@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-22T21:54:31Z",
+  "scanned_at": "2026-12-23T12:10:36Z",
   "repos": 77,
   "dependabot": [
     {
@@ -28,6 +28,27 @@
       "created": "2026-12-01T07:28:49Z",
       "failing": [],
       "checks": 4
+    },
+    {
+      "repo": "wickra-backtest",
+      "number": 195,
+      "title": "deps(npm): bump es-toolkit from 1.52.0 to 1.54.0 in /bindings/node",
+      "url": "https://github.com/wickra-lib/wickra-backtest/pull/195",
+      "created": "2026-12-23T03:49:49Z",
+      "failing": [
+        "ci-ok",
+        "Node 22 on macos-latest",
+        "Java 25 on macos-latest",
+        "C ABI on macos-latest",
+        "Python 3.11 on macos-latest",
+        "Node 24 on macos-latest",
+        "cargo-deny + osv-scanner",
+        "Go stable on macos-latest",
+        "Python 3.9 on macos-latest",
+        "Python 3.13 on macos-latest",
+        "Python 3.12 on macos-latest"
+      ],
+      "checks": 64
     },
     {
       "repo": "wickra-backtest",
@@ -215,6 +236,22 @@
       "created": "2026-12-01T07:13:05Z",
       "failing": [],
       "checks": 4
+    },
+    {
+      "repo": "wickra-copilot",
+      "number": 181,
+      "title": "deps(npm): bump es-toolkit from 1.52.0 to 1.54.0 in /bindings/node",
+      "url": "https://github.com/wickra-lib/wickra-copilot/pull/181",
+      "created": "2026-12-23T03:13:22Z",
+      "failing": [
+        "ci-ok",
+        "Java on macos-latest",
+        "R on macos-latest",
+        "Node 24 on macos-latest",
+        "cargo-deny",
+        "Python 3.12 on macos-latest"
+      ],
+      "checks": 65
     },
     {
       "repo": "wickra-copilot",
@@ -438,6 +475,21 @@
     },
     {
       "repo": "wickra-feature-store",
+      "number": 130,
+      "title": "deps(npm): bump es-toolkit from 1.52.0 to 1.54.0 in /bindings/node",
+      "url": "https://github.com/wickra-lib/wickra-feature-store/pull/130",
+      "created": "2026-12-23T03:44:39Z",
+      "failing": [
+        "ci-ok",
+        "Python 3.13 on macos-latest",
+        "osv-scanner",
+        "Go on macos-latest",
+        "cargo-deny"
+      ],
+      "checks": 66
+    },
+    {
+      "repo": "wickra-feature-store",
       "number": 129,
       "title": "deps(actions): bump the github-actions group with 12 updates",
       "url": "https://github.com/wickra-lib/wickra-feature-store/pull/129",
@@ -492,6 +544,27 @@
       "created": "2026-12-01T08:35:48Z",
       "failing": [],
       "checks": 4
+    },
+    {
+      "repo": "wickra-genome",
+      "number": 129,
+      "title": "deps(npm): bump es-toolkit from 1.52.0 to 1.54.0 in /bindings/node",
+      "url": "https://github.com/wickra-lib/wickra-genome/pull/129",
+      "created": "2026-12-23T03:10:13Z",
+      "failing": [
+        "ci-ok",
+        "Python 3.12 on macos-latest",
+        "Python 3.9 on macos-latest",
+        "Test (macos-latest, --all-features)",
+        "C ABI on macos-latest",
+        "C# on macos-latest",
+        "Go on macos-latest",
+        "Node 22 on macos-latest",
+        "osv-scanner",
+        "R on macos-latest",
+        "cargo-deny"
+      ],
+      "checks": 66
     },
     {
       "repo": "wickra-genome",
@@ -632,6 +705,26 @@
       "created": "2026-12-01T08:34:36Z",
       "failing": [],
       "checks": 4
+    },
+    {
+      "repo": "wickra-impact",
+      "number": 136,
+      "title": "deps(npm): bump es-toolkit from 1.52.0 to 1.54.0 in /bindings/node",
+      "url": "https://github.com/wickra-lib/wickra-impact/pull/136",
+      "created": "2026-12-23T03:12:54Z",
+      "failing": [
+        "ci-ok",
+        "R on macos-latest",
+        "Test (macos-latest, --all-features)",
+        "Test (macos-latest, --no-default-features)",
+        "osv-scanner",
+        "cargo-deny",
+        "Python 3.9 on macos-latest",
+        "Node 22 on macos-latest",
+        "Python 3.12 on macos-latest",
+        "Node 24 on macos-latest"
+      ],
+      "checks": 66
     },
     {
       "repo": "wickra-impact",
@@ -875,6 +968,20 @@
     },
     {
       "repo": "wickra-radar",
+      "number": 175,
+      "title": "deps(npm): bump es-toolkit from 1.52.0 to 1.54.0 in /bindings/node",
+      "url": "https://github.com/wickra-lib/wickra-radar/pull/175",
+      "created": "2026-12-23T04:02:37Z",
+      "failing": [
+        "ci-ok",
+        "Python 3.12 on macos-latest",
+        "cargo-deny",
+        "Python 3.11 on macos-latest"
+      ],
+      "checks": 65
+    },
+    {
+      "repo": "wickra-radar",
       "number": 174,
       "title": "deps(actions): bump the github-actions group with 13 updates",
       "url": "https://github.com/wickra-lib/wickra-radar/pull/174",
@@ -993,6 +1100,22 @@
       "created": "2026-12-01T06:36:16Z",
       "failing": [],
       "checks": 4
+    },
+    {
+      "repo": "wickra-shazam",
+      "number": 179,
+      "title": "deps(npm): bump es-toolkit from 1.52.0 to 1.54.0 in /bindings/node",
+      "url": "https://github.com/wickra-lib/wickra-shazam/pull/179",
+      "created": "2026-12-23T03:06:38Z",
+      "failing": [
+        "ci-ok",
+        "R on macos-latest",
+        "Node 22 on macos-latest",
+        "Go on macos-latest",
+        "Test (macos-latest, --no-default-features)",
+        "cargo-deny"
+      ],
+      "checks": 65
     },
     {
       "repo": "wickra-shazam",
@@ -1160,14 +1283,36 @@
     },
     {
       "repo": "wickra-terminal",
-      "number": 190,
-      "title": "deps(web): bump vite from 8.3.5 to 8.4.4 in /web",
-      "url": "https://github.com/wickra-lib/wickra-terminal/pull/190",
-      "created": "2026-12-17T00:50:03Z",
+      "number": 192,
+      "title": "deps(web): bump vite from 8.3.5 to 8.4.5 in /web",
+      "url": "https://github.com/wickra-lib/wickra-terminal/pull/192",
+      "created": "2026-12-23T03:32:29Z",
       "failing": [
         "ci-ok",
-        "Format & Clippy (macos-latest)",
+        "C ABI on macos-latest",
+        "Go stable on macos-latest",
+        "Python 3.13 on macos-latest",
+        "Java on macos-latest",
         "C# on macos-latest",
+        "R on macos-latest",
+        "Supply-chain (cargo-deny + osv-scanner)"
+      ],
+      "checks": 69
+    },
+    {
+      "repo": "wickra-terminal",
+      "number": 191,
+      "title": "deps(npm): bump es-toolkit from 1.52.0 to 1.54.0 in /bindings/node",
+      "url": "https://github.com/wickra-lib/wickra-terminal/pull/191",
+      "created": "2026-12-23T03:29:10Z",
+      "failing": [
+        "ci-ok",
+        "Python 3.11 on macos-latest",
+        "Go stable on macos-latest",
+        "C ABI on macos-latest",
+        "Node 22 on macos-latest",
+        "Format & Clippy (macos-latest)",
+        "Python 3.13 on macos-latest",
         "Supply-chain (cargo-deny + osv-scanner)"
       ],
       "checks": 69
@@ -1230,6 +1375,23 @@
       "created": "2026-12-01T07:49:55Z",
       "failing": [],
       "checks": 5
+    },
+    {
+      "repo": "wickra-timemachine",
+      "number": 129,
+      "title": "deps(npm): bump es-toolkit from 1.52.0 to 1.54.0 in /bindings/node",
+      "url": "https://github.com/wickra-lib/wickra-timemachine/pull/129",
+      "created": "2026-12-23T04:01:30Z",
+      "failing": [
+        "ci-ok",
+        "Node 24 on macos-latest",
+        "osv-scanner",
+        "R on macos-latest",
+        "Go on macos-latest",
+        "cargo-deny",
+        "C# on macos-latest"
+      ],
+      "checks": 66
     },
     {
       "repo": "wickra-timemachine",
@@ -1358,6 +1520,27 @@
     },
     {
       "repo": "wickra-xray",
+      "number": 215,
+      "title": "deps(web): bump vite from 8.3.5 to 8.4.5 in /web",
+      "url": "https://github.com/wickra-lib/wickra-xray/pull/215",
+      "created": "2026-12-23T03:06:03Z",
+      "failing": [
+        "ci-ok",
+        "osv-scanner",
+        "Node 24 on macos-latest",
+        "Node 22 on macos-latest",
+        "C# on macos-latest",
+        "Python 3.13 on macos-latest",
+        "R on macos-latest",
+        "Go on macos-latest",
+        "cargo-deny",
+        "C ABI on macos-latest",
+        "Test (macos-latest, --all-features)"
+      ],
+      "checks": 66
+    },
+    {
+      "repo": "wickra-xray",
       "number": 214,
       "title": "deps(nuget): Bump the nuget group with 1 update",
       "url": "https://github.com/wickra-lib/wickra-xray/pull/214",
@@ -1430,6 +1613,22 @@
       "created": "2026-12-01T08:37:56Z",
       "failing": [],
       "checks": 4
+    },
+    {
+      "repo": "wickra-zk",
+      "number": 124,
+      "title": "deps(npm): bump es-toolkit from 1.52.0 to 1.54.0 in /bindings/node",
+      "url": "https://github.com/wickra-lib/wickra-zk/pull/124",
+      "created": "2026-12-23T03:14:55Z",
+      "failing": [
+        "ci-ok",
+        "cargo-deny",
+        "R on macos-latest",
+        "Python 3.11 on macos-latest",
+        "Python 3.12 on macos-latest",
+        "Python 3.13 on macos-latest"
+      ],
+      "checks": 60
     },
     {
       "repo": "wickra-zk",
@@ -1772,6 +1971,204 @@
       "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
     },
     {
+      "repo": "wickra-timemachine",
+      "kind": "Dependabot",
+      "severity": "high",
+      "number": 5,
+      "url": "https://github.com/wickra-lib/wickra-timemachine/security/dependabot/5",
+      "created": "2026-12-23T03:58:21Z",
+      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
+    },
+    {
+      "repo": "wickra-radar",
+      "kind": "Dependabot",
+      "severity": "high",
+      "number": 3,
+      "url": "https://github.com/wickra-lib/wickra-radar/security/dependabot/3",
+      "created": "2026-12-23T03:45:05Z",
+      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
+    },
+    {
+      "repo": "wickra-compile",
+      "kind": "Dependabot",
+      "severity": "high",
+      "number": 3,
+      "url": "https://github.com/wickra-lib/wickra-compile/security/dependabot/3",
+      "created": "2026-12-23T03:37:25Z",
+      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
+    },
+    {
+      "repo": "wickra-feature-store",
+      "kind": "Dependabot",
+      "severity": "high",
+      "number": 5,
+      "url": "https://github.com/wickra-lib/wickra-feature-store/security/dependabot/5",
+      "created": "2026-12-23T03:36:25Z",
+      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
+    },
+    {
+      "repo": "wickra-backtest",
+      "kind": "Dependabot",
+      "severity": "high",
+      "number": 94,
+      "url": "https://github.com/wickra-lib/wickra-backtest/security/dependabot/94",
+      "created": "2026-12-23T03:35:33Z",
+      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
+    },
+    {
+      "repo": "wickra-screener",
+      "kind": "Dependabot",
+      "severity": "high",
+      "number": 4,
+      "url": "https://github.com/wickra-lib/wickra-screener/security/dependabot/4",
+      "created": "2026-12-23T03:27:21Z",
+      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
+    },
+    {
+      "repo": "wickra-benchmark",
+      "kind": "Dependabot",
+      "severity": "high",
+      "number": 2,
+      "url": "https://github.com/wickra-lib/wickra-benchmark/security/dependabot/2",
+      "created": "2026-12-23T03:26:55Z",
+      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
+    },
+    {
+      "repo": "wickra-exchange",
+      "kind": "Dependabot",
+      "severity": "high",
+      "number": 4,
+      "url": "https://github.com/wickra-lib/wickra-exchange/security/dependabot/4",
+      "created": "2026-12-23T03:25:50Z",
+      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
+    },
+    {
+      "repo": "wickra-terminal",
+      "kind": "Dependabot",
+      "severity": "high",
+      "number": 7,
+      "url": "https://github.com/wickra-lib/wickra-terminal/security/dependabot/7",
+      "created": "2026-12-23T03:23:47Z",
+      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
+    },
+    {
+      "repo": "wickra-strategy-ci",
+      "kind": "Dependabot",
+      "severity": "high",
+      "number": 3,
+      "url": "https://github.com/wickra-lib/wickra-strategy-ci/security/dependabot/3",
+      "created": "2026-12-23T03:19:26Z",
+      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
+    },
+    {
+      "repo": "wickra-darwin",
+      "kind": "Dependabot",
+      "severity": "high",
+      "number": 5,
+      "url": "https://github.com/wickra-lib/wickra-darwin/security/dependabot/5",
+      "created": "2026-12-23T03:19:09Z",
+      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
+    },
+    {
+      "repo": "wickra-verify",
+      "kind": "Dependabot",
+      "severity": "high",
+      "number": 3,
+      "url": "https://github.com/wickra-lib/wickra-verify/security/dependabot/3",
+      "created": "2026-12-23T03:14:29Z",
+      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
+    },
+    {
+      "repo": "wickra-zk",
+      "kind": "Dependabot",
+      "severity": "high",
+      "number": 13,
+      "url": "https://github.com/wickra-lib/wickra-zk/security/dependabot/13",
+      "created": "2026-12-23T03:12:46Z",
+      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
+    },
+    {
+      "repo": "wickra-copilot",
+      "kind": "Dependabot",
+      "severity": "high",
+      "number": 3,
+      "url": "https://github.com/wickra-lib/wickra-copilot/security/dependabot/3",
+      "created": "2026-12-23T03:11:54Z",
+      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
+    },
+    {
+      "repo": "wickra-impact",
+      "kind": "Dependabot",
+      "severity": "high",
+      "number": 5,
+      "url": "https://github.com/wickra-lib/wickra-impact/security/dependabot/5",
+      "created": "2026-12-23T03:10:51Z",
+      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
+    },
+    {
+      "repo": "wickra-proof",
+      "kind": "Dependabot",
+      "severity": "high",
+      "number": 3,
+      "url": "https://github.com/wickra-lib/wickra-proof/security/dependabot/3",
+      "created": "2026-12-23T03:10:49Z",
+      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
+    },
+    {
+      "repo": "wickra-synth",
+      "kind": "Dependabot",
+      "severity": "high",
+      "number": 3,
+      "url": "https://github.com/wickra-lib/wickra-synth/security/dependabot/3",
+      "created": "2026-12-23T03:10:47Z",
+      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
+    },
+    {
+      "repo": "wickra-genome",
+      "kind": "Dependabot",
+      "severity": "high",
+      "number": 4,
+      "url": "https://github.com/wickra-lib/wickra-genome/security/dependabot/4",
+      "created": "2026-12-23T03:08:53Z",
+      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
+    },
+    {
+      "repo": "wickra-gym",
+      "kind": "Dependabot",
+      "severity": "high",
+      "number": 5,
+      "url": "https://github.com/wickra-lib/wickra-gym/security/dependabot/5",
+      "created": "2026-12-23T03:06:19Z",
+      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
+    },
+    {
+      "repo": "wickra-shazam",
+      "kind": "Dependabot",
+      "severity": "high",
+      "number": 3,
+      "url": "https://github.com/wickra-lib/wickra-shazam/security/dependabot/3",
+      "created": "2026-12-23T03:05:29Z",
+      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
+    },
+    {
+      "repo": "wickra-xray",
+      "kind": "Dependabot",
+      "severity": "high",
+      "number": 18,
+      "url": "https://github.com/wickra-lib/wickra-xray/security/dependabot/18",
+      "created": "2026-12-23T03:04:57Z",
+      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
+    },
+    {
+      "repo": "wickra",
+      "kind": "Dependabot",
+      "severity": "high",
+      "number": 8,
+      "url": "https://github.com/wickra-lib/wickra/security/dependabot/8",
+      "created": "2026-12-23T03:01:00Z",
+      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
+    },
+    {
       "repo": "wickra-playground",
       "kind": "Dependabot",
       "severity": "high",
@@ -1842,6 +2239,15 @@
       "url": "https://github.com/wickra-lib/wickra/security/code-scanning/92",
       "created": "2026-06-10T01:47:18Z",
       "title": "Scorecard: Vulnerabilities"
+    },
+    {
+      "repo": "wickra-backtest",
+      "kind": "Dependabot",
+      "severity": "medium",
+      "number": 95,
+      "url": "https://github.com/wickra-lib/wickra-backtest/security/dependabot/95",
+      "created": "2026-12-23T07:08:13Z",
+      "title": "pillow in .github/requirements/bench.in: Pillow: ImageMath integer division and modulo can trigger a hardware exception"
     },
     {
       "repo": "wickra-backtest",
