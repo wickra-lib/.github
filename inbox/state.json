@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-23T12:10:36Z",
+  "scanned_at": "2026-12-23T21:55:37Z",
   "repos": 77,
   "dependabot": [
     {
@@ -834,10 +834,19 @@
     },
     {
       "repo": "wickra-playground",
-      "number": 55,
-      "title": "deps(npm): bump minimatch from 11.0.9 to 11.0.13",
-      "url": "https://github.com/wickra-lib/wickra-playground/pull/55",
-      "created": "2026-12-13T14:20:21Z",
+      "number": 57,
+      "title": "deps(npm): bump minimatch from 11.0.9 to 11.0.22",
+      "url": "https://github.com/wickra-lib/wickra-playground/pull/57",
+      "created": "2026-12-23T13:05:37Z",
+      "failing": [],
+      "checks": 9
+    },
+    {
+      "repo": "wickra-playground",
+      "number": 56,
+      "title": "deps(npm): bump vite from 8.3.5 to 8.4.5",
+      "url": "https://github.com/wickra-lib/wickra-playground/pull/56",
+      "created": "2026-12-23T13:05:26Z",
       "failing": [],
       "checks": 9
     },
@@ -2239,6 +2248,15 @@
       "url": "https://github.com/wickra-lib/wickra/security/code-scanning/92",
       "created": "2026-06-10T01:47:18Z",
       "title": "Scorecard: Vulnerabilities"
+    },
+    {
+      "repo": "wickra-playground",
+      "kind": "Dependabot",
+      "severity": "medium",
+      "number": 58,
+      "url": "https://github.com/wickra-lib/wickra-playground/security/dependabot/58",
+      "created": "2026-12-23T13:04:12Z",
+      "title": "postcss-selector-parser in package-lock.json: postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion"
     },
     {
       "repo": "wickra-backtest",
