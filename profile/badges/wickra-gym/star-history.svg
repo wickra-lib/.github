@@ -12,17 +12,17 @@
   <line x1="62" y1="46.0" x2="772" y2="46.0" stroke="#333a48" stroke-width="1"/>
   <line x1="62" y1="46" x2="62" y2="356" stroke="#8a93a6" stroke-width="1"/>
   <line x1="62" y1="356" x2="772" y2="356" stroke="#8a93a6" stroke-width="1"/>
-  <path d="M 62.0 356.0 C 71.1 338.8, 80.2 317.7, 89.3 304.3 C 105.8 280.1, 122.3 263.7, 138.8 252.7 C 197.4 213.4, 256.1 220.1, 314.7 201.0 C 363.1 185.3, 411.5 162.0, 459.9 149.3 C 563.5 122.3, 667.2 97.7, 770.8 97.7 C 771.2 97.7, 771.6 97.7, 772.0 97.7 L 772.0 356.0 L 62.0 356.0 Z" fill="#ffd866" fill-opacity="0.12"/>
-  <path d="M 62.0 356.0 C 71.1 338.8, 80.2 317.7, 89.3 304.3 C 105.8 280.1, 122.3 263.7, 138.8 252.7 C 197.4 213.4, 256.1 220.1, 314.7 201.0 C 363.1 185.3, 411.5 162.0, 459.9 149.3 C 563.5 122.3, 667.2 97.7, 770.8 97.7 C 771.2 97.7, 771.6 97.7, 772.0 97.7" fill="none" stroke="#ffd866" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M 62.0 356.0 C 71.1 338.8, 80.2 317.7, 89.3 304.3 C 105.8 280.2, 122.2 263.7, 138.7 252.7 C 197.3 213.4, 255.8 220.1, 314.4 201.0 C 362.7 185.3, 411.0 162.0, 459.3 149.3 C 562.8 122.3, 666.3 97.7, 769.9 97.7 C 770.6 97.7, 771.3 97.7, 772.0 97.7 L 772.0 356.0 L 62.0 356.0 Z" fill="#ffd866" fill-opacity="0.12"/>
+  <path d="M 62.0 356.0 C 71.1 338.8, 80.2 317.7, 89.3 304.3 C 105.8 280.2, 122.2 263.7, 138.7 252.7 C 197.3 213.4, 255.8 220.1, 314.4 201.0 C 362.7 185.3, 411.0 162.0, 459.3 149.3 C 562.8 122.3, 666.3 97.7, 769.9 97.7 C 770.6 97.7, 771.3 97.7, 772.0 97.7" fill="none" stroke="#ffd866" stroke-width="2" stroke-linejoin="round"/>
   <text x="50" y="362.0" fill="#8a93a6" font-size="17" text-anchor="end">0</text>
   <text x="50" y="258.7" fill="#8a93a6" font-size="17" text-anchor="end">2</text>
   <text x="50" y="155.3" fill="#8a93a6" font-size="17" text-anchor="end">4</text>
   <text x="50" y="52.0" fill="#8a93a6" font-size="17" text-anchor="end">6</text>
-  <text x="161.9" y="380" fill="#8a93a6" font-size="15" text-anchor="middle">Aug 2026</text>
-  <text x="290.9" y="380" fill="#8a93a6" font-size="15" text-anchor="middle">Sep 2026</text>
-  <text x="415.7" y="380" fill="#8a93a6" font-size="15" text-anchor="middle">Oct 2026</text>
-  <text x="544.7" y="380" fill="#8a93a6" font-size="15" text-anchor="middle">Nov 2026</text>
-  <text x="669.5" y="380" fill="#8a93a6" font-size="15" text-anchor="middle">Dec 2026</text>
+  <text x="161.8" y="380" fill="#8a93a6" font-size="15" text-anchor="middle">Aug 2026</text>
+  <text x="290.6" y="380" fill="#8a93a6" font-size="15" text-anchor="middle">Sep 2026</text>
+  <text x="415.2" y="380" fill="#8a93a6" font-size="15" text-anchor="middle">Oct 2026</text>
+  <text x="544.0" y="380" fill="#8a93a6" font-size="15" text-anchor="middle">Nov 2026</text>
+  <text x="668.7" y="380" fill="#8a93a6" font-size="15" text-anchor="middle">Dec 2026</text>
   </g>
   </g>
 </svg>
