@@ -12,18 +12,21 @@
 ---
 
 **Wickra is a family of 24 open-source trading libraries: a streaming-first
-indicator core and twenty-three data-driven products built on it.** Every one of
-them is a Rust core with a CLI and the same ten-language binding surface — native
-Python, Node.js and WASM, plus a C ABI for C, C++, C#, Go, Java and R — released
-to crates.io, PyPI, npm, NuGet, Maven Central, the Go module proxy and R-universe
-from one pipeline, and checked byte-for-byte across all ten languages by a golden
-corpus in every repository.
+indicator core and twenty-three data-driven products built on it.** Each is written
+once, in Rust. The core and twenty-one of the products are callable from ten
+languages — native Python, Node.js and WASM, plus a C ABI for C, C++, C#, Go, Java
+and R — and are released to crates.io, PyPI, npm, NuGet, Maven Central, the Go
+module proxy and R-universe from one pipeline. The other two are for bare metal:
+`wickra-embed`, a Rust crate with a C ABI, and `wickra-pico`, a firmware.
 
 > **▶ Live demos:** all 515 indicators over real Binance market data, in your
 > browser — **[live.wickra.org](https://live.wickra.org)**; a backtest whose
 > equity curve builds bar by bar — **[backtest-live.wickra.org](https://backtest-live.wickra.org)**;
 > one strategy spec running side by side in Python, Rust, JS and Go —
-> **[playground.wickra.org](https://playground.wickra.org)**. Zero backend, all of them.
+> **[play.wickra.org](https://play.wickra.org)**; the trading terminal —
+> **[terminal-web.wickra.org](https://terminal-web.wickra.org)**; footprint, order-book
+> heatmap and liquidation map — **[xray-web.wickra.org](https://xray-web.wickra.org)**.
+> Zero backend, all of them.
 
 **Site:** [wickra.org](https://wickra.org) · **Docs:** [docs.wickra.org](https://docs.wickra.org), and one site per product (table below)
 
@@ -136,7 +139,7 @@ latest published version; the docs column is its own documentation site.
     </tr>
     <tr>
       <td><a href="https://github.com/wickra-lib/wickra-darwin"><strong>wickra-darwin</strong></a></td>
-      <td>evolutionary strategy search at millions of backtests per second, mutating and crossing JSON specs across the 495-indicator space</td>
+      <td>evolutionary strategy search at hundreds of thousands of backtests per second, mutating and crossing JSON specs across the 495-indicator space</td>
       <td><a href="https://github.com/wickra-lib/wickra-darwin/releases/latest"><img src="https://raw.githubusercontent.com/wickra-lib/.github/main/profile/badges/wickra-darwin/release.svg" alt="release"></a></td>
       <td><a href="https://darwin.wickra.org">darwin.wickra.org</a></td>
     </tr>
@@ -294,20 +297,24 @@ The core, in every language:
 | Java (FFM) | `org.wickra:wickra` on Maven Central |
 | R (`.Call`) | `install.packages("wickra", repos = "https://wickra-lib.r-universe.dev")` |
 
-Every product installs the same way with its own name: `pip install
-wickra-<name>`, `npm install wickra-<name>` (and `wickra-<name>-wasm` for the
-browser), `cargo install wickra-<name>` for the CLI, `dotnet add package
-Wickra.<Name>`, `org.wickra:wickra-<name>` on Maven Central,
+The products with ten languages install the same way under their own names: `pip
+install wickra-<name>`, `npm install wickra-<name>` (and `wickra-<name>-wasm` for
+the browser), `dotnet add package Wickra.<Name>` (`WickraTerminal` and
+`WickraExchange` without the dot), `org.wickra:wickra-<name>` on Maven Central,
 `go get github.com/wickra-lib/wickra-<name>-go`, and the R package with the
-hyphen dropped (`wickracopilot`, `wickrafeaturestore`, …) from r-universe. The
-exact identifiers are the badges on each repository's README.
+hyphens dropped (`wickracopilot`, `wickrafeaturestore`, …) from r-universe. The
+command line tools come with `cargo install wickra-<name>`, for backtest, verify,
+proof, strategy-ci and benchmark with `wickra-<name>-cli`; `wickra-exchange` has
+none. The exact identifiers are behind the badges on each repository's README.
 
-No C compiler, no headers, no Rust toolchain required to install the native
-packages — pre-built on every supported platform. The C ABIs ship the same way:
-a ready-to-link header + shared/static library per platform on every release.
+The native packages are pre-built, so installing one needs no Rust toolchain, and
+in Python, Node.js, C# and Java no C compiler either; Go needs one for cgo, R when it
+installs from source. The C ABIs ship as a ready-to-link header and library per
+platform on every release. Linux, macOS and Windows are covered, but for
+`wickra-zk`, whose prover does not exist for Windows.
 
 **Supported versions, family-wide:** Rust 1.86 (1.87 for wickra-exchange and the
-products built on it) · Python 3.9 · Node.js 22 · WASM
+products built on it, 1.90 for wickra-zk) · Python 3.9 · Node.js 22 · WASM
 (any modern engine) · C99 · C++17 · .NET 8 · Go 1.23 · Java 22 · R ≥ 4.1 — the
 [Requirements page](https://docs.wickra.org/Requirements) has the per-language
 detail, and each product's README its own.
@@ -318,16 +325,19 @@ detail, and each product's README its own.
   machine that updates in O(1) per new data point — the same code for the
   backtest and the live tick, and the same numbers in every product above.
 - **Data, not code.** A strategy, a scan, a fingerprint, a proof — each is a
-  JSON spec the Rust core executes, so the same spec runs unchanged from any of
-  the ten languages and produces the same bytes.
-- **Identical across all 10 languages — proven, not promised.** Every
-  repository carries a golden corpus that CI replays through Rust, Python,
-  Node.js, WASM, C, C++, C#, Go, Java and R and compares byte-for-byte.
-- **Zero third-party dependencies in every language**, `unsafe`-forbidden Rust
-  cores, hash-locked CI, SHA-pinned actions, signed commits and build
-  provenance on every release — the same supply chain in all twenty-four repos.
-- **One release pipeline.** A tag publishes to every registry at once; the org
-  keeps a [version snapshot](https://github.com/wickra-lib/.github/tree/main/versions)
+  JSON spec the Rust core executes, so the same spec runs unchanged from any
+  language the product has.
+- **The same results in every language — checked, not promised.** Each repository
+  keeps a golden corpus of recorded inputs and results, and CI replays it through
+  every binding. The core is compared within a relative tolerance, because 53 of its
+  indicators call the platform's math library, which differs in the last bit; the
+  [FAQ](https://docs.wickra.org/FAQ) has the bounds.
+- **A short supply chain.** No third-party runtime dependencies in the packages,
+  but for NumPy in `wickra-gym`'s Python one; `unsafe`-forbidden Rust cores,
+  hash-locked CI, SHA-pinned actions, signed commits and build provenance on
+  releases.
+- **One release pipeline.** A tag publishes to every registry the repository is on;
+  the org keeps a [version snapshot](https://github.com/wickra-lib/.github/tree/main/versions)
   of what each registry actually holds.
 
 ## Sites and demos
@@ -336,7 +346,8 @@ detail, and each product's README its own.
 - [**webpage**](https://github.com/wickra-lib/webpage) — the marketing site, live at [**wickra.org**](https://wickra.org): landing page, live in-browser WASM demo, benchmarks
 - [**wickra-live**](https://github.com/wickra-lib/wickra-live) — [**live.wickra.org**](https://live.wickra.org), every indicator over a real Binance feed in the browser
 - [**wickra-backtest-live**](https://github.com/wickra-lib/wickra-backtest-live) — [**backtest-live.wickra.org**](https://backtest-live.wickra.org), the backtester compiled to WebAssembly
-- [**wickra-playground**](https://github.com/wickra-lib/wickra-playground) — [**playground.wickra.org**](https://playground.wickra.org), one StrategySpec side by side in Python, Rust, JS and Go
+- [**wickra-playground**](https://github.com/wickra-lib/wickra-playground) — [**play.wickra.org**](https://play.wickra.org), one StrategySpec side by side in Python, Rust, JS and Go; [playground.wickra.org](https://playground.wickra.org) says how it works
+- [**terminal-web.wickra.org**](https://terminal-web.wickra.org) and [**xray-web.wickra.org**](https://xray-web.wickra.org) — the browser versions of wickra-terminal and wickra-xray, built from those two repositories
 - **`wickra-<name>-site`** — one VitePress site per product, deployed at `<name>.wickra.org`; **`wickra-<name>-go`** — the published Go module of each product, mirrored from `bindings/go/` on every release
 
 ## Security
