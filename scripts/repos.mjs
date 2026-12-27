@@ -147,7 +147,7 @@ export const REPOS = [
 // ---------------------------------------------------------------------------
 export const STATIC = {
   'built-on': { label: 'built on', message: 'wickra', color: '3b82f6' },
-  status: { label: 'status', message: 'pre-release', color: 'orange' },
+  status: { label: 'status', message: 'pre-1.0', color: 'orange' },
   vitepress: { label: 'built with', message: 'VitePress', color: '5c73e7', logo: 'vite' },
   'vue-vite': { label: 'built with', message: 'Vue 3 + Vite', color: '42b883', logo: 'vuedotjs' },
   'zero-backend': { label: 'backend', message: 'zero', color: '22c55e' },
