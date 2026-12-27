@@ -262,7 +262,7 @@ latest published version; the docs column is its own documentation site.
   <tbody>
     <tr>
       <td><a href="https://github.com/wickra-lib/wickra-compile"><strong>wickra-compile</strong></a></td>
-      <td>compile a strategy spec into a standalone deployable: a WASM module, a self-contained binary, or a <code>no_std</code> artifact</td>
+      <td>turn a strategy spec into a Rust project that is ready to build: for WebAssembly, as a native program or as a <code>no_std</code> library</td>
       <td><a href="https://github.com/wickra-lib/wickra-compile/releases/latest"><img src="https://raw.githubusercontent.com/wickra-lib/.github/main/profile/badges/wickra-compile/release.svg" alt="release"></a></td>
       <td><a href="https://compile.wickra.org">compile.wickra.org</a></td>
     </tr>
