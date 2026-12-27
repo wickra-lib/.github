@@ -1,16 +1,16 @@
 {
-  "scanned_at": "2026-12-24T03:43:36Z",
+  "scanned_at": "2026-12-27T14:01:43Z",
   "owner": "wickra-lib",
   "stats": {
     "cargo": {
       "total": 658,
       "shared": 382,
-      "differing": 96
+      "differing": 97
     },
     "npm": {
       "total": 109,
       "shared": 109,
-      "differing": 0
+      "differing": 77
     },
     "maven": {
       "total": 2,
@@ -736,7 +736,7 @@
           "spki 0.8.1"
         ],
         "wickra-exchange": [
-          "ecdsa 0.17.0",
+          "ecdsa 0.17.1",
           "pkcs8 0.11.0",
           "sec1 0.8.1",
           "spki 0.8.1"
@@ -842,7 +842,7 @@
           "signature 3.0.0"
         ],
         "wickra-exchange": [
-          "ecdsa 0.17.0",
+          "ecdsa 0.17.1",
           "elliptic-curve 0.14.3",
           "hmac 0.13.0",
           "sha1 0.11.0",
@@ -1229,105 +1229,6 @@
         "ratatui-core 0.1.2",
         "ratatui-widgets 0.3.2",
         "unicode-truncate 2.0.1"
-      ]
-    },
-    {
-      "ecosystem": "cargo",
-      "name": "napi-derive-backend",
-      "byRepo": {
-        "wickra": "6.1.6",
-        "wickra-backtest": "8.0.0",
-        "wickra-benchmark": "8.0.0",
-        "wickra-compile": "8.0.0",
-        "wickra-copilot": "8.0.0",
-        "wickra-darwin": "8.0.0",
-        "wickra-exchange": "8.0.0",
-        "wickra-feature-store": "8.0.0",
-        "wickra-genome": "8.0.0",
-        "wickra-gym": "8.0.0",
-        "wickra-impact": "8.0.0",
-        "wickra-proof": "8.0.0",
-        "wickra-radar": "8.0.0",
-        "wickra-screener": "8.0.0",
-        "wickra-shazam": "8.0.0",
-        "wickra-strategy-ci": "8.0.0",
-        "wickra-synth": "8.0.0",
-        "wickra-terminal": "8.0.0",
-        "wickra-timemachine": "8.0.0",
-        "wickra-verify": "8.0.0",
-        "wickra-xray": "8.0.0",
-        "wickra-zk": "8.0.0"
-      },
-      "requiredBy": {
-        "wickra": [
-          "napi-derive 3.6.13"
-        ],
-        "wickra-backtest": [
-          "napi-derive 3.7.2"
-        ],
-        "wickra-benchmark": [
-          "napi-derive 3.7.2"
-        ],
-        "wickra-compile": [
-          "napi-derive 3.7.2"
-        ],
-        "wickra-copilot": [
-          "napi-derive 3.7.2"
-        ],
-        "wickra-darwin": [
-          "napi-derive 3.7.2"
-        ],
-        "wickra-exchange": [
-          "napi-derive 3.7.2"
-        ],
-        "wickra-feature-store": [
-          "napi-derive 3.7.2"
-        ],
-        "wickra-genome": [
-          "napi-derive 3.7.2"
-        ],
-        "wickra-gym": [
-          "napi-derive 3.7.2"
-        ],
-        "wickra-impact": [
-          "napi-derive 3.7.2"
-        ],
-        "wickra-proof": [
-          "napi-derive 3.7.2"
-        ],
-        "wickra-radar": [
-          "napi-derive 3.7.2"
-        ],
-        "wickra-screener": [
-          "napi-derive 3.7.2"
-        ],
-        "wickra-shazam": [
-          "napi-derive 3.7.2"
-        ],
-        "wickra-strategy-ci": [
-          "napi-derive 3.7.2"
-        ],
-        "wickra-synth": [
-          "napi-derive 3.7.2"
-        ],
-        "wickra-terminal": [
-          "napi-derive 3.7.2"
-        ],
-        "wickra-timemachine": [
-          "napi-derive 3.7.2"
-        ],
-        "wickra-verify": [
-          "napi-derive 3.7.2"
-        ],
-        "wickra-xray": [
-          "napi-derive 3.7.2"
-        ],
-        "wickra-zk": [
-          "napi-derive 3.7.2"
-        ]
-      },
-      "held": [
-        "napi-derive 3.6.13"
       ]
     },
     {
@@ -2127,7 +2028,7 @@
           "ecdsa 0.17.0"
         ],
         "wickra-exchange": [
-          "ecdsa 0.17.0"
+          "ecdsa 0.17.1"
         ],
         "wickra-genome": [
           "ecdsa 0.17.0"
@@ -2187,7 +2088,7 @@
           "pkcs8 0.11.0"
         ],
         "wickra-exchange": [
-          "ecdsa 0.17.0",
+          "ecdsa 0.17.1",
           "pkcs8 0.11.0"
         ],
         "wickra-genome": [
@@ -2408,6 +2309,126 @@
       "held": [
         "wasip2 1.0.4+wasi-0.2.12"
       ]
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@emnapi/core",
+      "byRepo": {
+        "wickra": "2.0.0-beta.3",
+        "wickra-backtest": "2.0.0-beta.3",
+        "wickra-benchmark": "1.9.2",
+        "wickra-compile": "1.9.2",
+        "wickra-copilot": "1.9.2",
+        "wickra-darwin": "1.9.2",
+        "wickra-exchange": "2.0.0-beta.3",
+        "wickra-feature-store": "1.9.2",
+        "wickra-genome": "1.9.2",
+        "wickra-gym": "1.9.2",
+        "wickra-impact": "1.9.2",
+        "wickra-proof": "2.0.0-beta.3",
+        "wickra-radar": "1.9.2",
+        "wickra-screener": "1.9.2",
+        "wickra-shazam": "1.9.2",
+        "wickra-strategy-ci": "1.9.2",
+        "wickra-synth": "2.0.0-beta.3",
+        "wickra-terminal": "1.9.2",
+        "wickra-timemachine": "1.9.2",
+        "wickra-verify": "1.9.2",
+        "wickra-xray": "1.9.2",
+        "wickra-zk": "1.9.2"
+      },
+      "requiredBy": {},
+      "held": null
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@emnapi/runtime",
+      "byRepo": {
+        "wickra": "2.0.0-beta.3",
+        "wickra-backtest": "2.0.0-beta.3",
+        "wickra-benchmark": "1.9.2",
+        "wickra-compile": "1.9.2",
+        "wickra-copilot": "1.9.2",
+        "wickra-darwin": "1.9.2",
+        "wickra-exchange": "2.0.0-beta.3",
+        "wickra-feature-store": "1.9.2",
+        "wickra-genome": "1.9.2",
+        "wickra-gym": "1.9.2",
+        "wickra-impact": "1.9.2",
+        "wickra-proof": "2.0.0-beta.3",
+        "wickra-radar": "1.9.2",
+        "wickra-screener": "1.9.2",
+        "wickra-shazam": "1.9.2",
+        "wickra-strategy-ci": "1.9.2",
+        "wickra-synth": "2.0.0-beta.3",
+        "wickra-terminal": "1.9.2",
+        "wickra-timemachine": "1.9.2",
+        "wickra-verify": "1.9.2",
+        "wickra-xray": "1.9.2",
+        "wickra-zk": "1.9.2"
+      },
+      "requiredBy": {},
+      "held": null
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@emnapi/wasi-threads",
+      "byRepo": {
+        "wickra": "2.2.0",
+        "wickra-backtest": "2.2.0",
+        "wickra-benchmark": "1.2.1",
+        "wickra-compile": "1.2.1",
+        "wickra-copilot": "1.2.1",
+        "wickra-darwin": "1.2.1",
+        "wickra-exchange": "2.2.0",
+        "wickra-feature-store": "1.2.1",
+        "wickra-genome": "1.2.1",
+        "wickra-gym": "1.2.1",
+        "wickra-impact": "1.2.1",
+        "wickra-proof": "2.2.0",
+        "wickra-radar": "1.2.1",
+        "wickra-screener": "1.2.1",
+        "wickra-shazam": "1.2.1",
+        "wickra-strategy-ci": "1.2.1",
+        "wickra-synth": "2.2.0",
+        "wickra-terminal": "1.2.1",
+        "wickra-timemachine": "1.2.1",
+        "wickra-verify": "1.2.1",
+        "wickra-xray": "1.2.1",
+        "wickra-zk": "1.2.1"
+      },
+      "requiredBy": {},
+      "held": null
+    },
+    {
+      "ecosystem": "npm",
+      "name": "argparse",
+      "byRepo": {
+        "wickra": "3.0.4",
+        "wickra-backtest": "3.0.4",
+        "wickra-benchmark": "2.0.1",
+        "wickra-compile": "2.0.1",
+        "wickra-copilot": "2.0.1",
+        "wickra-darwin": "2.0.1",
+        "wickra-exchange": "3.0.4",
+        "wickra-feature-store": "2.0.1",
+        "wickra-genome": "2.0.1",
+        "wickra-gym": "2.0.1",
+        "wickra-impact": "2.0.1",
+        "wickra-proof": "3.0.4",
+        "wickra-radar": "2.0.1",
+        "wickra-screener": "2.0.1",
+        "wickra-shazam": "2.0.1",
+        "wickra-strategy-ci": "2.0.1",
+        "wickra-synth": "3.0.4",
+        "wickra-terminal": "2.0.1",
+        "wickra-timemachine": "2.0.1",
+        "wickra-verify": "2.0.1",
+        "wickra-xray": "2.0.1",
+        "wickra-zk": "2.0.1"
+      },
+      "requiredBy": {},
+      "held": null
     }
   ],
   "repos": {
@@ -2466,9 +2487,9 @@
         "version": "0.5.1",
         "requiredBy": [
           "statrs 0.18.0",
-          "wickra 2.2.1",
-          "wickra-core 2.2.1",
-          "wickra-data 2.2.1"
+          "wickra 2.2.2",
+          "wickra-core 2.2.2",
+          "wickra-data 2.2.2"
         ]
       },
       {
@@ -2523,7 +2544,7 @@
         "name": "bitflags",
         "version": "2.13.2",
         "requiredBy": [
-          "napi 3.15.0",
+          "napi 3.16.3",
           "nix 0.31.3",
           "openssl 0.10.81",
           "proptest 1.11.0",
@@ -2555,7 +2576,7 @@
         "name": "bytemuck",
         "version": "1.25.2",
         "requiredBy": [
-          "wickra-python 2.2.1"
+          "wickra-python 2.2.2"
         ]
       },
       {
@@ -2706,7 +2727,7 @@
         "name": "codspeed-criterion-compat",
         "version": "5.0.2",
         "requiredBy": [
-          "wickra 2.2.1"
+          "wickra 2.2.2"
         ]
       },
       {
@@ -2734,7 +2755,7 @@
         "name": "console_error_panic_hook",
         "version": "0.1.7",
         "requiredBy": [
-          "wickra-wasm 2.2.1"
+          "wickra-wasm 2.2.2"
         ]
       },
       {
@@ -2752,8 +2773,8 @@
         "name": "convert_case",
         "version": "0.12.0",
         "requiredBy": [
-          "napi-derive 3.6.13",
-          "napi-derive-backend 6.1.6"
+          "napi-derive 3.7.2",
+          "napi-derive-backend 8.0.0"
         ]
       },
       {
@@ -2792,7 +2813,7 @@
         "name": "criterion",
         "version": "0.8.2",
         "requiredBy": [
-          "wickra-bench 2.2.1"
+          "wickra-bench 2.2.2"
         ]
       },
       {
@@ -2866,7 +2887,7 @@
         "name": "csv",
         "version": "1.4.0",
         "requiredBy": [
-          "wickra-data 2.2.1"
+          "wickra-data 2.2.2"
         ]
       },
       {
@@ -2884,8 +2905,7 @@
         "name": "ctor",
         "version": "1.0.13",
         "requiredBy": [
-          "napi 3.15.0",
-          "napi-derive 3.6.13"
+          "napi 3.16.3"
         ]
       },
       {
@@ -3008,7 +3028,7 @@
         "name": "futures",
         "version": "0.3.34",
         "requiredBy": [
-          "napi 3.15.0"
+          "napi 3.16.3"
         ]
       },
       {
@@ -3093,7 +3113,7 @@
           "futures-executor 0.3.34",
           "js-sys 0.3.105",
           "tokio-tungstenite 0.30.0",
-          "wickra-data 2.2.1"
+          "wickra-data 2.2.2"
         ]
       },
       {
@@ -3320,7 +3340,7 @@
         "requiredBy": [
           "csv 1.4.0",
           "http 1.5.0",
-          "serde_json 1.0.154"
+          "serde_json 1.0.157"
         ]
       },
       {
@@ -3333,7 +3353,7 @@
           "wasm-bindgen-futures 0.4.78",
           "wasm-bindgen-test 0.3.78",
           "web-sys 0.3.105",
-          "wickra-wasm 2.2.1"
+          "wickra-wasm 2.2.2"
         ]
       },
       {
@@ -3342,7 +3362,7 @@
         "name": "kand",
         "version": "0.2.2",
         "requiredBy": [
-          "wickra-bench 2.2.1"
+          "wickra-bench 2.2.2"
         ]
       },
       {
@@ -3359,7 +3379,7 @@
           "getrandom 0.4.3",
           "is-terminal 0.4.17",
           "mio 1.2.3",
-          "napi 3.15.0",
+          "napi 3.16.3",
           "native-tls 0.2.18",
           "nix 0.31.3",
           "openssl 0.10.81",
@@ -3435,7 +3455,7 @@
           "futures-util 0.3.34",
           "regex 1.13.1",
           "regex-automata 0.4.18",
-          "serde_json 1.0.154",
+          "serde_json 1.0.157",
           "winnow 1.0.4"
         ]
       },
@@ -3461,37 +3481,37 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "napi",
-        "version": "3.15.0",
+        "version": "3.16.3",
         "requiredBy": [
-          "wickra-node 2.2.1"
+          "wickra-node 2.2.2"
         ]
       },
       {
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "napi-build",
-        "version": "2.6.0",
+        "version": "2.7.0",
         "requiredBy": [
-          "napi 3.15.0",
-          "wickra-node 2.2.1"
+          "napi 3.16.3",
+          "wickra-node 2.2.2"
         ]
       },
       {
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "napi-derive",
-        "version": "3.6.13",
+        "version": "3.7.2",
         "requiredBy": [
-          "wickra-node 2.2.1"
+          "wickra-node 2.2.2"
         ]
       },
       {
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "napi-derive-backend",
-        "version": "6.1.6",
+        "version": "8.0.0",
         "requiredBy": [
-          "napi-derive 3.6.13"
+          "napi-derive 3.7.2"
         ]
       },
       {
@@ -3500,7 +3520,7 @@
         "name": "napi-sys",
         "version": "3.4.1",
         "requiredBy": [
-          "napi 3.15.0"
+          "napi 3.16.3"
         ]
       },
       {
@@ -3513,7 +3533,7 @@
           "tokio-tungstenite 0.30.0",
           "tungstenite 0.30.0",
           "ureq 2.12.1",
-          "wickra-data 2.2.1"
+          "wickra-data 2.2.2"
         ]
       },
       {
@@ -3531,7 +3551,7 @@
         "name": "nohash-hasher",
         "version": "0.2.0",
         "requiredBy": [
-          "napi 3.15.0"
+          "napi 3.16.3"
         ]
       },
       {
@@ -3669,7 +3689,7 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "pin-project-lite",
-        "version": "0.2.17",
+        "version": "0.2.19",
         "requiredBy": [
           "futures-util 0.3.34",
           "tokio 1.54.1"
@@ -3758,14 +3778,14 @@
           "async-trait 0.1.92",
           "displaydoc 0.2.7",
           "futures-macro 0.3.34",
-          "napi-derive 3.6.13",
-          "napi-derive-backend 6.1.6",
+          "napi-derive 3.7.2",
+          "napi-derive-backend 8.0.0",
           "num_enum_derive 0.7.6",
           "openssl-macros 0.1.1",
           "pyo3-macros 0.30.1",
           "pyo3-macros-backend 0.30.1",
           "quote 1.0.47",
-          "serde_derive 1.0.229",
+          "serde_derive 1.0.230",
           "syn 2.0.119",
           "syn 3.0.6",
           "synstructure 0.14.0",
@@ -3785,8 +3805,8 @@
         "name": "proptest",
         "version": "1.11.0",
         "requiredBy": [
-          "wickra 2.2.1",
-          "wickra-core 2.2.1"
+          "wickra 2.2.2",
+          "wickra-core 2.2.2"
         ]
       },
       {
@@ -3795,7 +3815,7 @@
         "name": "pyo3",
         "version": "0.30.1",
         "requiredBy": [
-          "wickra-python 2.2.1"
+          "wickra-python 2.2.2"
         ]
       },
       {
@@ -3853,13 +3873,13 @@
           "async-trait 0.1.92",
           "displaydoc 0.2.7",
           "futures-macro 0.3.34",
-          "napi-derive 3.6.13",
-          "napi-derive-backend 6.1.6",
+          "napi-derive 3.7.2",
+          "napi-derive-backend 8.0.0",
           "num_enum_derive 0.7.6",
           "openssl-macros 0.1.1",
           "pyo3-macros 0.30.1",
           "pyo3-macros-backend 0.30.1",
-          "serde_derive 1.0.229",
+          "serde_derive 1.0.230",
           "syn 2.0.119",
           "syn 3.0.6",
           "synstructure 0.14.0",
@@ -3959,7 +3979,7 @@
         "requiredBy": [
           "codspeed-criterion-compat-walltime 5.0.2",
           "criterion 0.8.2",
-          "wickra-core 2.2.1"
+          "wickra-core 2.2.2"
         ]
       },
       {
@@ -4008,7 +4028,7 @@
         "name": "rustc-hash",
         "version": "2.1.3",
         "requiredBy": [
-          "napi 3.15.0"
+          "napi 3.16.3"
         ]
       },
       {
@@ -4091,26 +4111,26 @@
         "name": "semver",
         "version": "1.0.28",
         "requiredBy": [
-          "napi-derive-backend 6.1.6"
+          "napi-derive-backend 8.0.0"
         ]
       },
       {
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde",
-        "version": "1.0.229",
+        "version": "1.0.230",
         "requiredBy": [
           "ciborium 0.2.2",
           "codspeed 5.0.2",
           "codspeed-criterion-compat-walltime 5.0.2",
           "criterion 0.8.2",
           "serde-wasm-bindgen 0.6.5",
-          "serde_json 1.0.154",
+          "serde_json 1.0.157",
           "tinytemplate 1.2.1",
           "url 2.5.9",
           "wasm-bindgen-test 0.3.78",
-          "wickra-data 2.2.1",
-          "wickra-wasm 2.2.1",
+          "wickra-data 2.2.2",
+          "wickra-wasm 2.2.2",
           "yata 0.7.0"
         ]
       },
@@ -4120,18 +4140,18 @@
         "name": "serde-wasm-bindgen",
         "version": "0.6.5",
         "requiredBy": [
-          "wickra-wasm 2.2.1"
+          "wickra-wasm 2.2.2"
         ]
       },
       {
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde_core",
-        "version": "1.0.229",
+        "version": "1.0.230",
         "requiredBy": [
           "csv 1.4.0",
-          "serde 1.0.229",
-          "serde_json 1.0.154",
+          "serde 1.0.230",
+          "serde_json 1.0.157",
           "toml_datetime 1.1.1+spec-1.1.0"
         ]
       },
@@ -4139,26 +4159,26 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde_derive",
-        "version": "1.0.229",
+        "version": "1.0.230",
         "requiredBy": [
           "codspeed-criterion-compat-walltime 5.0.2",
-          "serde 1.0.229",
-          "serde_core 1.0.229"
+          "serde 1.0.230",
+          "serde_core 1.0.230"
         ]
       },
       {
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde_json",
-        "version": "1.0.154",
+        "version": "1.0.157",
         "requiredBy": [
           "codspeed 5.0.2",
           "codspeed-criterion-compat-walltime 5.0.2",
           "criterion 0.8.2",
           "tinytemplate 1.2.1",
           "wasm-bindgen-test 0.3.78",
-          "wickra-data 2.2.1",
-          "wickra-examples 2.2.1"
+          "wickra-data 2.2.2",
+          "wickra-examples 2.2.2"
         ]
       },
       {
@@ -4245,11 +4265,11 @@
           "async-trait 0.1.92",
           "displaydoc 0.2.7",
           "futures-macro 0.3.34",
-          "napi-derive 3.6.13",
-          "napi-derive-backend 6.1.6",
+          "napi-derive 3.7.2",
+          "napi-derive-backend 8.0.0",
           "pyo3-macros 0.30.1",
           "pyo3-macros-backend 0.30.1",
-          "serde_derive 1.0.229",
+          "serde_derive 1.0.230",
           "synstructure 0.14.0",
           "thiserror-impl 2.0.21",
           "tokio-macros 2.7.2",
@@ -4276,7 +4296,7 @@
         "name": "ta",
         "version": "0.5.0",
         "requiredBy": [
-          "wickra-bench 2.2.1"
+          "wickra-bench 2.2.2"
         ]
       },
       {
@@ -4297,7 +4317,7 @@
           "native-tls 0.2.18",
           "proptest 1.11.0",
           "rusty-fork 0.3.1",
-          "wickra-data 2.2.1"
+          "wickra-data 2.2.2"
         ]
       },
       {
@@ -4308,8 +4328,8 @@
         "requiredBy": [
           "kand 0.2.2",
           "tungstenite 0.30.0",
-          "wickra-core 2.2.1",
-          "wickra-data 2.2.1"
+          "wickra-core 2.2.2",
+          "wickra-data 2.2.2"
         ]
       },
       {
@@ -4348,11 +4368,11 @@
         "requiredBy": [
           "tokio-native-tls 0.3.1",
           "tokio-tungstenite 0.30.0",
-          "wickra-c 2.2.1",
-          "wickra-data 2.2.1",
-          "wickra-examples 2.2.1",
-          "wickra-node 2.2.1",
-          "wickra-python 2.2.1"
+          "wickra-c 2.2.2",
+          "wickra-data 2.2.2",
+          "wickra-examples 2.2.2",
+          "wickra-node 2.2.2",
+          "wickra-python 2.2.2"
         ]
       },
       {
@@ -4379,7 +4399,7 @@
         "name": "tokio-tungstenite",
         "version": "0.30.0",
         "requiredBy": [
-          "wickra-data 2.2.1"
+          "wickra-data 2.2.2"
         ]
       },
       {
@@ -4442,6 +4462,7 @@
         "name": "unicode-ident",
         "version": "1.0.26",
         "requiredBy": [
+          "napi-derive 3.7.2",
           "proc-macro2 1.0.107",
           "syn 2.0.119",
           "syn 3.0.6",
@@ -4463,7 +4484,7 @@
         "name": "ureq",
         "version": "2.12.1",
         "requiredBy": [
-          "wickra-data 2.2.1"
+          "wickra-data 2.2.2"
         ]
       },
       {
@@ -4473,7 +4494,7 @@
         "version": "2.5.9",
         "requiredBy": [
           "ureq 2.12.1",
-          "wickra-data 2.2.1"
+          "wickra-data 2.2.2"
         ]
       },
       {
@@ -4546,7 +4567,7 @@
           "wasm-bindgen-futures 0.4.78",
           "wasm-bindgen-test 0.3.78",
           "web-sys 0.3.105",
-          "wickra-wasm 2.2.1"
+          "wickra-wasm 2.2.2"
         ]
       },
       {
@@ -4592,7 +4613,7 @@
         "name": "wasm-bindgen-test",
         "version": "0.3.78",
         "requiredBy": [
-          "wickra-wasm 2.2.1"
+          "wickra-wasm 2.2.2"
         ]
       },
       {
@@ -4723,7 +4744,7 @@
         "name": "yata",
         "version": "0.7.0",
         "requiredBy": [
-          "wickra-bench 2.2.1"
+          "wickra-bench 2.2.2"
         ]
       },
       {
@@ -4828,525 +4849,504 @@
         "name": "zmij",
         "version": "1.0.23",
         "requiredBy": [
-          "serde_json 1.0.154"
+          "serde_json 1.0.157"
         ]
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@emnapi/core",
-        "version": "1.11.2",
+        "version": "2.0.0-beta.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@emnapi/runtime",
-        "version": "1.11.2",
+        "version": "2.0.0-beta.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@emnapi/wasi-threads",
-        "version": "1.2.2",
+        "version": "2.2.0",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/ansi",
-        "version": "2.0.8",
+        "version": "2.1.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/checkbox",
-        "version": "5.2.5",
+        "version": "5.3.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/confirm",
-        "version": "6.3.2",
+        "version": "6.4.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/core",
-        "version": "12.0.3",
+        "version": "12.1.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/editor",
-        "version": "5.3.3",
+        "version": "5.5.0",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/expand",
-        "version": "5.1.5",
+        "version": "5.2.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/external-editor",
-        "version": "3.0.5",
+        "version": "3.1.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/figures",
-        "version": "2.0.9",
+        "version": "2.1.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/input",
-        "version": "5.1.6",
+        "version": "5.2.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/number",
-        "version": "4.2.3",
+        "version": "4.3.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/password",
-        "version": "5.2.2",
+        "version": "5.3.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/prompts",
-        "version": "8.7.2",
+        "version": "8.8.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/rawlist",
-        "version": "5.3.5",
+        "version": "5.4.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/search",
-        "version": "4.3.3",
+        "version": "4.4.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/select",
-        "version": "5.2.5",
+        "version": "5.3.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/type",
-        "version": "4.1.1",
+        "version": "4.3.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/cli",
-        "version": "3.10.9",
+        "version": "3.11.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/cross-toolchain",
-        "version": "1.0.3",
+        "version": "1.0.5",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-android-arm-eabi",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-android-arm64",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-darwin-arm64",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-darwin-x64",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-freebsd-x64",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-arm-gnueabihf",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-arm64-gnu",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-arm64-musl",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-ppc64-gnu",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-riscv64-gnu",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-s390x-gnu",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-x64-gnu",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-x64-musl",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-wasm32-wasi",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-win32-arm64-msvc",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-win32-ia32-msvc",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-win32-x64-msvc",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-android-arm-eabi",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-android-arm64",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-darwin-arm64",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-darwin-x64",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-freebsd-x64",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-arm-gnueabihf",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-arm64-gnu",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-arm64-musl",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-ppc64-gnu",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-s390x-gnu",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-x64-gnu",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-x64-musl",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-wasm32-wasi",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-win32-arm64-msvc",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-win32-ia32-msvc",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-win32-x64-msvc",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-runtime",
-        "version": "1.2.4",
+        "version": "1.2.7",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-android-arm-eabi",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-android-arm64",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-darwin-arm64",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-darwin-x64",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-freebsd-x64",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-linux-arm64-gnu",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-linux-arm64-musl",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-linux-x64-gnu",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-linux-x64-musl",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-wasm32-wasi",
-        "version": "1.1.0",
-        "requiredBy": null
-      },
-      {
-        "ecosystem": "npm",
-        "source": "bindings/node/package-lock.json",
-        "name": "@emnapi/core",
-        "version": "1.9.2",
-        "requiredBy": null
-      },
-      {
-        "ecosystem": "npm",
-        "source": "bindings/node/package-lock.json",
-        "name": "@emnapi/runtime",
-        "version": "1.9.2",
-        "requiredBy": null
-      },
-      {
-        "ecosystem": "npm",
-        "source": "bindings/node/package-lock.json",
-        "name": "@emnapi/wasi-threads",
-        "version": "1.2.1",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-win32-arm64-msvc",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-win32-ia32-msvc",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-win32-x64-msvc",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
@@ -5465,14 +5465,14 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@tybys/wasm-util",
-        "version": "0.10.4",
+        "version": "0.10.5",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "argparse",
-        "version": "2.0.1",
+        "version": "3.0.4",
         "requiredBy": null
       },
       {
@@ -5528,7 +5528,7 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "es-toolkit",
-        "version": "1.52.0",
+        "version": "1.53.2",
         "requiredBy": null
       },
       {
@@ -5563,7 +5563,7 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "js-yaml",
-        "version": "5.4.2",
+        "version": "5.5.0",
         "requiredBy": null
       },
       {
@@ -5605,7 +5605,7 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "semver",
-        "version": "7.8.5",
+        "version": "7.8.6",
         "requiredBy": null
       },
       {
@@ -5619,7 +5619,7 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "tslib",
-        "version": "2.8.1",
+        "version": "2.9.1",
         "requiredBy": null
       },
       {
@@ -6754,7 +6754,7 @@
         "name": "itoa",
         "version": "1.0.19",
         "requiredBy": [
-          "serde_json 1.0.154"
+          "serde_json 1.0.157"
         ]
       },
       {
@@ -6875,7 +6875,7 @@
           "futures-util 0.3.34",
           "regex 1.13.2",
           "regex-automata 0.4.19",
-          "serde_json 1.0.154"
+          "serde_json 1.0.157"
         ]
       },
       {
@@ -7059,7 +7059,7 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "pin-project-lite",
-        "version": "0.2.18",
+        "version": "0.2.19",
         "requiredBy": [
           "futures-util 0.3.34"
         ]
@@ -7116,7 +7116,7 @@
           "quote 1.0.47",
           "ref-cast-impl 1.0.27",
           "schemars_derive 1.2.3",
-          "serde_derive 1.0.229",
+          "serde_derive 1.0.230",
           "serde_derive_internals 0.30.0",
           "syn 2.0.119",
           "syn 3.0.10",
@@ -7211,7 +7211,7 @@
           "pyo3-macros-backend 0.30.1",
           "ref-cast-impl 1.0.27",
           "schemars_derive 1.2.3",
-          "serde_derive 1.0.229",
+          "serde_derive 1.0.230",
           "serde_derive_internals 0.30.0",
           "syn 2.0.119",
           "syn 3.0.10",
@@ -7485,13 +7485,13 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde",
-        "version": "1.0.229",
+        "version": "1.0.230",
         "requiredBy": [
           "ciborium 0.2.2",
           "codspeed 5.0.3",
           "codspeed-criterion-compat-walltime 5.0.3",
           "schemars 1.2.3",
-          "serde_json 1.0.154",
+          "serde_json 1.0.157",
           "tinytemplate 1.2.1",
           "url 2.5.9",
           "wickra-backtest-cli 0.2.3",
@@ -7502,21 +7502,21 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde_core",
-        "version": "1.0.229",
+        "version": "1.0.230",
         "requiredBy": [
-          "serde 1.0.229",
-          "serde_json 1.0.154"
+          "serde 1.0.230",
+          "serde_json 1.0.157"
         ]
       },
       {
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde_derive",
-        "version": "1.0.229",
+        "version": "1.0.230",
         "requiredBy": [
           "codspeed-criterion-compat-walltime 5.0.3",
-          "serde 1.0.229",
-          "serde_core 1.0.229"
+          "serde 1.0.230",
+          "serde_core 1.0.230"
         ]
       },
       {
@@ -7532,7 +7532,7 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde_json",
-        "version": "1.0.154",
+        "version": "1.0.157",
         "requiredBy": [
           "codspeed 5.0.3",
           "codspeed-criterion-compat-walltime 5.0.3",
@@ -7665,7 +7665,7 @@
           "pyo3-macros-backend 0.30.1",
           "ref-cast-impl 1.0.27",
           "schemars_derive 1.2.3",
-          "serde_derive 1.0.229",
+          "serde_derive 1.0.230",
           "serde_derive_internals 0.30.0",
           "synstructure 0.14.0",
           "thiserror-impl 2.0.21",
@@ -8267,7 +8267,7 @@
         "name": "zmij",
         "version": "1.0.23",
         "requiredBy": [
-          "serde_json 1.0.154"
+          "serde_json 1.0.157"
         ]
       },
       {
@@ -8301,518 +8301,497 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@emnapi/core",
-        "version": "1.11.2",
+        "version": "2.0.0-beta.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@emnapi/runtime",
-        "version": "1.11.2",
+        "version": "2.0.0-beta.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@emnapi/wasi-threads",
-        "version": "1.2.2",
+        "version": "2.2.0",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/ansi",
-        "version": "2.0.8",
+        "version": "2.1.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/checkbox",
-        "version": "5.2.5",
+        "version": "5.3.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/confirm",
-        "version": "6.3.2",
+        "version": "6.4.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/core",
-        "version": "12.0.3",
+        "version": "12.1.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/editor",
-        "version": "5.3.3",
+        "version": "5.5.0",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/expand",
-        "version": "5.1.5",
+        "version": "5.2.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/external-editor",
-        "version": "3.0.5",
+        "version": "3.1.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/figures",
-        "version": "2.0.9",
+        "version": "2.1.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/input",
-        "version": "5.1.6",
+        "version": "5.2.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/number",
-        "version": "4.2.3",
+        "version": "4.3.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/password",
-        "version": "5.2.2",
+        "version": "5.3.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/prompts",
-        "version": "8.7.2",
+        "version": "8.8.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/rawlist",
-        "version": "5.3.5",
+        "version": "5.4.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/search",
-        "version": "4.3.3",
+        "version": "4.4.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/select",
-        "version": "5.2.5",
+        "version": "5.3.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/type",
-        "version": "4.1.1",
+        "version": "4.3.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/cli",
-        "version": "3.10.9",
+        "version": "3.11.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/cross-toolchain",
-        "version": "1.0.3",
+        "version": "1.0.5",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-android-arm-eabi",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-android-arm64",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-darwin-arm64",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-darwin-x64",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-freebsd-x64",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-arm-gnueabihf",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-arm64-gnu",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-arm64-musl",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-ppc64-gnu",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-riscv64-gnu",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-s390x-gnu",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-x64-gnu",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-x64-musl",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-wasm32-wasi",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-win32-arm64-msvc",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-win32-ia32-msvc",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-win32-x64-msvc",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-android-arm-eabi",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-android-arm64",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-darwin-arm64",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-darwin-x64",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-freebsd-x64",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-arm-gnueabihf",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-arm64-gnu",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-arm64-musl",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-ppc64-gnu",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-s390x-gnu",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-x64-gnu",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-x64-musl",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-wasm32-wasi",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-win32-arm64-msvc",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-win32-ia32-msvc",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-win32-x64-msvc",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-runtime",
-        "version": "1.2.4",
+        "version": "1.2.7",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-android-arm-eabi",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-android-arm64",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-darwin-arm64",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-darwin-x64",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-freebsd-x64",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-linux-arm64-gnu",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-linux-arm64-musl",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-linux-x64-gnu",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-linux-x64-musl",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-wasm32-wasi",
-        "version": "1.1.0",
-        "requiredBy": null
-      },
-      {
-        "ecosystem": "npm",
-        "source": "bindings/node/package-lock.json",
-        "name": "@emnapi/core",
-        "version": "1.9.2",
-        "requiredBy": null
-      },
-      {
-        "ecosystem": "npm",
-        "source": "bindings/node/package-lock.json",
-        "name": "@emnapi/runtime",
-        "version": "1.9.2",
-        "requiredBy": null
-      },
-      {
-        "ecosystem": "npm",
-        "source": "bindings/node/package-lock.json",
-        "name": "@emnapi/wasi-threads",
-        "version": "1.2.1",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-win32-arm64-msvc",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-win32-ia32-msvc",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-win32-x64-msvc",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
@@ -8931,14 +8910,14 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@tybys/wasm-util",
-        "version": "0.10.4",
+        "version": "0.10.5",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "argparse",
-        "version": "2.0.1",
+        "version": "3.0.4",
         "requiredBy": null
       },
       {
@@ -8994,7 +8973,7 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "es-toolkit",
-        "version": "1.52.0",
+        "version": "1.54.0",
         "requiredBy": null
       },
       {
@@ -9029,7 +9008,7 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "js-yaml",
-        "version": "5.4.2",
+        "version": "5.5.0",
         "requiredBy": null
       },
       {
@@ -9071,7 +9050,7 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "semver",
-        "version": "7.8.5",
+        "version": "7.8.6",
         "requiredBy": null
       },
       {
@@ -9085,7 +9064,7 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "tslib",
-        "version": "2.8.1",
+        "version": "2.9.1",
         "requiredBy": null
       },
       {
@@ -20789,7 +20768,7 @@
         "name": "codspeed-criterion-compat",
         "version": "5.0.3",
         "requiredBy": [
-          "embed-bench 0.1.4"
+          "embed-bench 0.1.5"
         ]
       },
       {
@@ -20872,7 +20851,7 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "embed-bench",
-        "version": "0.1.4",
+        "version": "0.1.5",
         "requiredBy": []
       },
       {
@@ -21009,7 +20988,7 @@
         "name": "itoa",
         "version": "1.0.19",
         "requiredBy": [
-          "serde_json 1.0.154"
+          "serde_json 1.0.157"
         ]
       },
       {
@@ -21043,7 +21022,7 @@
         "name": "libm",
         "version": "0.2.16",
         "requiredBy": [
-          "wickra-embed-core 0.1.4"
+          "wickra-embed-core 0.1.5"
         ]
       },
       {
@@ -21064,7 +21043,7 @@
           "aho-corasick 1.1.5",
           "regex 1.13.2",
           "regex-automata 0.4.19",
-          "serde_json 1.0.154"
+          "serde_json 1.0.157"
         ]
       },
       {
@@ -21112,7 +21091,7 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "pin-project-lite",
-        "version": "0.2.18",
+        "version": "0.2.19",
         "requiredBy": [
           "futures-util 0.3.34"
         ]
@@ -21161,7 +21140,7 @@
         "version": "1.0.107",
         "requiredBy": [
           "quote 1.0.47",
-          "serde_derive 1.0.229",
+          "serde_derive 1.0.230",
           "syn 2.0.119",
           "syn 3.0.10",
           "thiserror-impl 2.0.21",
@@ -21175,7 +21154,7 @@
         "name": "proptest",
         "version": "1.11.0",
         "requiredBy": [
-          "wickra-embed-core 0.1.4"
+          "wickra-embed-core 0.1.5"
         ]
       },
       {
@@ -21193,7 +21172,7 @@
         "name": "quote",
         "version": "1.0.47",
         "requiredBy": [
-          "serde_derive 1.0.229",
+          "serde_derive 1.0.230",
           "syn 2.0.119",
           "syn 3.0.10",
           "thiserror-impl 2.0.21",
@@ -21348,12 +21327,12 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde",
-        "version": "1.0.229",
+        "version": "1.0.230",
         "requiredBy": [
           "ciborium 0.2.2",
           "codspeed 5.0.3",
           "codspeed-criterion-compat-walltime 5.0.3",
-          "serde_json 1.0.154",
+          "serde_json 1.0.157",
           "tinytemplate 1.2.1"
         ]
       },
@@ -21361,28 +21340,28 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde_core",
-        "version": "1.0.229",
+        "version": "1.0.230",
         "requiredBy": [
-          "serde 1.0.229",
-          "serde_json 1.0.154"
+          "serde 1.0.230",
+          "serde_json 1.0.157"
         ]
       },
       {
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde_derive",
-        "version": "1.0.229",
+        "version": "1.0.230",
         "requiredBy": [
           "codspeed-criterion-compat-walltime 5.0.3",
-          "serde 1.0.229",
-          "serde_core 1.0.229"
+          "serde 1.0.230",
+          "serde_core 1.0.230"
         ]
       },
       {
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde_json",
-        "version": "1.0.154",
+        "version": "1.0.157",
         "requiredBy": [
           "codspeed 5.0.3",
           "codspeed-criterion-compat-walltime 5.0.3",
@@ -21431,7 +21410,7 @@
         "name": "syn",
         "version": "3.0.10",
         "requiredBy": [
-          "serde_derive 1.0.229",
+          "serde_derive 1.0.230",
           "thiserror-impl 2.0.21",
           "wasm-bindgen-macro-support 0.2.130"
         ]
@@ -21636,7 +21615,7 @@
         "name": "zmij",
         "version": "1.0.23",
         "requiredBy": [
-          "serde_json 1.0.154"
+          "serde_json 1.0.157"
         ]
       }
     ],
@@ -22180,7 +22159,7 @@
         "name": "der",
         "version": "0.8.3",
         "requiredBy": [
-          "ecdsa 0.17.0",
+          "ecdsa 0.17.1",
           "pkcs8 0.11.0",
           "sec1 0.8.1",
           "spki 0.8.1"
@@ -22192,7 +22171,7 @@
         "name": "digest",
         "version": "0.11.3",
         "requiredBy": [
-          "ecdsa 0.17.0",
+          "ecdsa 0.17.1",
           "elliptic-curve 0.14.3",
           "hmac 0.13.0",
           "sha1 0.11.0",
@@ -22217,7 +22196,7 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "ecdsa",
-        "version": "0.17.0",
+        "version": "0.17.1",
         "requiredBy": [
           "p256 0.14.0"
         ]
@@ -22238,7 +22217,7 @@
         "name": "elliptic-curve",
         "version": "0.14.3",
         "requiredBy": [
-          "ecdsa 0.17.0",
+          "ecdsa 0.17.1",
           "p256 0.14.0",
           "primeorder 0.14.0"
         ]
@@ -22440,7 +22419,8 @@
         "name": "getrandom",
         "version": "0.3.4",
         "requiredBy": [
-          "rand_core 0.9.5"
+          "rand_core 0.9.5",
+          "tempfile 3.27.0"
         ]
       },
       {
@@ -22454,7 +22434,6 @@
           "crypto-common 0.2.2",
           "quinn-proto 0.11.19",
           "rand 0.10.4",
-          "tempfile 3.27.0",
           "wickra-exchange-wasm 0.2.3"
         ]
       },
@@ -22755,7 +22734,7 @@
         "requiredBy": [
           "http 1.5.0",
           "hyper 1.13.0",
-          "serde_json 1.0.154",
+          "serde_json 1.0.157",
           "serde_urlencoded 0.7.1"
         ]
       },
@@ -22869,7 +22848,7 @@
           "futures-util 0.3.34",
           "regex 1.13.2",
           "regex-automata 0.4.19",
-          "serde_json 1.0.154",
+          "serde_json 1.0.157",
           "winnow 1.0.5"
         ]
       },
@@ -23030,7 +23009,7 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "pin-project-lite",
-        "version": "0.2.18",
+        "version": "0.2.19",
         "requiredBy": [
           "futures-util 0.3.34",
           "http-body-util 0.1.5",
@@ -23152,7 +23131,7 @@
           "pyo3-macros 0.30.1",
           "pyo3-macros-backend 0.30.1",
           "quote 1.0.47",
-          "serde_derive 1.0.229",
+          "serde_derive 1.0.230",
           "syn 2.0.119",
           "syn 3.0.10",
           "synstructure 0.14.0",
@@ -23272,7 +23251,7 @@
           "pyo3-macros 0.30.1",
           "pyo3-macros-backend 0.30.1",
           "rust_decimal_macros 1.40.0",
-          "serde_derive 1.0.229",
+          "serde_derive 1.0.230",
           "syn 2.0.119",
           "syn 3.0.10",
           "synstructure 0.14.0",
@@ -23476,7 +23455,7 @@
         "name": "rfc6979",
         "version": "0.6.0",
         "requiredBy": [
-          "ecdsa 0.17.0"
+          "ecdsa 0.17.1"
         ]
       },
       {
@@ -23633,7 +23612,7 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde",
-        "version": "1.0.229",
+        "version": "1.0.230",
         "requiredBy": [
           "ciborium 0.2.2",
           "codspeed 5.0.3",
@@ -23641,7 +23620,7 @@
           "reqwest 0.12.28",
           "rust_decimal 1.43.0",
           "serde-wasm-bindgen 0.6.5",
-          "serde_json 1.0.154",
+          "serde_json 1.0.157",
           "serde_urlencoded 0.7.1",
           "serdect 0.4.3",
           "tinytemplate 1.2.1",
@@ -23664,10 +23643,10 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde_core",
-        "version": "1.0.229",
+        "version": "1.0.230",
         "requiredBy": [
-          "serde 1.0.229",
-          "serde_json 1.0.154",
+          "serde 1.0.230",
+          "serde_json 1.0.157",
           "toml_datetime 1.1.3+spec-1.1.0"
         ]
       },
@@ -23675,18 +23654,18 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde_derive",
-        "version": "1.0.229",
+        "version": "1.0.230",
         "requiredBy": [
           "codspeed-criterion-compat-walltime 5.0.3",
-          "serde 1.0.229",
-          "serde_core 1.0.229"
+          "serde 1.0.230",
+          "serde_core 1.0.230"
         ]
       },
       {
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde_json",
-        "version": "1.0.154",
+        "version": "1.0.157",
         "requiredBy": [
           "codspeed 5.0.3",
           "codspeed-criterion-compat-walltime 5.0.3",
@@ -23749,7 +23728,7 @@
         "name": "signature",
         "version": "3.0.0",
         "requiredBy": [
-          "ecdsa 0.17.0"
+          "ecdsa 0.17.1"
         ]
       },
       {
@@ -23800,7 +23779,7 @@
         "name": "spki",
         "version": "0.8.1",
         "requiredBy": [
-          "ecdsa 0.17.0",
+          "ecdsa 0.17.1",
           "pkcs8 0.11.0"
         ]
       },
@@ -23864,7 +23843,7 @@
           "napi-derive-backend 8.0.0",
           "pyo3-macros 0.30.1",
           "pyo3-macros-backend 0.30.1",
-          "serde_derive 1.0.229",
+          "serde_derive 1.0.230",
           "synstructure 0.14.0",
           "thiserror-impl 2.0.21",
           "tokio-macros 2.7.2",
@@ -24586,7 +24565,7 @@
         "requiredBy": [
           "crypto-bigint 0.7.11",
           "der 0.8.3",
-          "ecdsa 0.17.0",
+          "ecdsa 0.17.1",
           "elliptic-curve 0.14.3",
           "hybrid-array 0.4.15",
           "primefield 0.14.0",
@@ -24654,525 +24633,504 @@
         "name": "zmij",
         "version": "1.0.23",
         "requiredBy": [
-          "serde_json 1.0.154"
+          "serde_json 1.0.157"
         ]
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@emnapi/core",
-        "version": "1.11.2",
+        "version": "2.0.0-beta.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@emnapi/runtime",
-        "version": "1.11.2",
+        "version": "2.0.0-beta.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@emnapi/wasi-threads",
-        "version": "1.2.2",
+        "version": "2.2.0",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/ansi",
-        "version": "2.0.8",
+        "version": "2.1.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/checkbox",
-        "version": "5.2.5",
+        "version": "5.3.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/confirm",
-        "version": "6.3.2",
+        "version": "6.4.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/core",
-        "version": "12.0.3",
+        "version": "12.1.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/editor",
-        "version": "5.3.3",
+        "version": "5.5.0",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/expand",
-        "version": "5.1.5",
+        "version": "5.2.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/external-editor",
-        "version": "3.0.5",
+        "version": "3.1.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/figures",
-        "version": "2.0.9",
+        "version": "2.1.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/input",
-        "version": "5.1.6",
+        "version": "5.2.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/number",
-        "version": "4.2.3",
+        "version": "4.3.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/password",
-        "version": "5.2.2",
+        "version": "5.3.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/prompts",
-        "version": "8.7.2",
+        "version": "8.8.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/rawlist",
-        "version": "5.3.5",
+        "version": "5.4.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/search",
-        "version": "4.3.3",
+        "version": "4.4.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/select",
-        "version": "5.2.5",
+        "version": "5.3.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/type",
-        "version": "4.1.1",
+        "version": "4.3.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/cli",
-        "version": "3.10.9",
+        "version": "3.11.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/cross-toolchain",
-        "version": "1.0.3",
+        "version": "1.0.5",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-android-arm-eabi",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-android-arm64",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-darwin-arm64",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-darwin-x64",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-freebsd-x64",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-arm-gnueabihf",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-arm64-gnu",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-arm64-musl",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-ppc64-gnu",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-riscv64-gnu",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-s390x-gnu",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-x64-gnu",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-x64-musl",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-wasm32-wasi",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-win32-arm64-msvc",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-win32-ia32-msvc",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-win32-x64-msvc",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-android-arm-eabi",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-android-arm64",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-darwin-arm64",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-darwin-x64",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-freebsd-x64",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-arm-gnueabihf",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-arm64-gnu",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-arm64-musl",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-ppc64-gnu",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-s390x-gnu",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-x64-gnu",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-x64-musl",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-wasm32-wasi",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-win32-arm64-msvc",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-win32-ia32-msvc",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-win32-x64-msvc",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-runtime",
-        "version": "1.2.4",
+        "version": "1.2.7",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-android-arm-eabi",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-android-arm64",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-darwin-arm64",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-darwin-x64",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-freebsd-x64",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-linux-arm64-gnu",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-linux-arm64-musl",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-linux-x64-gnu",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-linux-x64-musl",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-wasm32-wasi",
-        "version": "1.1.0",
-        "requiredBy": null
-      },
-      {
-        "ecosystem": "npm",
-        "source": "bindings/node/package-lock.json",
-        "name": "@emnapi/core",
-        "version": "1.9.2",
-        "requiredBy": null
-      },
-      {
-        "ecosystem": "npm",
-        "source": "bindings/node/package-lock.json",
-        "name": "@emnapi/runtime",
-        "version": "1.9.2",
-        "requiredBy": null
-      },
-      {
-        "ecosystem": "npm",
-        "source": "bindings/node/package-lock.json",
-        "name": "@emnapi/wasi-threads",
-        "version": "1.2.1",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-win32-arm64-msvc",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-win32-ia32-msvc",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-win32-x64-msvc",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
@@ -25291,14 +25249,14 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@tybys/wasm-util",
-        "version": "0.10.4",
+        "version": "0.10.5",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "argparse",
-        "version": "2.0.1",
+        "version": "3.0.4",
         "requiredBy": null
       },
       {
@@ -25354,7 +25312,7 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "es-toolkit",
-        "version": "1.52.0",
+        "version": "1.53.2",
         "requiredBy": null
       },
       {
@@ -25389,7 +25347,7 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "js-yaml",
-        "version": "5.4.2",
+        "version": "5.5.0",
         "requiredBy": null
       },
       {
@@ -25431,7 +25389,7 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "semver",
-        "version": "7.8.5",
+        "version": "7.8.6",
         "requiredBy": null
       },
       {
@@ -25445,7 +25403,7 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "tslib",
-        "version": "2.8.1",
+        "version": "2.9.1",
         "requiredBy": null
       },
       {
@@ -41022,7 +40980,7 @@
         "requiredBy": [
           "codspeed-criterion-compat 5.0.3",
           "codspeed-criterion-compat-walltime 5.0.3",
-          "wickra-pico-host 0.1.4"
+          "wickra-pico-host 0.1.5"
         ]
       },
       {
@@ -41068,7 +41026,7 @@
         "name": "codspeed-criterion-compat",
         "version": "5.0.3",
         "requiredBy": [
-          "wickra-pico-signal 0.1.4"
+          "wickra-pico-signal 0.1.5"
         ]
       },
       {
@@ -41160,9 +41118,9 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "embedded-data",
-        "version": "0.1.4",
+        "version": "0.1.5",
         "requiredBy": [
-          "wickra-pico-host 0.1.4"
+          "wickra-pico-host 0.1.5"
         ]
       },
       {
@@ -41317,7 +41275,7 @@
         "name": "itoa",
         "version": "1.0.19",
         "requiredBy": [
-          "serde_json 1.0.154"
+          "serde_json 1.0.157"
         ]
       },
       {
@@ -41351,8 +41309,8 @@
         "name": "libm",
         "version": "0.2.16",
         "requiredBy": [
-          "wickra-embed-core 0.1.4",
-          "wickra-pico-host 0.1.4"
+          "wickra-embed-core 0.1.5",
+          "wickra-pico-host 0.1.5"
         ]
       },
       {
@@ -41373,7 +41331,7 @@
           "aho-corasick 1.1.5",
           "regex 1.13.2",
           "regex-automata 0.4.19",
-          "serde_json 1.0.154"
+          "serde_json 1.0.157"
         ]
       },
       {
@@ -41430,7 +41388,7 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "pin-project-lite",
-        "version": "0.2.18",
+        "version": "0.2.19",
         "requiredBy": [
           "futures-util 0.3.34"
         ]
@@ -41480,7 +41438,7 @@
         "requiredBy": [
           "clap_derive 4.6.9",
           "quote 1.0.47",
-          "serde_derive 1.0.229",
+          "serde_derive 1.0.230",
           "syn 2.0.119",
           "syn 3.0.10",
           "wasm-bindgen-macro-support 0.2.130",
@@ -41493,7 +41451,7 @@
         "name": "proptest",
         "version": "1.11.0",
         "requiredBy": [
-          "wickra-pico-signal 0.1.4"
+          "wickra-pico-signal 0.1.5"
         ]
       },
       {
@@ -41512,7 +41470,7 @@
         "version": "1.0.47",
         "requiredBy": [
           "clap_derive 4.6.9",
-          "serde_derive 1.0.229",
+          "serde_derive 1.0.230",
           "syn 2.0.119",
           "syn 3.0.10",
           "wasm-bindgen-macro 0.2.130",
@@ -41665,12 +41623,12 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde",
-        "version": "1.0.229",
+        "version": "1.0.230",
         "requiredBy": [
           "ciborium 0.2.2",
           "codspeed 5.0.3",
           "codspeed-criterion-compat-walltime 5.0.3",
-          "serde_json 1.0.154",
+          "serde_json 1.0.157",
           "tinytemplate 1.2.1"
         ]
       },
@@ -41678,28 +41636,28 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde_core",
-        "version": "1.0.229",
+        "version": "1.0.230",
         "requiredBy": [
-          "serde 1.0.229",
-          "serde_json 1.0.154"
+          "serde 1.0.230",
+          "serde_json 1.0.157"
         ]
       },
       {
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde_derive",
-        "version": "1.0.229",
+        "version": "1.0.230",
         "requiredBy": [
           "codspeed-criterion-compat-walltime 5.0.3",
-          "serde 1.0.229",
-          "serde_core 1.0.229"
+          "serde 1.0.230",
+          "serde_core 1.0.230"
         ]
       },
       {
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde_json",
-        "version": "1.0.154",
+        "version": "1.0.157",
         "requiredBy": [
           "codspeed 5.0.3",
           "codspeed-criterion-compat-walltime 5.0.3",
@@ -41758,7 +41716,7 @@
         "version": "3.0.10",
         "requiredBy": [
           "clap_derive 4.6.9",
-          "serde_derive 1.0.229",
+          "serde_derive 1.0.230",
           "wasm-bindgen-macro-support 0.2.130"
         ]
       },
@@ -41956,7 +41914,7 @@
         "name": "zmij",
         "version": "1.0.23",
         "requiredBy": [
-          "serde_json 1.0.154"
+          "serde_json 1.0.157"
         ]
       }
     ],
@@ -42619,7 +42577,7 @@
         "name": "itoa",
         "version": "1.0.19",
         "requiredBy": [
-          "serde_json 1.0.154"
+          "serde_json 1.0.157"
         ]
       },
       {
@@ -42688,7 +42646,7 @@
           "futures-util 0.3.34",
           "regex 1.13.2",
           "regex-automata 0.4.19",
-          "serde_json 1.0.154"
+          "serde_json 1.0.157"
         ]
       },
       {
@@ -42801,7 +42759,7 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "pin-project-lite",
-        "version": "0.2.18",
+        "version": "0.2.19",
         "requiredBy": [
           "futures-util 0.3.34"
         ]
@@ -42867,7 +42825,7 @@
           "quote 1.0.47",
           "ref-cast-impl 1.0.27",
           "schemars_derive 1.2.3",
-          "serde_derive 1.0.229",
+          "serde_derive 1.0.230",
           "serde_derive_internals 0.30.0",
           "syn 2.0.119",
           "syn 3.0.10",
@@ -42961,7 +42919,7 @@
           "pyo3-macros-backend 0.30.1",
           "ref-cast-impl 1.0.27",
           "schemars_derive 1.2.3",
-          "serde_derive 1.0.229",
+          "serde_derive 1.0.230",
           "serde_derive_internals 0.30.0",
           "syn 2.0.119",
           "syn 3.0.10",
@@ -43171,13 +43129,13 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde",
-        "version": "1.0.229",
+        "version": "1.0.230",
         "requiredBy": [
           "ciborium 0.2.2",
           "codspeed 5.0.3",
           "codspeed-criterion-compat-walltime 5.0.3",
           "schemars 1.2.3",
-          "serde_json 1.0.154",
+          "serde_json 1.0.157",
           "tinytemplate 1.2.1",
           "wickra-backtest-core 0.2.3",
           "wickra-proof-core 0.2.3"
@@ -43187,10 +43145,10 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde_core",
-        "version": "1.0.229",
+        "version": "1.0.230",
         "requiredBy": [
-          "serde 1.0.229",
-          "serde_json 1.0.154",
+          "serde 1.0.230",
+          "serde_json 1.0.157",
           "serde_spanned 1.1.3",
           "toml 1.2.3+spec-1.1.0",
           "toml_datetime 1.1.3+spec-1.1.0"
@@ -43200,11 +43158,11 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde_derive",
-        "version": "1.0.229",
+        "version": "1.0.230",
         "requiredBy": [
           "codspeed-criterion-compat-walltime 5.0.3",
-          "serde 1.0.229",
-          "serde_core 1.0.229"
+          "serde 1.0.230",
+          "serde_core 1.0.230"
         ]
       },
       {
@@ -43220,7 +43178,7 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde_json",
-        "version": "1.0.154",
+        "version": "1.0.157",
         "requiredBy": [
           "codspeed 5.0.3",
           "codspeed-criterion-compat-walltime 5.0.3",
@@ -43301,7 +43259,7 @@
           "pyo3-macros-backend 0.30.1",
           "ref-cast-impl 1.0.27",
           "schemars_derive 1.2.3",
-          "serde_derive 1.0.229",
+          "serde_derive 1.0.230",
           "serde_derive_internals 0.30.0",
           "thiserror-impl 2.0.21",
           "wasm-bindgen-macro-support 0.2.130"
@@ -43588,525 +43546,504 @@
         "name": "zmij",
         "version": "1.0.23",
         "requiredBy": [
-          "serde_json 1.0.154"
+          "serde_json 1.0.157"
         ]
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@emnapi/core",
-        "version": "1.11.2",
+        "version": "2.0.0-beta.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@emnapi/runtime",
-        "version": "1.11.2",
+        "version": "2.0.0-beta.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@emnapi/wasi-threads",
-        "version": "1.2.2",
+        "version": "2.2.0",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/ansi",
-        "version": "2.0.8",
+        "version": "2.1.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/checkbox",
-        "version": "5.2.5",
+        "version": "5.3.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/confirm",
-        "version": "6.3.2",
+        "version": "6.4.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/core",
-        "version": "12.0.3",
+        "version": "12.1.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/editor",
-        "version": "5.3.3",
+        "version": "5.5.0",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/expand",
-        "version": "5.1.5",
+        "version": "5.2.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/external-editor",
-        "version": "3.0.5",
+        "version": "3.1.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/figures",
-        "version": "2.0.9",
+        "version": "2.1.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/input",
-        "version": "5.1.6",
+        "version": "5.2.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/number",
-        "version": "4.2.3",
+        "version": "4.3.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/password",
-        "version": "5.2.2",
+        "version": "5.3.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/prompts",
-        "version": "8.7.2",
+        "version": "8.8.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/rawlist",
-        "version": "5.3.5",
+        "version": "5.4.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/search",
-        "version": "4.3.3",
+        "version": "4.4.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/select",
-        "version": "5.2.5",
+        "version": "5.3.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/type",
-        "version": "4.1.1",
+        "version": "4.3.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/cli",
-        "version": "3.10.9",
+        "version": "3.11.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/cross-toolchain",
-        "version": "1.0.3",
+        "version": "1.0.5",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-android-arm-eabi",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-android-arm64",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-darwin-arm64",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-darwin-x64",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-freebsd-x64",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-arm-gnueabihf",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-arm64-gnu",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-arm64-musl",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-ppc64-gnu",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-riscv64-gnu",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-s390x-gnu",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-x64-gnu",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-x64-musl",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-wasm32-wasi",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-win32-arm64-msvc",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-win32-ia32-msvc",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-win32-x64-msvc",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-android-arm-eabi",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-android-arm64",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-darwin-arm64",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-darwin-x64",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-freebsd-x64",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-arm-gnueabihf",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-arm64-gnu",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-arm64-musl",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-ppc64-gnu",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-s390x-gnu",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-x64-gnu",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-x64-musl",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-wasm32-wasi",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-win32-arm64-msvc",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-win32-ia32-msvc",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-win32-x64-msvc",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-runtime",
-        "version": "1.2.4",
+        "version": "1.2.7",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-android-arm-eabi",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-android-arm64",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-darwin-arm64",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-darwin-x64",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-freebsd-x64",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-linux-arm64-gnu",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-linux-arm64-musl",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-linux-x64-gnu",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-linux-x64-musl",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-wasm32-wasi",
-        "version": "1.1.0",
-        "requiredBy": null
-      },
-      {
-        "ecosystem": "npm",
-        "source": "bindings/node/package-lock.json",
-        "name": "@emnapi/core",
-        "version": "1.9.2",
-        "requiredBy": null
-      },
-      {
-        "ecosystem": "npm",
-        "source": "bindings/node/package-lock.json",
-        "name": "@emnapi/runtime",
-        "version": "1.9.2",
-        "requiredBy": null
-      },
-      {
-        "ecosystem": "npm",
-        "source": "bindings/node/package-lock.json",
-        "name": "@emnapi/wasi-threads",
-        "version": "1.2.1",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-win32-arm64-msvc",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-win32-ia32-msvc",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-win32-x64-msvc",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
@@ -44225,14 +44162,14 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@tybys/wasm-util",
-        "version": "0.10.4",
+        "version": "0.10.5",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "argparse",
-        "version": "2.0.1",
+        "version": "3.0.4",
         "requiredBy": null
       },
       {
@@ -44288,7 +44225,7 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "es-toolkit",
-        "version": "1.52.0",
+        "version": "1.53.2",
         "requiredBy": null
       },
       {
@@ -44323,7 +44260,7 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "js-yaml",
-        "version": "5.4.2",
+        "version": "5.5.0",
         "requiredBy": null
       },
       {
@@ -44365,7 +44302,7 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "semver",
-        "version": "7.8.5",
+        "version": "7.8.6",
         "requiredBy": null
       },
       {
@@ -44379,7 +44316,7 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "tslib",
-        "version": "2.8.1",
+        "version": "2.9.1",
         "requiredBy": null
       },
       {
@@ -59098,7 +59035,7 @@
         "requiredBy": [
           "codspeed-criterion-compat 5.0.3",
           "codspeed-criterion-compat-walltime 5.0.3",
-          "wickra-synth 0.2.3"
+          "wickra-synth 0.2.4"
         ]
       },
       {
@@ -59144,7 +59081,7 @@
         "name": "codspeed-criterion-compat",
         "version": "5.0.3",
         "requiredBy": [
-          "synth-bench 0.2.3"
+          "synth-bench 0.2.4"
         ]
       },
       {
@@ -59238,7 +59175,7 @@
         "name": "csv",
         "version": "1.4.0",
         "requiredBy": [
-          "wickra-data 2.2.1"
+          "wickra-data 2.2.2"
         ]
       },
       {
@@ -59515,7 +59452,7 @@
         "version": "1.0.19",
         "requiredBy": [
           "csv 1.4.0",
-          "serde_json 1.0.154"
+          "serde_json 1.0.157"
         ]
       },
       {
@@ -59584,7 +59521,7 @@
           "futures-util 0.3.34",
           "regex 1.13.2",
           "regex-automata 0.4.19",
-          "serde_json 1.0.154"
+          "serde_json 1.0.157"
         ]
       },
       {
@@ -59593,7 +59530,7 @@
         "name": "napi",
         "version": "3.16.3",
         "requiredBy": [
-          "wickra-synth-node 0.2.3"
+          "wickra-synth-node 0.2.4"
         ]
       },
       {
@@ -59603,7 +59540,7 @@
         "version": "2.7.0",
         "requiredBy": [
           "napi 3.16.3",
-          "wickra-synth-node 0.2.3"
+          "wickra-synth-node 0.2.4"
         ]
       },
       {
@@ -59612,7 +59549,7 @@
         "name": "napi-derive",
         "version": "3.7.2",
         "requiredBy": [
-          "wickra-synth-node 0.2.3"
+          "wickra-synth-node 0.2.4"
         ]
       },
       {
@@ -59697,7 +59634,7 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "pin-project-lite",
-        "version": "0.2.18",
+        "version": "0.2.19",
         "requiredBy": [
           "futures-util 0.3.34"
         ]
@@ -59761,7 +59698,7 @@
           "pyo3-macros 0.30.1",
           "pyo3-macros-backend 0.30.1",
           "quote 1.0.47",
-          "serde_derive 1.0.229",
+          "serde_derive 1.0.230",
           "syn 2.0.119",
           "syn 3.0.10",
           "thiserror-impl 2.0.21",
@@ -59775,7 +59712,7 @@
         "name": "proptest",
         "version": "1.11.0",
         "requiredBy": [
-          "wickra-synth-core 0.2.3"
+          "wickra-synth-core 0.2.4"
         ]
       },
       {
@@ -59784,7 +59721,7 @@
         "name": "pyo3",
         "version": "0.30.1",
         "requiredBy": [
-          "wickra-synth-python 0.2.3"
+          "wickra-synth-python 0.2.4"
         ]
       },
       {
@@ -59845,7 +59782,7 @@
           "napi-derive-backend 8.0.0",
           "pyo3-macros 0.30.1",
           "pyo3-macros-backend 0.30.1",
-          "serde_derive 1.0.229",
+          "serde_derive 1.0.230",
           "syn 2.0.119",
           "syn 3.0.10",
           "thiserror-impl 2.0.21",
@@ -59918,7 +59855,7 @@
         "version": "1.12.0",
         "requiredBy": [
           "codspeed-criterion-compat-walltime 5.0.3",
-          "wickra-core 2.2.1"
+          "wickra-core 2.2.2"
         ]
       },
       {
@@ -60027,26 +59964,26 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde",
-        "version": "1.0.229",
+        "version": "1.0.230",
         "requiredBy": [
           "ciborium 0.2.2",
           "codspeed 5.0.3",
           "codspeed-criterion-compat-walltime 5.0.3",
-          "serde_json 1.0.154",
+          "serde_json 1.0.157",
           "tinytemplate 1.2.1",
-          "wickra-data 2.2.1",
-          "wickra-synth-core 0.2.3"
+          "wickra-data 2.2.2",
+          "wickra-synth-core 0.2.4"
         ]
       },
       {
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde_core",
-        "version": "1.0.229",
+        "version": "1.0.230",
         "requiredBy": [
           "csv 1.4.0",
-          "serde 1.0.229",
-          "serde_json 1.0.154",
+          "serde 1.0.230",
+          "serde_json 1.0.157",
           "serde_spanned 1.1.3",
           "toml 1.2.3+spec-1.1.0",
           "toml_datetime 1.1.3+spec-1.1.0"
@@ -60056,27 +59993,27 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde_derive",
-        "version": "1.0.229",
+        "version": "1.0.230",
         "requiredBy": [
           "codspeed-criterion-compat-walltime 5.0.3",
-          "serde 1.0.229",
-          "serde_core 1.0.229"
+          "serde 1.0.230",
+          "serde_core 1.0.230"
         ]
       },
       {
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "serde_json",
-        "version": "1.0.154",
+        "version": "1.0.157",
         "requiredBy": [
           "codspeed 5.0.3",
           "codspeed-criterion-compat-walltime 5.0.3",
-          "synth-bench 0.2.3",
+          "synth-bench 0.2.4",
           "tinytemplate 1.2.1",
-          "wickra-data 2.2.1",
-          "wickra-synth 0.2.3",
-          "wickra-synth-core 0.2.3",
-          "wickra-synth-example 0.2.3"
+          "wickra-data 2.2.2",
+          "wickra-synth 0.2.4",
+          "wickra-synth-core 0.2.4",
+          "wickra-synth-example 0.2.4"
         ]
       },
       {
@@ -60145,7 +60082,7 @@
           "napi-derive-backend 8.0.0",
           "pyo3-macros 0.30.1",
           "pyo3-macros-backend 0.30.1",
-          "serde_derive 1.0.229",
+          "serde_derive 1.0.230",
           "thiserror-impl 2.0.21",
           "wasm-bindgen-macro-support 0.2.130"
         ]
@@ -60154,7 +60091,7 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "synth-bench",
-        "version": "0.2.3",
+        "version": "0.2.4",
         "requiredBy": []
       },
       {
@@ -60182,9 +60119,9 @@
         "name": "thiserror",
         "version": "2.0.21",
         "requiredBy": [
-          "wickra-core 2.2.1",
-          "wickra-data 2.2.1",
-          "wickra-synth-core 0.2.3"
+          "wickra-core 2.2.2",
+          "wickra-data 2.2.2",
+          "wickra-synth-core 0.2.4"
         ]
       },
       {
@@ -60211,7 +60148,7 @@
         "name": "toml",
         "version": "1.2.3+spec-1.1.0",
         "requiredBy": [
-          "wickra-synth-core 0.2.3"
+          "wickra-synth-core 0.2.4"
         ]
       },
       {
@@ -60318,7 +60255,7 @@
           "js-sys 0.3.107",
           "plotters 0.3.7",
           "web-sys 0.3.107",
-          "wickra-synth-wasm 0.2.3"
+          "wickra-synth-wasm 0.2.4"
         ]
       },
       {
@@ -60438,525 +60375,504 @@
         "name": "zmij",
         "version": "1.0.23",
         "requiredBy": [
-          "serde_json 1.0.154"
+          "serde_json 1.0.157"
         ]
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@emnapi/core",
-        "version": "1.11.2",
+        "version": "2.0.0-beta.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@emnapi/runtime",
-        "version": "1.11.2",
+        "version": "2.0.0-beta.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@emnapi/wasi-threads",
-        "version": "1.2.2",
+        "version": "2.2.0",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/ansi",
-        "version": "2.0.8",
+        "version": "2.1.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/checkbox",
-        "version": "5.2.5",
+        "version": "5.3.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/confirm",
-        "version": "6.3.2",
+        "version": "6.4.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/core",
-        "version": "12.0.3",
+        "version": "12.1.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/editor",
-        "version": "5.3.3",
+        "version": "5.5.0",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/expand",
-        "version": "5.1.5",
+        "version": "5.2.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/external-editor",
-        "version": "3.0.5",
+        "version": "3.1.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/figures",
-        "version": "2.0.9",
+        "version": "2.1.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/input",
-        "version": "5.1.6",
+        "version": "5.2.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/number",
-        "version": "4.2.3",
+        "version": "4.3.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/password",
-        "version": "5.2.2",
+        "version": "5.3.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/prompts",
-        "version": "8.7.2",
+        "version": "8.8.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/rawlist",
-        "version": "5.3.5",
+        "version": "5.4.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/search",
-        "version": "4.3.3",
+        "version": "4.4.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/select",
-        "version": "5.2.5",
+        "version": "5.3.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@inquirer/type",
-        "version": "4.1.1",
+        "version": "4.3.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/cli",
-        "version": "3.10.9",
+        "version": "3.11.1",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/cross-toolchain",
-        "version": "1.0.3",
+        "version": "1.0.5",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-android-arm-eabi",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-android-arm64",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-darwin-arm64",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-darwin-x64",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-freebsd-x64",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-arm-gnueabihf",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-arm64-gnu",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-arm64-musl",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-ppc64-gnu",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-riscv64-gnu",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-s390x-gnu",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-x64-gnu",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-linux-x64-musl",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-wasm32-wasi",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-win32-arm64-msvc",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-win32-ia32-msvc",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/lzma-win32-x64-msvc",
-        "version": "1.5.1",
+        "version": "1.5.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-android-arm-eabi",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-android-arm64",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-darwin-arm64",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-darwin-x64",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-freebsd-x64",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-arm-gnueabihf",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-arm64-gnu",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-arm64-musl",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-ppc64-gnu",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-s390x-gnu",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-x64-gnu",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-linux-x64-musl",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-wasm32-wasi",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-win32-arm64-msvc",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-win32-ia32-msvc",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/tar-win32-x64-msvc",
-        "version": "1.1.1",
+        "version": "1.1.3",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-runtime",
-        "version": "1.2.4",
+        "version": "1.2.7",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-android-arm-eabi",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-android-arm64",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-darwin-arm64",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-darwin-x64",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-freebsd-x64",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-linux-arm64-gnu",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-linux-arm64-musl",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-linux-x64-gnu",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-linux-x64-musl",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-wasm32-wasi",
-        "version": "1.1.0",
-        "requiredBy": null
-      },
-      {
-        "ecosystem": "npm",
-        "source": "bindings/node/package-lock.json",
-        "name": "@emnapi/core",
-        "version": "1.9.2",
-        "requiredBy": null
-      },
-      {
-        "ecosystem": "npm",
-        "source": "bindings/node/package-lock.json",
-        "name": "@emnapi/runtime",
-        "version": "1.9.2",
-        "requiredBy": null
-      },
-      {
-        "ecosystem": "npm",
-        "source": "bindings/node/package-lock.json",
-        "name": "@emnapi/wasi-threads",
-        "version": "1.2.1",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-win32-arm64-msvc",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-win32-ia32-msvc",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@napi-rs/wasm-tools-win32-x64-msvc",
-        "version": "1.1.0",
+        "version": "1.1.2",
         "requiredBy": null
       },
       {
@@ -61075,14 +60991,14 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "@tybys/wasm-util",
-        "version": "0.10.4",
+        "version": "0.10.5",
         "requiredBy": null
       },
       {
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "argparse",
-        "version": "2.0.1",
+        "version": "3.0.4",
         "requiredBy": null
       },
       {
@@ -61138,7 +61054,7 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "es-toolkit",
-        "version": "1.52.0",
+        "version": "1.53.2",
         "requiredBy": null
       },
       {
@@ -61173,7 +61089,7 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "js-yaml",
-        "version": "5.4.2",
+        "version": "5.5.0",
         "requiredBy": null
       },
       {
@@ -61215,7 +61131,7 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "semver",
-        "version": "7.8.5",
+        "version": "7.8.6",
         "requiredBy": null
       },
       {
@@ -61229,7 +61145,7 @@
         "ecosystem": "npm",
         "source": "bindings/node/package-lock.json",
         "name": "tslib",
-        "version": "2.8.1",
+        "version": "2.9.1",
         "requiredBy": null
       },
       {

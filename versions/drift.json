@@ -1,12 +1,78 @@
 {
- "scanned_at": "2026-12-24T03:46:06Z",
+ "scanned_at": "2026-12-27T14:04:08Z",
  "counts": {
   "defect": 0,
-  "drift": 0,
+  "drift": 66,
   "explained": 7,
-  "info": 85
+  "info": 88
  },
  "keys": [
+  "decl:actions|actions/create-github-app-token|64ab729a6294 v3.3.0=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|f418cff399f7 v3.4.0=wickra,wickra-backtest,wickra-embed,wickra-exchange,wickra-pico,wickra-proof,wickra-synth",
+  "decl:actions|actions/setup-dotnet|0f4a354dd554 v6.1.0=wickra,wickra-backtest,wickra-exchange,wickra-proof,wickra-synth|a98b56852c35 v6.0.0=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk",
+  "decl:actions|actions/setup-go|b7ad1dad31e0 v7.0.0=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|d8cbb8045d7f v7.1.0=wickra,wickra-backtest,wickra-exchange,wickra-proof,wickra-synth",
+  "decl:actions|actions/setup-java|b843ebf9b913 v6.1.0=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|d1374f8ac744 v6.3.0=wickra,wickra-backtest,wickra-exchange,wickra-proof,wickra-synth",
+  "decl:actions|CodSpeedHQ/action|78102a468f96 v5.6.0=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|b1f28b5eccf7 v5.8.0=wickra,wickra-backtest,wickra-embed,wickra-exchange,wickra-pico,wickra-proof,wickra-synth",
+  "decl:actions|github/codeql-action/analyze|1bd86f2fdb4b v4.39.4=wickra,wickra-backtest,wickra-embed,wickra-exchange,wickra-pico,wickra-proof,wickra-synth|9b3254085494 v4.39.1=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-playground,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk",
+  "decl:actions|github/codeql-action/init|1bd86f2fdb4b v4.39.4=wickra,wickra-backtest,wickra-embed,wickra-exchange,wickra-pico,wickra-proof,wickra-synth|9b3254085494 v4.39.1=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-playground,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk",
+  "decl:actions|github/codeql-action/upload-sarif|1bd86f2fdb4b v4.39.4=wickra,wickra-backtest,wickra-embed,wickra-exchange,wickra-pico,wickra-proof,wickra-synth|9b3254085494 v4.39.1=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-playground,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk",
+  "decl:actions|google/osv-scanner-action/osv-scanner-action|32d3cd482bda v2.7.1=wickra,wickra-embed,wickra-exchange,wickra-pico,wickra-proof|b1d267aea521 v2.7.0=wickra-compile,wickra-copilot,wickra-darwin,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-zk",
+  "decl:actions|ossf/scorecard-action|23f22cd43608 v2.6.0=wickra,wickra-backtest,wickra-embed,wickra-exchange,wickra-pico,wickra-proof,wickra-synth|fa7117db83c5 v2.5.0=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-playground,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk",
+  "decl:actions|softprops/action-gh-release|8a0cd651e5b2 v3.0.4=wickra,wickra-backtest,wickra-embed,wickra-exchange,wickra-pico,wickra-proof,wickra-synth|efb35369e0ad v3.0.3=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk",
+  "decl:actions|taiki-e/install-action|5488ac5a9516 v2.87.32=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|fe3acb53a98b v2.90.8=wickra,wickra-backtest,wickra-embed,wickra-exchange,wickra-pico,wickra-proof,wickra-synth",
+  "decl:actions|zizmorcore/zizmor-action|1b4550e92964 v0.9.2=wickra,wickra-backtest,wickra-embed,wickra-exchange,wickra-pico,wickra-proof,wickra-synth|53290badfa36 v0.8.0=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-playground,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk",
+  "decl:dotnet|Microsoft.NET.Test.Sdk|18.11.0=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|18.12.0=wickra,wickra-backtest,wickra-exchange,wickra-proof,wickra-synth",
+  "decl:maven|plugin org.codehaus.mojo:exec-maven-plugin|3.6.4=wickra-darwin,wickra-genome,wickra-gym,wickra-impact,wickra-timemachine|3.7.0=wickra,wickra-backtest",
+  "lock-behind|wickra-backtest Cargo.lock|wickra,wickra-backtest|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-backtest Cargo.lock|wickra,wickra-backtest|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-benchmark Cargo.lock|wickra,wickra-benchmark|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-benchmark Cargo.lock|wickra,wickra-benchmark|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-compile Cargo.lock|wickra,wickra-compile|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-compile Cargo.lock|wickra,wickra-compile|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-copilot Cargo.lock|wickra,wickra-copilot|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-copilot Cargo.lock|wickra,wickra-copilot|wickra-data locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-copilot Cargo.lock|wickra,wickra-copilot|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-darwin Cargo.lock|wickra,wickra-darwin|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-darwin Cargo.lock|wickra,wickra-darwin|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-embed Cargo.lock|wickra,wickra-embed|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-embed Cargo.lock|wickra,wickra-embed|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-exchange Cargo.lock|wickra,wickra-exchange|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-exchange Cargo.lock|wickra,wickra-exchange|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-feature-store Cargo.lock|wickra,wickra-feature-store|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-feature-store Cargo.lock|wickra,wickra-feature-store|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-genome Cargo.lock|wickra,wickra-genome|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-genome Cargo.lock|wickra,wickra-genome|wickra-data locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-genome Cargo.lock|wickra,wickra-genome|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-gym Cargo.lock|wickra,wickra-gym|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-gym Cargo.lock|wickra,wickra-gym|wickra-data locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-gym Cargo.lock|wickra,wickra-gym|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-impact Cargo.lock|wickra,wickra-impact|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-impact Cargo.lock|wickra,wickra-impact|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-proof Cargo.lock|wickra,wickra-proof|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-proof Cargo.lock|wickra,wickra-proof|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-radar Cargo.lock|wickra,wickra-radar|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-radar Cargo.lock|wickra,wickra-radar|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-screener Cargo.lock|wickra,wickra-screener|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-screener Cargo.lock|wickra,wickra-screener|wickra-data locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-screener Cargo.lock|wickra,wickra-screener|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-shazam Cargo.lock|wickra,wickra-shazam|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-shazam Cargo.lock|wickra,wickra-shazam|wickra-data locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-shazam Cargo.lock|wickra,wickra-shazam|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-strategy-ci Cargo.lock|wickra,wickra-strategy-ci|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-strategy-ci Cargo.lock|wickra,wickra-strategy-ci|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-terminal Cargo.lock|wickra,wickra-terminal|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-terminal Cargo.lock|wickra,wickra-terminal|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-timemachine Cargo.lock|wickra,wickra-timemachine|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-timemachine Cargo.lock|wickra,wickra-timemachine|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-verify Cargo.lock|wickra,wickra-verify|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-verify Cargo.lock|wickra,wickra-verify|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-xray Cargo.lock|wickra,wickra-xray|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-xray Cargo.lock|wickra,wickra-xray|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-zk bindings/wasm/Cargo.lock|wickra,wickra-zk|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-zk bindings/wasm/Cargo.lock|wickra,wickra-zk|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-zk Cargo.lock|wickra,wickra-zk|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-zk Cargo.lock|wickra,wickra-zk|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-zk guest/methods/guest/Cargo.lock|wickra,wickra-zk|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+  "lock-behind|wickra-zk guest/methods/guest/Cargo.lock|wickra,wickra-zk|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
   "decl:cargo|getrandom|0.2=wickra-feature-store,wickra-gym,wickra-strategy-ci,wickra-terminal,wickra-timemachine|0.3=wickra-terminal,wickra-timemachine|0.4=wickra-exchange,wickra-terminal,wickra-timemachine",
   "decl:ci-matrix|dotnet-version in ci.yml|10.0=wickra|8.0=wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk",
   "decl:convention|requirements layout|bench.in ci-dev-py3.in ci-dev-py39.in=wickra,wickra-backtest,wickra-terminal|ci-dev-py3.in ci-dev-py39.in=wickra-compile,wickra-copilot,wickra-darwin,wickra-exchange,wickra-feature-store,wickra-genome,wickra-impact,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|ci-dev-py3.in ci-dev-py39.in ci-gymnasium.in=wickra-gym|ci-dev-py3.in ci-dev-py39.in manifest.in=wickra-benchmark|pyodide-build.in=wickra-playground",
@@ -15,9 +81,9 @@
   "decl:toolchain|rust-version (workspace)|1.86=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-darwin,wickra-embed,wickra-feature-store,wickra-pico,wickra-proof,wickra-strategy-ci,wickra-synth,wickra-verify|1.87=wickra-copilot,wickra-exchange,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-terminal,wickra-timemachine,wickra-xray|1.90=wickra-zk",
   "decl:toolchain|TargetFramework|net10.0=wickra|net8.0=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk",
   "decl:own|wickra-backtest-core|=0.2.3=wickra-benchmark,wickra-copilot,wickra-feature-store,wickra-genome,wickra-proof,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-verify|0.2.3",
-  "decl:own|wickra-core|2.0=wickra-backtest,wickra-benchmark,wickra-copilot,wickra-darwin,wickra-embed,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-screener,wickra-shazam,wickra-synth,wickra-terminal,wickra-timemachine|2.2.1",
-  "decl:own|wickra-data|2.0=wickra-copilot,wickra-genome,wickra-gym,wickra-screener,wickra-shazam,wickra-synth|2.2.1",
-  "decl:own|wickra-embed-core|=0.1.4=wickra-pico|0.1.4",
+  "decl:own|wickra-core|2.0=wickra-backtest,wickra-benchmark,wickra-copilot,wickra-darwin,wickra-embed,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-screener,wickra-shazam,wickra-synth,wickra-terminal,wickra-timemachine|2.2.2",
+  "decl:own|wickra-data|2.0=wickra-copilot,wickra-genome,wickra-gym,wickra-screener,wickra-shazam,wickra-synth|2.2.2",
+  "decl:own|wickra-embed-core|=0.1.5=wickra-pico|0.1.5",
   "decl:own|wickra-exchange|=0.2.3=wickra-copilot,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-terminal,wickra-xray|0.2.3",
   "decl:own|wickra-exchange-core|=0.2.3=wickra-terminal,wickra-timemachine|0.2.3",
   "decl:own|wickra-proof-core|=0.2.3=wickra-zk|0.2.3",
@@ -55,7 +121,6 @@
   "lock:cargo|jiff-static|0.2.x=wickra-zk,wickra-zk@guest/builder|1.x=wickra-zk,wickra-zk@guest/builder",
   "lock:cargo|jiff-tzdb|0.1.x=wickra-zk,wickra-zk@guest/builder|1.x=wickra-zk,wickra-zk@guest/builder",
   "lock:cargo|jiff-tzdb-platform|0.1.x=wickra-zk,wickra-zk@guest/builder|1.x=wickra-zk,wickra-zk@guest/builder",
-  "lock:cargo|napi-derive-backend|6.x=wickra|8.x=wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk",
   "lock:cargo|nb|0.1.x=wickra-embed@examples/embedded,wickra-pico@firmware/rp-pico|1.x=wickra-embed@examples/embedded,wickra-pico@firmware/rp-pico",
   "lock:cargo|nix|0.29.x=wickra-terminal|0.31.x=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-embed,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-pico,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk",
   "lock:cargo|num_enum|0.5.x=wickra-pico@firmware/rp-pico|0.7.x=wickra,wickra-zk,wickra-zk@bindings/wasm,wickra-zk@guest/builder,wickra-zk@guest/methods/guest",
@@ -93,14 +158,1048 @@
   "lock:cargo|windows-sys|0.52.x=wickra-backtest,wickra-copilot,wickra-exchange,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-terminal,wickra-xray,wickra-zk|0.61.x=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-embed,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-pico,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk,wickra-zk@guest/builder",
   "lock:cargo|winnow|0.7.x=wickra-zk,wickra-zk@guest/builder|1.x=wickra,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk,wickra-zk@bindings/wasm,wickra-zk@guest/builder,wickra-zk@guest/methods/guest",
   "lock:cargo|wit-bindgen|0.46.x=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-darwin,wickra-embed,wickra-feature-store,wickra-pico,wickra-proof,wickra-strategy-ci,wickra-synth,wickra-verify|0.57.x=wickra-copilot,wickra-exchange,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-terminal,wickra-timemachine,wickra-xray,wickra-zk,wickra-zk@bindings/wasm,wickra-zk@guest/methods/guest",
+  "lock:npm|@emnapi/core|1.x=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|2.x=wickra,wickra-backtest,wickra-exchange,wickra-proof,wickra-synth",
+  "lock:npm|@emnapi/runtime|1.x=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|2.x=wickra,wickra-backtest,wickra-exchange,wickra-proof,wickra-synth",
+  "lock:npm|@emnapi/wasi-threads|1.x=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|2.x=wickra,wickra-backtest,wickra-exchange,wickra-proof,wickra-synth",
   "lock:npm|@octokit/openapi-types|27.x=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|29.x=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk",
   "lock:npm|@octokit/types|16.x=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|18.x=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk",
   "lock:npm|@oxc-project/types|0.154.x=wickra-playground@package-lock.json|0.155.x=wickra-terminal@web,wickra-xray@web",
+  "lock:npm|argparse|2.x=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|3.x=wickra,wickra-backtest,wickra-exchange,wickra-proof,wickra-synth",
   "lock:npm|estree-walker|2.x=wickra-playground@package-lock.json,wickra-terminal@web,wickra-xray@web|3.x=wickra-playground@package-lock.json,wickra-terminal@web",
   "lock:npm|magic-string|0.30.x=wickra-playground@package-lock.json,wickra-terminal@web,wickra-xray@web|1.x=wickra-playground@package-lock.json,wickra-terminal@web",
   "lock:npm|picomatch|2.x=wickra-playground@package-lock.json|4.x=wickra-playground@package-lock.json,wickra-terminal@web,wickra-xray@web"
  ],
  "findings": [
+  {
+   "severity": "drift",
+   "kind": "decl:actions",
+   "subject": "actions/create-github-app-token",
+   "detail": "64ab729a6294 v3.3.0: 17 [benchmark, compile, copilot, darwin, feature-store, genome, gym, impact, radar, screener, shazam, strategy-ci, terminal, timemachine, verify, xray, zk] | f418cff399f7 v3.4.0: 7 [backtest, embed, exchange, pico, proof, synth, wickra]",
+   "repos": [
+    "wickra",
+    "wickra-backtest",
+    "wickra-benchmark",
+    "wickra-compile",
+    "wickra-copilot",
+    "wickra-darwin",
+    "wickra-embed",
+    "wickra-exchange",
+    "wickra-feature-store",
+    "wickra-genome",
+    "wickra-gym",
+    "wickra-impact",
+    "wickra-pico",
+    "wickra-proof",
+    "wickra-radar",
+    "wickra-screener",
+    "wickra-shazam",
+    "wickra-strategy-ci",
+    "wickra-synth",
+    "wickra-terminal",
+    "wickra-timemachine",
+    "wickra-verify",
+    "wickra-xray",
+    "wickra-zk"
+   ],
+   "key": "decl:actions|actions/create-github-app-token|64ab729a6294 v3.3.0=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|f418cff399f7 v3.4.0=wickra,wickra-backtest,wickra-embed,wickra-exchange,wickra-pico,wickra-proof,wickra-synth"
+  },
+  {
+   "severity": "drift",
+   "kind": "decl:actions",
+   "subject": "actions/setup-dotnet",
+   "detail": "a98b56852c35 v6.0.0: 17 [benchmark, compile, copilot, darwin, feature-store, genome, gym, impact, radar, screener, shazam, strategy-ci, terminal, timemachine, verify, xray, zk] | 0f4a354dd554 v6.1.0: 5 [backtest, exchange, proof, synth, wickra]",
+   "repos": [
+    "wickra",
+    "wickra-backtest",
+    "wickra-benchmark",
+    "wickra-compile",
+    "wickra-copilot",
+    "wickra-darwin",
+    "wickra-exchange",
+    "wickra-feature-store",
+    "wickra-genome",
+    "wickra-gym",
+    "wickra-impact",
+    "wickra-proof",
+    "wickra-radar",
+    "wickra-screener",
+    "wickra-shazam",
+    "wickra-strategy-ci",
+    "wickra-synth",
+    "wickra-terminal",
+    "wickra-timemachine",
+    "wickra-verify",
+    "wickra-xray",
+    "wickra-zk"
+   ],
+   "key": "decl:actions|actions/setup-dotnet|0f4a354dd554 v6.1.0=wickra,wickra-backtest,wickra-exchange,wickra-proof,wickra-synth|a98b56852c35 v6.0.0=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk"
+  },
+  {
+   "severity": "drift",
+   "kind": "decl:actions",
+   "subject": "actions/setup-go",
+   "detail": "b7ad1dad31e0 v7.0.0: 17 [benchmark, compile, copilot, darwin, feature-store, genome, gym, impact, radar, screener, shazam, strategy-ci, terminal, timemachine, verify, xray, zk] | d8cbb8045d7f v7.1.0: 5 [backtest, exchange, proof, synth, wickra]",
+   "repos": [
+    "wickra",
+    "wickra-backtest",
+    "wickra-benchmark",
+    "wickra-compile",
+    "wickra-copilot",
+    "wickra-darwin",
+    "wickra-exchange",
+    "wickra-feature-store",
+    "wickra-genome",
+    "wickra-gym",
+    "wickra-impact",
+    "wickra-proof",
+    "wickra-radar",
+    "wickra-screener",
+    "wickra-shazam",
+    "wickra-strategy-ci",
+    "wickra-synth",
+    "wickra-terminal",
+    "wickra-timemachine",
+    "wickra-verify",
+    "wickra-xray",
+    "wickra-zk"
+   ],
+   "key": "decl:actions|actions/setup-go|b7ad1dad31e0 v7.0.0=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|d8cbb8045d7f v7.1.0=wickra,wickra-backtest,wickra-exchange,wickra-proof,wickra-synth"
+  },
+  {
+   "severity": "drift",
+   "kind": "decl:actions",
+   "subject": "actions/setup-java",
+   "detail": "b843ebf9b913 v6.1.0: 17 [benchmark, compile, copilot, darwin, feature-store, genome, gym, impact, radar, screener, shazam, strategy-ci, terminal, timemachine, verify, xray, zk] | d1374f8ac744 v6.3.0: 5 [backtest, exchange, proof, synth, wickra]",
+   "repos": [
+    "wickra",
+    "wickra-backtest",
+    "wickra-benchmark",
+    "wickra-compile",
+    "wickra-copilot",
+    "wickra-darwin",
+    "wickra-exchange",
+    "wickra-feature-store",
+    "wickra-genome",
+    "wickra-gym",
+    "wickra-impact",
+    "wickra-proof",
+    "wickra-radar",
+    "wickra-screener",
+    "wickra-shazam",
+    "wickra-strategy-ci",
+    "wickra-synth",
+    "wickra-terminal",
+    "wickra-timemachine",
+    "wickra-verify",
+    "wickra-xray",
+    "wickra-zk"
+   ],
+   "key": "decl:actions|actions/setup-java|b843ebf9b913 v6.1.0=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|d1374f8ac744 v6.3.0=wickra,wickra-backtest,wickra-exchange,wickra-proof,wickra-synth"
+  },
+  {
+   "severity": "drift",
+   "kind": "decl:actions",
+   "subject": "CodSpeedHQ/action",
+   "detail": "78102a468f96 v5.6.0: 17 [benchmark, compile, copilot, darwin, feature-store, genome, gym, impact, radar, screener, shazam, strategy-ci, terminal, timemachine, verify, xray, zk] | b1f28b5eccf7 v5.8.0: 7 [backtest, embed, exchange, pico, proof, synth, wickra]",
+   "repos": [
+    "wickra",
+    "wickra-backtest",
+    "wickra-benchmark",
+    "wickra-compile",
+    "wickra-copilot",
+    "wickra-darwin",
+    "wickra-embed",
+    "wickra-exchange",
+    "wickra-feature-store",
+    "wickra-genome",
+    "wickra-gym",
+    "wickra-impact",
+    "wickra-pico",
+    "wickra-proof",
+    "wickra-radar",
+    "wickra-screener",
+    "wickra-shazam",
+    "wickra-strategy-ci",
+    "wickra-synth",
+    "wickra-terminal",
+    "wickra-timemachine",
+    "wickra-verify",
+    "wickra-xray",
+    "wickra-zk"
+   ],
+   "key": "decl:actions|CodSpeedHQ/action|78102a468f96 v5.6.0=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|b1f28b5eccf7 v5.8.0=wickra,wickra-backtest,wickra-embed,wickra-exchange,wickra-pico,wickra-proof,wickra-synth"
+  },
+  {
+   "severity": "drift",
+   "kind": "decl:actions",
+   "subject": "github/codeql-action/analyze",
+   "detail": "9b3254085494 v4.39.1: 18 [benchmark, compile, copilot, darwin, feature-store, genome, gym, impact, playground, radar, screener, shazam, strategy-ci, terminal, timemachine, verify, xray, zk] | 1bd86f2fdb4b v4.39.4: 7 [backtest, embed, exchange, pico, proof, synth, wickra]",
+   "repos": [
+    "wickra",
+    "wickra-backtest",
+    "wickra-benchmark",
+    "wickra-compile",
+    "wickra-copilot",
+    "wickra-darwin",
+    "wickra-embed",
+    "wickra-exchange",
+    "wickra-feature-store",
+    "wickra-genome",
+    "wickra-gym",
+    "wickra-impact",
+    "wickra-pico",
+    "wickra-playground",
+    "wickra-proof",
+    "wickra-radar",
+    "wickra-screener",
+    "wickra-shazam",
+    "wickra-strategy-ci",
+    "wickra-synth",
+    "wickra-terminal",
+    "wickra-timemachine",
+    "wickra-verify",
+    "wickra-xray",
+    "wickra-zk"
+   ],
+   "key": "decl:actions|github/codeql-action/analyze|1bd86f2fdb4b v4.39.4=wickra,wickra-backtest,wickra-embed,wickra-exchange,wickra-pico,wickra-proof,wickra-synth|9b3254085494 v4.39.1=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-playground,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk"
+  },
+  {
+   "severity": "drift",
+   "kind": "decl:actions",
+   "subject": "github/codeql-action/init",
+   "detail": "9b3254085494 v4.39.1: 18 [benchmark, compile, copilot, darwin, feature-store, genome, gym, impact, playground, radar, screener, shazam, strategy-ci, terminal, timemachine, verify, xray, zk] | 1bd86f2fdb4b v4.39.4: 7 [backtest, embed, exchange, pico, proof, synth, wickra]",
+   "repos": [
+    "wickra",
+    "wickra-backtest",
+    "wickra-benchmark",
+    "wickra-compile",
+    "wickra-copilot",
+    "wickra-darwin",
+    "wickra-embed",
+    "wickra-exchange",
+    "wickra-feature-store",
+    "wickra-genome",
+    "wickra-gym",
+    "wickra-impact",
+    "wickra-pico",
+    "wickra-playground",
+    "wickra-proof",
+    "wickra-radar",
+    "wickra-screener",
+    "wickra-shazam",
+    "wickra-strategy-ci",
+    "wickra-synth",
+    "wickra-terminal",
+    "wickra-timemachine",
+    "wickra-verify",
+    "wickra-xray",
+    "wickra-zk"
+   ],
+   "key": "decl:actions|github/codeql-action/init|1bd86f2fdb4b v4.39.4=wickra,wickra-backtest,wickra-embed,wickra-exchange,wickra-pico,wickra-proof,wickra-synth|9b3254085494 v4.39.1=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-playground,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk"
+  },
+  {
+   "severity": "drift",
+   "kind": "decl:actions",
+   "subject": "github/codeql-action/upload-sarif",
+   "detail": "9b3254085494 v4.39.1: 18 [benchmark, compile, copilot, darwin, feature-store, genome, gym, impact, playground, radar, screener, shazam, strategy-ci, terminal, timemachine, verify, xray, zk] | 1bd86f2fdb4b v4.39.4: 7 [backtest, embed, exchange, pico, proof, synth, wickra]",
+   "repos": [
+    "wickra",
+    "wickra-backtest",
+    "wickra-benchmark",
+    "wickra-compile",
+    "wickra-copilot",
+    "wickra-darwin",
+    "wickra-embed",
+    "wickra-exchange",
+    "wickra-feature-store",
+    "wickra-genome",
+    "wickra-gym",
+    "wickra-impact",
+    "wickra-pico",
+    "wickra-playground",
+    "wickra-proof",
+    "wickra-radar",
+    "wickra-screener",
+    "wickra-shazam",
+    "wickra-strategy-ci",
+    "wickra-synth",
+    "wickra-terminal",
+    "wickra-timemachine",
+    "wickra-verify",
+    "wickra-xray",
+    "wickra-zk"
+   ],
+   "key": "decl:actions|github/codeql-action/upload-sarif|1bd86f2fdb4b v4.39.4=wickra,wickra-backtest,wickra-embed,wickra-exchange,wickra-pico,wickra-proof,wickra-synth|9b3254085494 v4.39.1=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-playground,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk"
+  },
+  {
+   "severity": "drift",
+   "kind": "decl:actions",
+   "subject": "google/osv-scanner-action/osv-scanner-action",
+   "detail": "b1d267aea521 v2.7.0: 13 [compile, copilot, darwin, genome, gym, impact, radar, shazam, strategy-ci, terminal, timemachine, verify, zk] | 32d3cd482bda v2.7.1: 5 [embed, exchange, pico, proof, wickra]",
+   "repos": [
+    "wickra",
+    "wickra-compile",
+    "wickra-copilot",
+    "wickra-darwin",
+    "wickra-embed",
+    "wickra-exchange",
+    "wickra-genome",
+    "wickra-gym",
+    "wickra-impact",
+    "wickra-pico",
+    "wickra-proof",
+    "wickra-radar",
+    "wickra-shazam",
+    "wickra-strategy-ci",
+    "wickra-terminal",
+    "wickra-timemachine",
+    "wickra-verify",
+    "wickra-zk"
+   ],
+   "key": "decl:actions|google/osv-scanner-action/osv-scanner-action|32d3cd482bda v2.7.1=wickra,wickra-embed,wickra-exchange,wickra-pico,wickra-proof|b1d267aea521 v2.7.0=wickra-compile,wickra-copilot,wickra-darwin,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-zk"
+  },
+  {
+   "severity": "drift",
+   "kind": "decl:actions",
+   "subject": "ossf/scorecard-action",
+   "detail": "fa7117db83c5 v2.5.0: 18 [benchmark, compile, copilot, darwin, feature-store, genome, gym, impact, playground, radar, screener, shazam, strategy-ci, terminal, timemachine, verify, xray, zk] | 23f22cd43608 v2.6.0: 7 [backtest, embed, exchange, pico, proof, synth, wickra]",
+   "repos": [
+    "wickra",
+    "wickra-backtest",
+    "wickra-benchmark",
+    "wickra-compile",
+    "wickra-copilot",
+    "wickra-darwin",
+    "wickra-embed",
+    "wickra-exchange",
+    "wickra-feature-store",
+    "wickra-genome",
+    "wickra-gym",
+    "wickra-impact",
+    "wickra-pico",
+    "wickra-playground",
+    "wickra-proof",
+    "wickra-radar",
+    "wickra-screener",
+    "wickra-shazam",
+    "wickra-strategy-ci",
+    "wickra-synth",
+    "wickra-terminal",
+    "wickra-timemachine",
+    "wickra-verify",
+    "wickra-xray",
+    "wickra-zk"
+   ],
+   "key": "decl:actions|ossf/scorecard-action|23f22cd43608 v2.6.0=wickra,wickra-backtest,wickra-embed,wickra-exchange,wickra-pico,wickra-proof,wickra-synth|fa7117db83c5 v2.5.0=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-playground,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk"
+  },
+  {
+   "severity": "drift",
+   "kind": "decl:actions",
+   "subject": "softprops/action-gh-release",
+   "detail": "efb35369e0ad v3.0.3: 17 [benchmark, compile, copilot, darwin, feature-store, genome, gym, impact, radar, screener, shazam, strategy-ci, terminal, timemachine, verify, xray, zk] | 8a0cd651e5b2 v3.0.4: 7 [backtest, embed, exchange, pico, proof, synth, wickra]",
+   "repos": [
+    "wickra",
+    "wickra-backtest",
+    "wickra-benchmark",
+    "wickra-compile",
+    "wickra-copilot",
+    "wickra-darwin",
+    "wickra-embed",
+    "wickra-exchange",
+    "wickra-feature-store",
+    "wickra-genome",
+    "wickra-gym",
+    "wickra-impact",
+    "wickra-pico",
+    "wickra-proof",
+    "wickra-radar",
+    "wickra-screener",
+    "wickra-shazam",
+    "wickra-strategy-ci",
+    "wickra-synth",
+    "wickra-terminal",
+    "wickra-timemachine",
+    "wickra-verify",
+    "wickra-xray",
+    "wickra-zk"
+   ],
+   "key": "decl:actions|softprops/action-gh-release|8a0cd651e5b2 v3.0.4=wickra,wickra-backtest,wickra-embed,wickra-exchange,wickra-pico,wickra-proof,wickra-synth|efb35369e0ad v3.0.3=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk"
+  },
+  {
+   "severity": "drift",
+   "kind": "decl:actions",
+   "subject": "taiki-e/install-action",
+   "detail": "5488ac5a9516 v2.87.32: 17 [benchmark, compile, copilot, darwin, feature-store, genome, gym, impact, radar, screener, shazam, strategy-ci, terminal, timemachine, verify, xray, zk] | fe3acb53a98b v2.90.8: 7 [backtest, embed, exchange, pico, proof, synth, wickra]",
+   "repos": [
+    "wickra",
+    "wickra-backtest",
+    "wickra-benchmark",
+    "wickra-compile",
+    "wickra-copilot",
+    "wickra-darwin",
+    "wickra-embed",
+    "wickra-exchange",
+    "wickra-feature-store",
+    "wickra-genome",
+    "wickra-gym",
+    "wickra-impact",
+    "wickra-pico",
+    "wickra-proof",
+    "wickra-radar",
+    "wickra-screener",
+    "wickra-shazam",
+    "wickra-strategy-ci",
+    "wickra-synth",
+    "wickra-terminal",
+    "wickra-timemachine",
+    "wickra-verify",
+    "wickra-xray",
+    "wickra-zk"
+   ],
+   "key": "decl:actions|taiki-e/install-action|5488ac5a9516 v2.87.32=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|fe3acb53a98b v2.90.8=wickra,wickra-backtest,wickra-embed,wickra-exchange,wickra-pico,wickra-proof,wickra-synth"
+  },
+  {
+   "severity": "drift",
+   "kind": "decl:actions",
+   "subject": "zizmorcore/zizmor-action",
+   "detail": "53290badfa36 v0.8.0: 18 [benchmark, compile, copilot, darwin, feature-store, genome, gym, impact, playground, radar, screener, shazam, strategy-ci, terminal, timemachine, verify, xray, zk] | 1b4550e92964 v0.9.2: 7 [backtest, embed, exchange, pico, proof, synth, wickra]",
+   "repos": [
+    "wickra",
+    "wickra-backtest",
+    "wickra-benchmark",
+    "wickra-compile",
+    "wickra-copilot",
+    "wickra-darwin",
+    "wickra-embed",
+    "wickra-exchange",
+    "wickra-feature-store",
+    "wickra-genome",
+    "wickra-gym",
+    "wickra-impact",
+    "wickra-pico",
+    "wickra-playground",
+    "wickra-proof",
+    "wickra-radar",
+    "wickra-screener",
+    "wickra-shazam",
+    "wickra-strategy-ci",
+    "wickra-synth",
+    "wickra-terminal",
+    "wickra-timemachine",
+    "wickra-verify",
+    "wickra-xray",
+    "wickra-zk"
+   ],
+   "key": "decl:actions|zizmorcore/zizmor-action|1b4550e92964 v0.9.2=wickra,wickra-backtest,wickra-embed,wickra-exchange,wickra-pico,wickra-proof,wickra-synth|53290badfa36 v0.8.0=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-playground,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk"
+  },
+  {
+   "severity": "drift",
+   "kind": "decl:dotnet",
+   "subject": "Microsoft.NET.Test.Sdk",
+   "detail": "18.11.0: 17 [benchmark, compile, copilot, darwin, feature-store, genome, gym, impact, radar, screener, shazam, strategy-ci, terminal, timemachine, verify, xray, zk] | 18.12.0: 5 [backtest, exchange, proof, synth, wickra]",
+   "repos": [
+    "wickra",
+    "wickra-backtest",
+    "wickra-benchmark",
+    "wickra-compile",
+    "wickra-copilot",
+    "wickra-darwin",
+    "wickra-exchange",
+    "wickra-feature-store",
+    "wickra-genome",
+    "wickra-gym",
+    "wickra-impact",
+    "wickra-proof",
+    "wickra-radar",
+    "wickra-screener",
+    "wickra-shazam",
+    "wickra-strategy-ci",
+    "wickra-synth",
+    "wickra-terminal",
+    "wickra-timemachine",
+    "wickra-verify",
+    "wickra-xray",
+    "wickra-zk"
+   ],
+   "key": "decl:dotnet|Microsoft.NET.Test.Sdk|18.11.0=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|18.12.0=wickra,wickra-backtest,wickra-exchange,wickra-proof,wickra-synth"
+  },
+  {
+   "severity": "drift",
+   "kind": "decl:maven",
+   "subject": "plugin org.codehaus.mojo:exec-maven-plugin",
+   "detail": "3.6.4: 5 [darwin, genome, gym, impact, timemachine] | 3.7.0: 2 [backtest, wickra]",
+   "repos": [
+    "wickra",
+    "wickra-backtest",
+    "wickra-darwin",
+    "wickra-genome",
+    "wickra-gym",
+    "wickra-impact",
+    "wickra-timemachine"
+   ],
+   "key": "decl:maven|plugin org.codehaus.mojo:exec-maven-plugin|3.6.4=wickra-darwin,wickra-genome,wickra-gym,wickra-impact,wickra-timemachine|3.7.0=wickra,wickra-backtest"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-backtest Cargo.lock",
+   "detail": "wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-backtest"
+   ],
+   "key": "lock-behind|wickra-backtest Cargo.lock|wickra,wickra-backtest|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-backtest Cargo.lock",
+   "detail": "wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-backtest"
+   ],
+   "key": "lock-behind|wickra-backtest Cargo.lock|wickra,wickra-backtest|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-benchmark Cargo.lock",
+   "detail": "wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-benchmark"
+   ],
+   "key": "lock-behind|wickra-benchmark Cargo.lock|wickra,wickra-benchmark|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-benchmark Cargo.lock",
+   "detail": "wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-benchmark"
+   ],
+   "key": "lock-behind|wickra-benchmark Cargo.lock|wickra,wickra-benchmark|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-compile Cargo.lock",
+   "detail": "wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-compile"
+   ],
+   "key": "lock-behind|wickra-compile Cargo.lock|wickra,wickra-compile|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-compile Cargo.lock",
+   "detail": "wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-compile"
+   ],
+   "key": "lock-behind|wickra-compile Cargo.lock|wickra,wickra-compile|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-copilot Cargo.lock",
+   "detail": "wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-copilot"
+   ],
+   "key": "lock-behind|wickra-copilot Cargo.lock|wickra,wickra-copilot|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-copilot Cargo.lock",
+   "detail": "wickra-data locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-copilot"
+   ],
+   "key": "lock-behind|wickra-copilot Cargo.lock|wickra,wickra-copilot|wickra-data locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-copilot Cargo.lock",
+   "detail": "wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-copilot"
+   ],
+   "key": "lock-behind|wickra-copilot Cargo.lock|wickra,wickra-copilot|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-darwin Cargo.lock",
+   "detail": "wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-darwin"
+   ],
+   "key": "lock-behind|wickra-darwin Cargo.lock|wickra,wickra-darwin|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-darwin Cargo.lock",
+   "detail": "wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-darwin"
+   ],
+   "key": "lock-behind|wickra-darwin Cargo.lock|wickra,wickra-darwin|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-embed Cargo.lock",
+   "detail": "wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-embed"
+   ],
+   "key": "lock-behind|wickra-embed Cargo.lock|wickra,wickra-embed|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-embed Cargo.lock",
+   "detail": "wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-embed"
+   ],
+   "key": "lock-behind|wickra-embed Cargo.lock|wickra,wickra-embed|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-exchange Cargo.lock",
+   "detail": "wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-exchange"
+   ],
+   "key": "lock-behind|wickra-exchange Cargo.lock|wickra,wickra-exchange|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-exchange Cargo.lock",
+   "detail": "wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-exchange"
+   ],
+   "key": "lock-behind|wickra-exchange Cargo.lock|wickra,wickra-exchange|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-feature-store Cargo.lock",
+   "detail": "wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-feature-store"
+   ],
+   "key": "lock-behind|wickra-feature-store Cargo.lock|wickra,wickra-feature-store|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-feature-store Cargo.lock",
+   "detail": "wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-feature-store"
+   ],
+   "key": "lock-behind|wickra-feature-store Cargo.lock|wickra,wickra-feature-store|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-genome Cargo.lock",
+   "detail": "wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-genome"
+   ],
+   "key": "lock-behind|wickra-genome Cargo.lock|wickra,wickra-genome|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-genome Cargo.lock",
+   "detail": "wickra-data locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-genome"
+   ],
+   "key": "lock-behind|wickra-genome Cargo.lock|wickra,wickra-genome|wickra-data locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-genome Cargo.lock",
+   "detail": "wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-genome"
+   ],
+   "key": "lock-behind|wickra-genome Cargo.lock|wickra,wickra-genome|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-gym Cargo.lock",
+   "detail": "wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-gym"
+   ],
+   "key": "lock-behind|wickra-gym Cargo.lock|wickra,wickra-gym|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-gym Cargo.lock",
+   "detail": "wickra-data locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-gym"
+   ],
+   "key": "lock-behind|wickra-gym Cargo.lock|wickra,wickra-gym|wickra-data locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-gym Cargo.lock",
+   "detail": "wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-gym"
+   ],
+   "key": "lock-behind|wickra-gym Cargo.lock|wickra,wickra-gym|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-impact Cargo.lock",
+   "detail": "wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-impact"
+   ],
+   "key": "lock-behind|wickra-impact Cargo.lock|wickra,wickra-impact|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-impact Cargo.lock",
+   "detail": "wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-impact"
+   ],
+   "key": "lock-behind|wickra-impact Cargo.lock|wickra,wickra-impact|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-proof Cargo.lock",
+   "detail": "wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-proof"
+   ],
+   "key": "lock-behind|wickra-proof Cargo.lock|wickra,wickra-proof|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-proof Cargo.lock",
+   "detail": "wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-proof"
+   ],
+   "key": "lock-behind|wickra-proof Cargo.lock|wickra,wickra-proof|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-radar Cargo.lock",
+   "detail": "wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-radar"
+   ],
+   "key": "lock-behind|wickra-radar Cargo.lock|wickra,wickra-radar|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-radar Cargo.lock",
+   "detail": "wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-radar"
+   ],
+   "key": "lock-behind|wickra-radar Cargo.lock|wickra,wickra-radar|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-screener Cargo.lock",
+   "detail": "wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-screener"
+   ],
+   "key": "lock-behind|wickra-screener Cargo.lock|wickra,wickra-screener|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-screener Cargo.lock",
+   "detail": "wickra-data locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-screener"
+   ],
+   "key": "lock-behind|wickra-screener Cargo.lock|wickra,wickra-screener|wickra-data locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-screener Cargo.lock",
+   "detail": "wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-screener"
+   ],
+   "key": "lock-behind|wickra-screener Cargo.lock|wickra,wickra-screener|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-shazam Cargo.lock",
+   "detail": "wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-shazam"
+   ],
+   "key": "lock-behind|wickra-shazam Cargo.lock|wickra,wickra-shazam|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-shazam Cargo.lock",
+   "detail": "wickra-data locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-shazam"
+   ],
+   "key": "lock-behind|wickra-shazam Cargo.lock|wickra,wickra-shazam|wickra-data locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-shazam Cargo.lock",
+   "detail": "wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-shazam"
+   ],
+   "key": "lock-behind|wickra-shazam Cargo.lock|wickra,wickra-shazam|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-strategy-ci Cargo.lock",
+   "detail": "wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-strategy-ci"
+   ],
+   "key": "lock-behind|wickra-strategy-ci Cargo.lock|wickra,wickra-strategy-ci|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-strategy-ci Cargo.lock",
+   "detail": "wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-strategy-ci"
+   ],
+   "key": "lock-behind|wickra-strategy-ci Cargo.lock|wickra,wickra-strategy-ci|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-terminal Cargo.lock",
+   "detail": "wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-terminal"
+   ],
+   "key": "lock-behind|wickra-terminal Cargo.lock|wickra,wickra-terminal|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-terminal Cargo.lock",
+   "detail": "wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-terminal"
+   ],
+   "key": "lock-behind|wickra-terminal Cargo.lock|wickra,wickra-terminal|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-timemachine Cargo.lock",
+   "detail": "wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-timemachine"
+   ],
+   "key": "lock-behind|wickra-timemachine Cargo.lock|wickra,wickra-timemachine|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-timemachine Cargo.lock",
+   "detail": "wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-timemachine"
+   ],
+   "key": "lock-behind|wickra-timemachine Cargo.lock|wickra,wickra-timemachine|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-verify Cargo.lock",
+   "detail": "wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-verify"
+   ],
+   "key": "lock-behind|wickra-verify Cargo.lock|wickra,wickra-verify|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-verify Cargo.lock",
+   "detail": "wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-verify"
+   ],
+   "key": "lock-behind|wickra-verify Cargo.lock|wickra,wickra-verify|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-xray Cargo.lock",
+   "detail": "wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-xray"
+   ],
+   "key": "lock-behind|wickra-xray Cargo.lock|wickra,wickra-xray|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-xray Cargo.lock",
+   "detail": "wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-xray"
+   ],
+   "key": "lock-behind|wickra-xray Cargo.lock|wickra,wickra-xray|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-zk bindings/wasm/Cargo.lock",
+   "detail": "wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-zk"
+   ],
+   "key": "lock-behind|wickra-zk bindings/wasm/Cargo.lock|wickra,wickra-zk|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-zk bindings/wasm/Cargo.lock",
+   "detail": "wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-zk"
+   ],
+   "key": "lock-behind|wickra-zk bindings/wasm/Cargo.lock|wickra,wickra-zk|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-zk Cargo.lock",
+   "detail": "wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-zk"
+   ],
+   "key": "lock-behind|wickra-zk Cargo.lock|wickra,wickra-zk|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-zk Cargo.lock",
+   "detail": "wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-zk"
+   ],
+   "key": "lock-behind|wickra-zk Cargo.lock|wickra,wickra-zk|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-zk guest/methods/guest/Cargo.lock",
+   "detail": "wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-zk"
+   ],
+   "key": "lock-behind|wickra-zk guest/methods/guest/Cargo.lock|wickra,wickra-zk|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
+  {
+   "severity": "drift",
+   "kind": "lock-behind",
+   "subject": "wickra-zk guest/methods/guest/Cargo.lock",
+   "detail": "wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
+   "repos": [
+    "wickra",
+    "wickra-zk"
+   ],
+   "key": "lock-behind|wickra-zk guest/methods/guest/Cargo.lock|wickra,wickra-zk|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)"
+  },
   {
    "severity": "explained",
    "kind": "decl:cargo",
@@ -309,7 +1408,7 @@
    "severity": "info",
    "kind": "decl:cargo",
    "subject": "wickra-core",
-   "detail": "15 consumer(s) pin 2.0; wickra declares its own crate as 2.2.1",
+   "detail": "15 consumer(s) pin 2.0; wickra declares its own crate as 2.2.2",
    "repos": [
     "wickra",
     "wickra-backtest",
@@ -328,13 +1427,13 @@
     "wickra-terminal",
     "wickra-timemachine"
    ],
-   "key": "decl:own|wickra-core|2.0=wickra-backtest,wickra-benchmark,wickra-copilot,wickra-darwin,wickra-embed,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-screener,wickra-shazam,wickra-synth,wickra-terminal,wickra-timemachine|2.2.1"
+   "key": "decl:own|wickra-core|2.0=wickra-backtest,wickra-benchmark,wickra-copilot,wickra-darwin,wickra-embed,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-screener,wickra-shazam,wickra-synth,wickra-terminal,wickra-timemachine|2.2.2"
   },
   {
    "severity": "info",
    "kind": "decl:cargo",
    "subject": "wickra-data",
-   "detail": "6 consumer(s) pin 2.0; wickra declares its own crate as 2.2.1",
+   "detail": "6 consumer(s) pin 2.0; wickra declares its own crate as 2.2.2",
    "repos": [
     "wickra",
     "wickra-copilot",
@@ -344,18 +1443,18 @@
     "wickra-shazam",
     "wickra-synth"
    ],
-   "key": "decl:own|wickra-data|2.0=wickra-copilot,wickra-genome,wickra-gym,wickra-screener,wickra-shazam,wickra-synth|2.2.1"
+   "key": "decl:own|wickra-data|2.0=wickra-copilot,wickra-genome,wickra-gym,wickra-screener,wickra-shazam,wickra-synth|2.2.2"
   },
   {
    "severity": "info",
    "kind": "decl:cargo",
    "subject": "wickra-embed-core",
-   "detail": "1 consumer(s) pin =0.1.4; embed declares its own crate as 0.1.4",
+   "detail": "1 consumer(s) pin =0.1.5; embed declares its own crate as 0.1.5",
    "repos": [
     "wickra-embed",
     "wickra-pico"
    ],
-   "key": "decl:own|wickra-embed-core|=0.1.4=wickra-pico|0.1.4"
+   "key": "decl:own|wickra-embed-core|=0.1.5=wickra-pico|0.1.5"
   },
   {
    "severity": "info",
@@ -1053,37 +2152,6 @@
     "wickra-zk"
    ],
    "key": "lock:cargo|jiff-tzdb-platform|0.1.x=wickra-zk,wickra-zk@guest/builder|1.x=wickra-zk,wickra-zk@guest/builder"
-  },
-  {
-   "severity": "info",
-   "kind": "lock:cargo",
-   "subject": "napi-derive-backend",
-   "detail": "8.x: 21 [backtest, benchmark, compile, copilot, darwin, exchange, feature-store, genome, gym, impact, proof, radar, screener, shazam, strategy-ci, synth, terminal, timemachine, verify, xray, zk] | 6.x: 1 [wickra]",
-   "repos": [
-    "wickra",
-    "wickra-backtest",
-    "wickra-benchmark",
-    "wickra-compile",
-    "wickra-copilot",
-    "wickra-darwin",
-    "wickra-exchange",
-    "wickra-feature-store",
-    "wickra-genome",
-    "wickra-gym",
-    "wickra-impact",
-    "wickra-proof",
-    "wickra-radar",
-    "wickra-screener",
-    "wickra-shazam",
-    "wickra-strategy-ci",
-    "wickra-synth",
-    "wickra-terminal",
-    "wickra-timemachine",
-    "wickra-verify",
-    "wickra-xray",
-    "wickra-zk"
-   ],
-   "key": "lock:cargo|napi-derive-backend|6.x=wickra|8.x=wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk"
   },
   {
    "severity": "info",
@@ -1915,6 +2983,99 @@
   {
    "severity": "info",
    "kind": "lock:npm",
+   "subject": "@emnapi/core",
+   "detail": "1.x: 17 [benchmark, compile, copilot, darwin, feature-store, genome, gym, impact, radar, screener, shazam, strategy-ci, terminal, timemachine, verify, xray, zk] | 2.x: 5 [backtest, exchange, proof, synth, wickra]",
+   "repos": [
+    "wickra",
+    "wickra-backtest",
+    "wickra-benchmark",
+    "wickra-compile",
+    "wickra-copilot",
+    "wickra-darwin",
+    "wickra-exchange",
+    "wickra-feature-store",
+    "wickra-genome",
+    "wickra-gym",
+    "wickra-impact",
+    "wickra-proof",
+    "wickra-radar",
+    "wickra-screener",
+    "wickra-shazam",
+    "wickra-strategy-ci",
+    "wickra-synth",
+    "wickra-terminal",
+    "wickra-timemachine",
+    "wickra-verify",
+    "wickra-xray",
+    "wickra-zk"
+   ],
+   "key": "lock:npm|@emnapi/core|1.x=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|2.x=wickra,wickra-backtest,wickra-exchange,wickra-proof,wickra-synth"
+  },
+  {
+   "severity": "info",
+   "kind": "lock:npm",
+   "subject": "@emnapi/runtime",
+   "detail": "1.x: 17 [benchmark, compile, copilot, darwin, feature-store, genome, gym, impact, radar, screener, shazam, strategy-ci, terminal, timemachine, verify, xray, zk] | 2.x: 5 [backtest, exchange, proof, synth, wickra]",
+   "repos": [
+    "wickra",
+    "wickra-backtest",
+    "wickra-benchmark",
+    "wickra-compile",
+    "wickra-copilot",
+    "wickra-darwin",
+    "wickra-exchange",
+    "wickra-feature-store",
+    "wickra-genome",
+    "wickra-gym",
+    "wickra-impact",
+    "wickra-proof",
+    "wickra-radar",
+    "wickra-screener",
+    "wickra-shazam",
+    "wickra-strategy-ci",
+    "wickra-synth",
+    "wickra-terminal",
+    "wickra-timemachine",
+    "wickra-verify",
+    "wickra-xray",
+    "wickra-zk"
+   ],
+   "key": "lock:npm|@emnapi/runtime|1.x=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|2.x=wickra,wickra-backtest,wickra-exchange,wickra-proof,wickra-synth"
+  },
+  {
+   "severity": "info",
+   "kind": "lock:npm",
+   "subject": "@emnapi/wasi-threads",
+   "detail": "1.x: 17 [benchmark, compile, copilot, darwin, feature-store, genome, gym, impact, radar, screener, shazam, strategy-ci, terminal, timemachine, verify, xray, zk] | 2.x: 5 [backtest, exchange, proof, synth, wickra]",
+   "repos": [
+    "wickra",
+    "wickra-backtest",
+    "wickra-benchmark",
+    "wickra-compile",
+    "wickra-copilot",
+    "wickra-darwin",
+    "wickra-exchange",
+    "wickra-feature-store",
+    "wickra-genome",
+    "wickra-gym",
+    "wickra-impact",
+    "wickra-proof",
+    "wickra-radar",
+    "wickra-screener",
+    "wickra-shazam",
+    "wickra-strategy-ci",
+    "wickra-synth",
+    "wickra-terminal",
+    "wickra-timemachine",
+    "wickra-verify",
+    "wickra-xray",
+    "wickra-zk"
+   ],
+   "key": "lock:npm|@emnapi/wasi-threads|1.x=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|2.x=wickra,wickra-backtest,wickra-exchange,wickra-proof,wickra-synth"
+  },
+  {
+   "severity": "info",
+   "kind": "lock:npm",
    "subject": "@octokit/openapi-types",
    "detail": "29.x: 22 [backtest, benchmark, compile, copilot, darwin, exchange, feature-store, genome, gym, impact, proof, radar, screener, shazam, strategy-ci, synth, terminal, timemachine, verify, wickra, xray, zk] | 27.x: 22 [backtest, benchmark, compile, copilot, darwin, exchange, feature-store, genome, gym, impact, proof, radar, screener, shazam, strategy-ci, synth, terminal, timemachine, verify, wickra, xray, zk]",
    "repos": [
@@ -1985,6 +3146,37 @@
     "wickra-xray"
    ],
    "key": "lock:npm|@oxc-project/types|0.154.x=wickra-playground@package-lock.json|0.155.x=wickra-terminal@web,wickra-xray@web"
+  },
+  {
+   "severity": "info",
+   "kind": "lock:npm",
+   "subject": "argparse",
+   "detail": "2.x: 17 [benchmark, compile, copilot, darwin, feature-store, genome, gym, impact, radar, screener, shazam, strategy-ci, terminal, timemachine, verify, xray, zk] | 3.x: 5 [backtest, exchange, proof, synth, wickra]",
+   "repos": [
+    "wickra",
+    "wickra-backtest",
+    "wickra-benchmark",
+    "wickra-compile",
+    "wickra-copilot",
+    "wickra-darwin",
+    "wickra-exchange",
+    "wickra-feature-store",
+    "wickra-genome",
+    "wickra-gym",
+    "wickra-impact",
+    "wickra-proof",
+    "wickra-radar",
+    "wickra-screener",
+    "wickra-shazam",
+    "wickra-strategy-ci",
+    "wickra-synth",
+    "wickra-terminal",
+    "wickra-timemachine",
+    "wickra-verify",
+    "wickra-xray",
+    "wickra-zk"
+   ],
+   "key": "lock:npm|argparse|2.x=wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|3.x=wickra,wickra-backtest,wickra-exchange,wickra-proof,wickra-synth"
   },
   {
    "severity": "info",
