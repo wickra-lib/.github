@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-26T23:51:14Z",
+  "scanned_at": "2026-12-27T04:17:42Z",
   "org": "wickra-lib",
   "token": "GITHUB_TOKEN",
   "skipped": [],
@@ -21,14 +21,20 @@
     {
       "repo": ".github",
       "branch": "main",
-      "sha": "46d8c6a3",
-      "full_sha": "46d8c6a3656ac3c8d90a71dd0d4d2808908675f9",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-26T21:57:14Z",
-      "passed": [],
+      "sha": "90969f18",
+      "full_sha": "90969f186e009c9bb7256cff9feac05417737e0d",
+      "subject": "deps(actions): bump the github-actions group with 2 updates (#105)",
+      "committed_at": "2026-12-27T04:16:33Z",
+      "passed": [
+        "Unit tests (retry paths the live run cannot provoke)"
+      ],
       "failed": [],
       "running": [
-        "refresh"
+        "GITHUB_TOKEN (changes, binary, large file, delete, tree, tag)",
+        "wickra-lib-bot app token",
+        "refresh",
+        "refresh",
+        "Audit workflows"
       ],
       "skipped": [],
       "links": []
@@ -41,6 +47,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-16T12:23:14Z",
       "passed": [
+        "refresh",
+        "Pull the counts and the released version",
         "refresh",
         "Pull the counts and the released version",
         "Pull the counts and the released version",
@@ -579,6 +587,7 @@
         "Pull the released engine versions",
         "Pull the released engine versions",
         "Pull the released engine versions",
+        "Pull the released engine versions",
         "External links (lychee)",
         "Pull the released engine versions",
         "Pull the released engine versions",
@@ -660,6 +669,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-16T18:01:29Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -965,6 +976,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-09T05:48:35Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
@@ -1330,6 +1343,7 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-09T01:54:30Z",
       "passed": [
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -1735,6 +1749,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -2112,6 +2128,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -2220,6 +2238,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-16T09:52:34Z",
       "passed": [
+        "refresh",
+        "Pull the counts and the released version",
         "refresh",
         "Pull the counts and the released version",
         "Pull the counts and the released version",
@@ -2451,6 +2471,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-09T05:45:09Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
@@ -2805,6 +2827,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-16T06:57:49Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
@@ -3182,6 +3206,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -3528,6 +3554,7 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-09T01:54:33Z",
       "passed": [
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -3869,6 +3896,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-09T05:46:03Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
@@ -4246,6 +4275,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -4350,6 +4381,7 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-16T07:00:12Z",
       "passed": [
+        "Pull the released engine versions and the indicator count",
         "refresh",
         "Pull the released engine versions and the indicator count",
         "refresh",
@@ -4619,6 +4651,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -4762,6 +4796,8 @@
       "subject": "deps(npm): bump minimatch, eslint, @typescript-eslint/parser, @typescrip",
       "committed_at": "2026-11-28T21:22:37Z",
       "passed": [
+        "Build and prove the wheel",
+        "Pull the released engine versions",
         "Build and prove the wheel",
         "Pull the released engine versions",
         "Build and prove the wheel",
@@ -4989,6 +5025,7 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-22T16:54:00Z",
       "passed": [
+        "Pull the indicator counts",
         "refresh",
         "Pull the indicator counts",
         "refresh",
@@ -5239,6 +5276,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-09T05:44:00Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
@@ -5645,6 +5684,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -5922,6 +5963,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-09T05:43:40Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
@@ -6290,6 +6333,8 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -6607,6 +6652,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-09T02:35:00Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
@@ -6940,6 +6987,7 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-16T07:00:08Z",
       "passed": [
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -7356,6 +7404,8 @@
       "passed": [
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -7639,6 +7689,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-09T05:48:03Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
@@ -8036,6 +8088,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -8387,6 +8441,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -8727,6 +8783,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -8834,16 +8892,46 @@
     {
       "kind": "actions",
       "repo": ".github",
-      "id": 52027371595,
+      "id": 52055615470,
+      "attempt": 1,
+      "name": "Refresh social badges",
+      "title": "deps(actions): bump the github-actions group with 2 updates (#105)",
+      "event": "push",
+      "branch": "main",
+      "sha": "90969f18",
+      "status": "in_progress",
+      "started_at": "2026-12-27T04:16:36Z",
+      "url": "https://github.com/wickra-lib/.github/actions/runs/52055615470",
+      "stranded": false
+    },
+    {
+      "kind": "actions",
+      "repo": ".github",
+      "id": 52055615547,
       "attempt": 1,
       "name": "Refresh main status",
-      "title": "Refresh main status",
-      "event": "schedule",
+      "title": "deps(actions): bump the github-actions group with 2 updates (#105)",
+      "event": "push",
       "branch": "main",
-      "sha": "46d8c6a3",
+      "sha": "90969f18",
       "status": "in_progress",
-      "started_at": "2026-12-26T23:50:04Z",
-      "url": "https://github.com/wickra-lib/.github/actions/runs/52027371595",
+      "started_at": "2026-12-27T04:16:36Z",
+      "url": "https://github.com/wickra-lib/.github/actions/runs/52055615547",
+      "stranded": false
+    },
+    {
+      "kind": "actions",
+      "repo": ".github",
+      "id": 52055615478,
+      "attempt": 1,
+      "name": "Signed commit self-test",
+      "title": "deps(actions): bump the github-actions group with 2 updates (#105)",
+      "event": "push",
+      "branch": "main",
+      "sha": "90969f18",
+      "status": "in_progress",
+      "started_at": "2026-12-27T04:16:36Z",
+      "url": "https://github.com/wickra-lib/.github/actions/runs/52055615478",
       "stranded": false
     },
     {
@@ -8937,19 +9025,6 @@
       "stranded": true
     },
     {
-      "kind": "check",
-      "repo": "wickra-copilot-site",
-      "id": 160865119557,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "1794030b",
-      "status": "in_progress",
-      "started_at": "2026-12-26T23:49:14Z",
-      "url": "https://github.com/wickra-lib/wickra-copilot-site/runs/160865119557",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-copilot-site/095665d7-203e-4b27-ae5a-7d8246755dd4",
-      "superseded": true
-    },
-    {
       "kind": "actions",
       "repo": "wickra-darwin-site",
       "id": 37655500831,
@@ -8963,19 +9038,6 @@
       "started_at": "2026-10-07T16:53:07Z",
       "url": "https://github.com/wickra-lib/wickra-darwin-site/actions/runs/37655500831",
       "stranded": true
-    },
-    {
-      "kind": "check",
-      "repo": "wickra-darwin-site",
-      "id": 160865119714,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "0f28c3c1",
-      "status": "in_progress",
-      "started_at": "2026-12-26T23:49:14Z",
-      "url": "https://github.com/wickra-lib/wickra-darwin-site/runs/160865119714",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-darwin-site/f42a6e16-0296-4dc6-8cb1-bc4b5f20f2a4",
-      "superseded": true
     },
     {
       "kind": "actions",
@@ -8993,19 +9055,6 @@
       "stranded": true
     },
     {
-      "kind": "check",
-      "repo": "wickra-embed-site",
-      "id": 160865119064,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "9dd8363e",
-      "status": "in_progress",
-      "started_at": "2026-12-26T23:49:14Z",
-      "url": "https://github.com/wickra-lib/wickra-embed-site/runs/160865119064",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-embed-site/bda73b91-a686-41c3-8795-1f8d92f20776",
-      "superseded": true
-    },
-    {
       "kind": "actions",
       "repo": "wickra-exchange-site",
       "id": 37655526322,
@@ -9019,19 +9068,6 @@
       "started_at": "2026-10-07T16:56:15Z",
       "url": "https://github.com/wickra-lib/wickra-exchange-site/actions/runs/37655526322",
       "stranded": true
-    },
-    {
-      "kind": "check",
-      "repo": "wickra-exchange-site",
-      "id": 160865122221,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "bf7c44f8",
-      "status": "in_progress",
-      "started_at": "2026-12-26T23:49:15Z",
-      "url": "https://github.com/wickra-lib/wickra-exchange-site/runs/160865122221",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-exchange-site/f617a363-93e5-4e47-8c0c-c1214af53a8a",
-      "superseded": true
     },
     {
       "kind": "actions",
@@ -9049,19 +9085,6 @@
       "stranded": true
     },
     {
-      "kind": "check",
-      "repo": "wickra-feature-store-site",
-      "id": 160865121262,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "4f0da758",
-      "status": "in_progress",
-      "started_at": "2026-12-26T23:49:15Z",
-      "url": "https://github.com/wickra-lib/wickra-feature-store-site/runs/160865121262",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-feature-store-site/8460b118-2196-4b87-a0ca-faae8fac1691",
-      "superseded": true
-    },
-    {
       "kind": "actions",
       "repo": "wickra-genome-site",
       "id": 37655508740,
@@ -9077,19 +9100,6 @@
       "stranded": true
     },
     {
-      "kind": "check",
-      "repo": "wickra-genome-site",
-      "id": 160865120955,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "7d2f7a4c",
-      "status": "in_progress",
-      "started_at": "2026-12-26T23:49:14Z",
-      "url": "https://github.com/wickra-lib/wickra-genome-site/runs/160865120955",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-genome-site/263c7710-9406-4466-8715-2fa1764c3db7",
-      "superseded": true
-    },
-    {
       "kind": "actions",
       "repo": "wickra-gym-site",
       "id": 37655512998,
@@ -9103,32 +9113,6 @@
       "started_at": "2026-10-07T16:54:08Z",
       "url": "https://github.com/wickra-lib/wickra-gym-site/actions/runs/37655512998",
       "stranded": true
-    },
-    {
-      "kind": "check",
-      "repo": "wickra-gym-site",
-      "id": 160865122311,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "164cd970",
-      "status": "in_progress",
-      "started_at": "2026-12-26T23:49:15Z",
-      "url": "https://github.com/wickra-lib/wickra-gym-site/runs/160865122311",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-gym-site/96bd140f-157a-4591-9c39-b021e1692283",
-      "superseded": true
-    },
-    {
-      "kind": "check",
-      "repo": "wickra-impact-site",
-      "id": 160865123820,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "1e84e58f",
-      "status": "in_progress",
-      "started_at": "2026-12-26T23:49:15Z",
-      "url": "https://github.com/wickra-lib/wickra-impact-site/runs/160865123820",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-impact-site/bfb43921-b4a2-4cd1-8176-e9ac311536e3",
-      "superseded": true
     },
     {
       "kind": "actions",
@@ -9161,19 +9145,6 @@
       "stranded": true
     },
     {
-      "kind": "check",
-      "repo": "wickra-pico-site",
-      "id": 160865121911,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "9b29d6db",
-      "status": "in_progress",
-      "started_at": "2026-12-26T23:49:15Z",
-      "url": "https://github.com/wickra-lib/wickra-pico-site/runs/160865121911",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-pico-site/2bb373a7-caa8-486d-8e63-0cad3227ac83",
-      "superseded": true
-    },
-    {
       "kind": "actions",
       "repo": "wickra-playground",
       "id": 37655528093,
@@ -9187,19 +9158,6 @@
       "started_at": "2026-10-07T16:56:35Z",
       "url": "https://github.com/wickra-lib/wickra-playground/actions/runs/37655528093",
       "stranded": true
-    },
-    {
-      "kind": "check",
-      "repo": "wickra-playground-site",
-      "id": 160865136132,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "7bafc576",
-      "status": "in_progress",
-      "started_at": "2026-12-26T23:49:17Z",
-      "url": "https://github.com/wickra-lib/wickra-playground-site/runs/160865136132",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-playground-site/1c80ee9f-87e1-4fc2-a63a-ac7bbe78eb3b",
-      "superseded": true
     },
     {
       "kind": "actions",
@@ -9232,32 +9190,6 @@
       "stranded": true
     },
     {
-      "kind": "check",
-      "repo": "wickra-radar-site",
-      "id": 160865138393,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "c4b04d0a",
-      "status": "in_progress",
-      "started_at": "2026-12-26T23:49:18Z",
-      "url": "https://github.com/wickra-lib/wickra-radar-site/runs/160865138393",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-radar-site/2eb54495-31f8-4399-a741-b97c05ed6744",
-      "superseded": true
-    },
-    {
-      "kind": "check",
-      "repo": "wickra-screener-site",
-      "id": 160865138817,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "a0e555ea",
-      "status": "in_progress",
-      "started_at": "2026-12-26T23:49:18Z",
-      "url": "https://github.com/wickra-lib/wickra-screener-site/runs/160865138817",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-screener-site/61565c63-250e-40e6-a0b9-8869125b461e",
-      "superseded": true
-    },
-    {
       "kind": "actions",
       "repo": "wickra-shazam-site",
       "id": 37655501023,
@@ -9271,32 +9203,6 @@
       "started_at": "2026-10-07T16:53:07Z",
       "url": "https://github.com/wickra-lib/wickra-shazam-site/actions/runs/37655501023",
       "stranded": true
-    },
-    {
-      "kind": "check",
-      "repo": "wickra-shazam-site",
-      "id": 160865139278,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "9907fa6e",
-      "status": "in_progress",
-      "started_at": "2026-12-26T23:49:18Z",
-      "url": "https://github.com/wickra-lib/wickra-shazam-site/runs/160865139278",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-shazam-site/7a79361d-6e1d-4d1e-93af-ff650c1cc0ae",
-      "superseded": true
-    },
-    {
-      "kind": "check",
-      "repo": "wickra-strategy-ci-site",
-      "id": 160865141851,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "efd729f8",
-      "status": "in_progress",
-      "started_at": "2026-12-26T23:49:18Z",
-      "url": "https://github.com/wickra-lib/wickra-strategy-ci-site/runs/160865141851",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-strategy-ci-site/ef4faf91-8d40-40e3-bd4d-3cfc6c9613e4",
-      "superseded": true
     },
     {
       "kind": "actions",
@@ -9314,19 +9220,6 @@
       "stranded": true
     },
     {
-      "kind": "check",
-      "repo": "wickra-synth-site",
-      "id": 160865141949,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "8c6c3655",
-      "status": "in_progress",
-      "started_at": "2026-12-26T23:49:18Z",
-      "url": "https://github.com/wickra-lib/wickra-synth-site/runs/160865141949",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-synth-site/3c7ff535-0762-4f0a-a544-895082ef2522",
-      "superseded": true
-    },
-    {
       "kind": "actions",
       "repo": "wickra-terminal-site",
       "id": 37655524293,
@@ -9340,19 +9233,6 @@
       "started_at": "2026-10-07T16:55:42Z",
       "url": "https://github.com/wickra-lib/wickra-terminal-site/actions/runs/37655524293",
       "stranded": true
-    },
-    {
-      "kind": "check",
-      "repo": "wickra-terminal-site",
-      "id": 160865139940,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "c3ea4202",
-      "status": "in_progress",
-      "started_at": "2026-12-26T23:49:18Z",
-      "url": "https://github.com/wickra-lib/wickra-terminal-site/runs/160865139940",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-terminal-site/94937001-6ad9-44b8-b578-9a22a0af8efa",
-      "superseded": true
     },
     {
       "kind": "actions",
@@ -9370,19 +9250,6 @@
       "stranded": true
     },
     {
-      "kind": "check",
-      "repo": "wickra-timemachine-site",
-      "id": 160865142624,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "78b3e66f",
-      "status": "in_progress",
-      "started_at": "2026-12-26T23:49:18Z",
-      "url": "https://github.com/wickra-lib/wickra-timemachine-site/runs/160865142624",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-timemachine-site/763ca43e-21a7-4223-a4cd-efdc68dbe08e",
-      "superseded": true
-    },
-    {
       "kind": "actions",
       "repo": "wickra-verify-site",
       "id": 37655505511,
@@ -9396,19 +9263,6 @@
       "started_at": "2026-10-07T16:53:24Z",
       "url": "https://github.com/wickra-lib/wickra-verify-site/actions/runs/37655505511",
       "stranded": true
-    },
-    {
-      "kind": "check",
-      "repo": "wickra-verify-site",
-      "id": 160865139735,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "af648867",
-      "status": "in_progress",
-      "started_at": "2026-12-26T23:49:18Z",
-      "url": "https://github.com/wickra-lib/wickra-verify-site/runs/160865139735",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-verify-site/04a73a5e-29d5-4d99-9546-8a7090d8c12c",
-      "superseded": true
     },
     {
       "kind": "actions",
@@ -9426,19 +9280,6 @@
       "stranded": true
     },
     {
-      "kind": "check",
-      "repo": "wickra-xray-site",
-      "id": 160865142142,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "26bf6272",
-      "status": "in_progress",
-      "started_at": "2026-12-26T23:49:18Z",
-      "url": "https://github.com/wickra-lib/wickra-xray-site/runs/160865142142",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-xray-site/09feb5ca-1231-4146-b3cb-ac777a2b5697",
-      "superseded": true
-    },
-    {
       "kind": "actions",
       "repo": "wickra-zk-site",
       "id": 37655509922,
@@ -9452,19 +9293,6 @@
       "started_at": "2026-10-07T16:53:47Z",
       "url": "https://github.com/wickra-lib/wickra-zk-site/actions/runs/37655509922",
       "stranded": true
-    },
-    {
-      "kind": "check",
-      "repo": "wickra-zk-site",
-      "id": 160865139679,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "ab6b9ef3",
-      "status": "in_progress",
-      "started_at": "2026-12-26T23:49:18Z",
-      "url": "https://github.com/wickra-lib/wickra-zk-site/runs/160865139679",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-zk-site/d5c64282-e0d7-40d3-bab5-1cdd7ae13456",
-      "superseded": true
     }
   ],
   "open_runs_not_scanned": [],
