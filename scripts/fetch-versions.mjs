@@ -20,7 +20,7 @@
  *      owner's release is a defect the consumer round has to move; a caret
  *      range that cannot reach the release is a breaking-change review; a lock
  *      behind a caret range that already admits the release is maintenance --
- *      Dependabot's weekly refresh -- and is listed collapsed, not counted.
+ *      Dependabot's monthly refresh -- and is listed collapsed, not counted.
  *   4. Do two repos disagree about a third-party dependency? Every ecosystem a
  *      repo ships is read -- Cargo, npm, Maven, Python, R, NuGet, Go -- and the
  *      disagreements worth acting on are written to versions/dependencies.md.
@@ -861,10 +861,10 @@ async function scanRepo(entry) {
           ...(await Promise.all(
             platformPkgs.map(async ([pkg]) => ({ registry: 'npm', pkg, ...(await probe(() => registry.npm(pkg))) })),
           )),
-          // A wasm crate that says `publish = false` is a binding the repo builds
-          // and tests but never ships (wickra-zk's browser verifier); asking npm
-          // for it would report an absence nobody intends to fill.
-          ...(files.wasmCargo && !/^\s*publish\s*=\s*false/m.test(files.wasmCargo)
+          // The npm package wasm-pack builds. `publish = false` in the crate says
+          // nothing about it, that keeps the crate off crates.io in every
+          // repository; a binding that is not on npm says so in repos.mjs.
+          ...(files.wasmCargo && entry.wasm !== false
             ? [{ registry: 'npm', pkg: `${name}-wasm`, ...(await probe(() => registry.npm(`${name}-wasm`))) }]
             : []),
         ]
@@ -1095,7 +1095,7 @@ function collectFindings(snapshot) {
       } else {
         // The range already admits the release, or the crate is not declared
         // here and follows a sibling's range: the lock is one `cargo update`
-        // behind, which Dependabot's weekly cargo group refreshes on its own.
+        // behind, which Dependabot's monthly cargo group refreshes on its own.
         found.push({
           repo: repo.repo,
           kind: 'lock behind',
@@ -1106,9 +1106,9 @@ function collectFindings(snapshot) {
             (allows === true
               ? duplicated
                 ? `the pin \`${pin}\` already admits it, so the older copy is not this pin's -- another dependent in the graph requires it, and raising that one closes both this and the duplicate above`
-                : `the pin \`${pin}\` already allows it; Dependabot's weekly cargo refresh (or cargo update -p ${l.name}) closes it`
+                : `the pin \`${pin}\` already allows it; Dependabot's monthly cargo refresh (or cargo update -p ${l.name}) closes it`
               : pin === null
-                ? `the crate is not declared here and follows a sibling's range; Dependabot's weekly cargo refresh (or cargo update -p ${l.name}) closes it`
+                ? `the crate is not declared here and follows a sibling's range; Dependabot's monthly cargo refresh (or cargo update -p ${l.name}) closes it`
                 : `the pin \`${pin}\` was not interpreted`),
         })
       }
@@ -1167,7 +1167,7 @@ const INFORMATIONAL_KINDS = new Set(['no version reference', 'not in the reposit
 
 // Rows that are somebody's scheduled work rather than a fault: a lock one
 // `cargo update` behind a range that already admits the release, which
-// Dependabot's weekly cargo group refreshes. Rendered collapsed and row by
+// Dependabot's monthly cargo group refreshes. Rendered collapsed and row by
 // row (the repo and crate matter, unlike an absent file), not counted as a
 // finding -- between an owner's release and the next Dependabot run every
 // consumer would otherwise carry a finding it cannot act on differently.
@@ -1208,7 +1208,7 @@ function render(snapshot) {
     lines.push(
       `## Findings (${actionable})`,
       '',
-      `Plus ${maintenance} maintenance row(s) and ${informational} informational rows, collapsed at the end of this section: locks a range already admits (Dependabot's weekly refresh), which files a repository does not have, and which of the ones it has name no version by design.`,
+      `Plus ${maintenance} maintenance row(s) and ${informational} informational rows, collapsed at the end of this section: locks a range already admits (Dependabot's monthly refresh), which files a repository does not have, and which of the ones it has name no version by design.`,
       '',
     )
     // Grouped by kind and ordered by what would be acted on first: a crate
@@ -1222,7 +1222,7 @@ function render(snapshot) {
       if (MAINTENANCE_KINDS.has(kind)) {
         lines.push(
           '<details>',
-          `<summary><b>${kind}</b> -- ${group.length}, Dependabot's weekly refresh</summary>`,
+          `<summary><b>${kind}</b> -- ${group.length}, Dependabot's monthly refresh</summary>`,
           '',
           '| repo | subject | detail |',
           '| --- | --- | --- |',

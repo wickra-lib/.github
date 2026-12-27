@@ -59,6 +59,7 @@ export const targets = REPO_NAMES.map((name) => ({
 //   go         repo the go tag is read from  default: <repo>-go
 //   runiv      r-universe package            default: the repo name, unhyphenated
 //   verified   languages the corpus covers   default: 10
+//   wasm       false: no wasm package on npm  default: `<repo>-wasm` where the binding exists
 //   set        which badges apply            default: FULL
 //   overrides  per-slug URL, for one-offs
 //
@@ -77,7 +78,8 @@ export const BEST_PRACTICES_PENDING = 'https://img.shields.io/badge/openssf_best
 export const REPOS = [
   { repo: 'wickra', nuget: 'Wickra', docs: 'docs.wickra.org',
     overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/13094/badge' } },
-  { repo: 'wickra-backtest', nuget: 'Wickra.Backtest', docs: 'backtest.wickra.org' },
+  { repo: 'wickra-backtest', nuget: 'Wickra.Backtest', docs: 'backtest.wickra.org',
+    overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/18832/badge' } },
   { repo: 'wickra-benchmark', crate: 'wickra-benchmark-cli', nuget: 'Wickra.Benchmark', docs: 'benchmark.wickra.org' },
   { repo: 'wickra-compile', nuget: 'Wickra.Compile', docs: 'compile.wickra.org' },
   { repo: 'wickra-copilot', nuget: 'Wickra.Copilot', docs: 'copilot.wickra.org' },
@@ -103,9 +105,9 @@ export const REPOS = [
   { repo: 'wickra-timemachine', nuget: 'Wickra.TimeMachine', docs: 'timemachine.wickra.org' },
   { repo: 'wickra-verify', crate: 'wickra-verify-cli', nuget: 'Wickra.Verify', docs: 'verify.wickra.org' },
   { repo: 'wickra-xray', nuget: 'Wickra.Xray', docs: 'xray.wickra.org' },
-  // The CLI crate carries the repo name. Every binding publishes; the wasm
-  // module is built but not released, since the prover needs a host.
-  { repo: 'wickra-zk', nuget: 'Wickra.Zk', docs: 'zk.wickra.org' },
+  // The CLI crate carries the repo name. wickra-zk-wasm, the verifying half, goes to
+  // npm for the first time with the release after 0.2.3; take `wasm: false` out then.
+  { repo: 'wickra-zk', nuget: 'Wickra.Zk', docs: 'zk.wickra.org', wasm: false },
 ]
 
 // ---------------------------------------------------------------------------
