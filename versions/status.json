@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-27T04:17:42Z",
+  "scanned_at": "2026-12-27T06:11:07Z",
   "org": "wickra-lib",
   "token": "GITHUB_TOKEN",
   "skipped": [],
@@ -21,20 +21,14 @@
     {
       "repo": ".github",
       "branch": "main",
-      "sha": "90969f18",
-      "full_sha": "90969f186e009c9bb7256cff9feac05417737e0d",
-      "subject": "deps(actions): bump the github-actions group with 2 updates (#105)",
-      "committed_at": "2026-12-27T04:16:33Z",
-      "passed": [
-        "Unit tests (retry paths the live run cannot provoke)"
-      ],
+      "sha": "7faaa86c",
+      "full_sha": "7faaa86c0ae1896d8096fe79de5cf729fe56b59e",
+      "subject": "chore: refresh main status",
+      "committed_at": "2026-12-27T04:17:45Z",
+      "passed": [],
       "failed": [],
       "running": [
-        "GITHUB_TOKEN (changes, binary, large file, delete, tree, tag)",
-        "wickra-lib-bot app token",
-        "refresh",
-        "refresh",
-        "Audit workflows"
+        "refresh"
       ],
       "skipped": [],
       "links": []
@@ -1343,6 +1337,7 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-09T01:54:30Z",
       "passed": [
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -3554,6 +3549,7 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-09T01:54:33Z",
       "passed": [
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -4381,6 +4377,7 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-16T07:00:12Z",
       "passed": [
+        "refresh",
         "Pull the released engine versions and the indicator count",
         "refresh",
         "Pull the released engine versions and the indicator count",
@@ -5025,6 +5022,7 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-22T16:54:00Z",
       "passed": [
+        "refresh",
         "Pull the indicator counts",
         "refresh",
         "Pull the indicator counts",
@@ -6987,6 +6985,7 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-16T07:00:08Z",
       "passed": [
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -8892,46 +8891,16 @@
     {
       "kind": "actions",
       "repo": ".github",
-      "id": 52055615470,
-      "attempt": 1,
-      "name": "Refresh social badges",
-      "title": "deps(actions): bump the github-actions group with 2 updates (#105)",
-      "event": "push",
-      "branch": "main",
-      "sha": "90969f18",
-      "status": "in_progress",
-      "started_at": "2026-12-27T04:16:36Z",
-      "url": "https://github.com/wickra-lib/.github/actions/runs/52055615470",
-      "stranded": false
-    },
-    {
-      "kind": "actions",
-      "repo": ".github",
-      "id": 52055615547,
+      "id": 52067040454,
       "attempt": 1,
       "name": "Refresh main status",
-      "title": "deps(actions): bump the github-actions group with 2 updates (#105)",
-      "event": "push",
+      "title": "Refresh main status",
+      "event": "schedule",
       "branch": "main",
-      "sha": "90969f18",
+      "sha": "7faaa86c",
       "status": "in_progress",
-      "started_at": "2026-12-27T04:16:36Z",
-      "url": "https://github.com/wickra-lib/.github/actions/runs/52055615547",
-      "stranded": false
-    },
-    {
-      "kind": "actions",
-      "repo": ".github",
-      "id": 52055615478,
-      "attempt": 1,
-      "name": "Signed commit self-test",
-      "title": "deps(actions): bump the github-actions group with 2 updates (#105)",
-      "event": "push",
-      "branch": "main",
-      "sha": "90969f18",
-      "status": "in_progress",
-      "started_at": "2026-12-27T04:16:36Z",
-      "url": "https://github.com/wickra-lib/.github/actions/runs/52055615478",
+      "started_at": "2026-12-27T06:10:05Z",
+      "url": "https://github.com/wickra-lib/.github/actions/runs/52067040454",
       "stranded": false
     },
     {
