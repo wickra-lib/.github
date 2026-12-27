@@ -1,22 +1,29 @@
 {
-  "scanned_at": "2026-12-27T11:42:19Z",
+  "scanned_at": "2026-12-27T21:30:28Z",
   "repos": 77,
   "dependabot": [
     {
-      "repo": "wickra-playground",
-      "number": 50,
-      "title": "deps(npm): bump the npm group with 9 updates",
-      "url": "https://github.com/wickra-lib/wickra-playground/pull/50",
-      "created": "2026-12-01T06:31:53Z",
-      "failing": [
-        "Test (vitest)"
-      ],
-      "checks": 9
+      "repo": "wickra-backtest-live",
+      "number": 30,
+      "title": "deps(npm): bump vite from 8.3.5 to 8.4.6",
+      "url": "https://github.com/wickra-lib/wickra-backtest-live/pull/30",
+      "created": "2026-12-27T19:07:50Z",
+      "failing": [],
+      "checks": 3
     }
   ],
   "waiting": 0,
   "people": [],
   "alerts": [
+    {
+      "repo": "wickra-playground",
+      "kind": "Dependabot",
+      "severity": "critical",
+      "number": 59,
+      "url": "https://github.com/wickra-lib/wickra-playground/security/dependabot/59",
+      "created": "2026-12-27T14:00:31Z",
+      "title": "cross-spawn in package-lock.json: cross-spawn: Command injection on Windows when spawning batch files"
+    },
     {
       "repo": "wickra-strategy-ci-site",
       "kind": "Dependabot",
@@ -261,24 +268,6 @@
       "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
     },
     {
-      "repo": "wickra-xray",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 17,
-      "url": "https://github.com/wickra-lib/wickra-xray/security/dependabot/17",
-      "created": "2026-12-17T00:49:25Z",
-      "title": "vite in web/package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-terminal",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 6,
-      "url": "https://github.com/wickra-lib/wickra-terminal/security/dependabot/6",
-      "created": "2026-12-17T00:48:59Z",
-      "title": "vite in web/package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
       "repo": "wickra-backtest-live",
       "kind": "Dependabot",
       "severity": "critical",
@@ -295,96 +284,6 @@
       "url": "https://github.com/wickra-lib/wickra-live/security/dependabot/12",
       "created": "2026-12-17T00:44:08Z",
       "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-timemachine",
-      "kind": "Dependabot",
-      "severity": "high",
-      "number": 5,
-      "url": "https://github.com/wickra-lib/wickra-timemachine/security/dependabot/5",
-      "created": "2026-12-23T03:58:21Z",
-      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
-    },
-    {
-      "repo": "wickra-radar",
-      "kind": "Dependabot",
-      "severity": "high",
-      "number": 3,
-      "url": "https://github.com/wickra-lib/wickra-radar/security/dependabot/3",
-      "created": "2026-12-23T03:45:05Z",
-      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
-    },
-    {
-      "repo": "wickra-compile",
-      "kind": "Dependabot",
-      "severity": "high",
-      "number": 3,
-      "url": "https://github.com/wickra-lib/wickra-compile/security/dependabot/3",
-      "created": "2026-12-23T03:37:25Z",
-      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
-    },
-    {
-      "repo": "wickra-feature-store",
-      "kind": "Dependabot",
-      "severity": "high",
-      "number": 5,
-      "url": "https://github.com/wickra-lib/wickra-feature-store/security/dependabot/5",
-      "created": "2026-12-23T03:36:25Z",
-      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
-    },
-    {
-      "repo": "wickra-screener",
-      "kind": "Dependabot",
-      "severity": "high",
-      "number": 4,
-      "url": "https://github.com/wickra-lib/wickra-screener/security/dependabot/4",
-      "created": "2026-12-23T03:27:21Z",
-      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
-    },
-    {
-      "repo": "wickra-benchmark",
-      "kind": "Dependabot",
-      "severity": "high",
-      "number": 2,
-      "url": "https://github.com/wickra-lib/wickra-benchmark/security/dependabot/2",
-      "created": "2026-12-23T03:26:55Z",
-      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
-    },
-    {
-      "repo": "wickra-terminal",
-      "kind": "Dependabot",
-      "severity": "high",
-      "number": 7,
-      "url": "https://github.com/wickra-lib/wickra-terminal/security/dependabot/7",
-      "created": "2026-12-23T03:23:47Z",
-      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
-    },
-    {
-      "repo": "wickra-strategy-ci",
-      "kind": "Dependabot",
-      "severity": "high",
-      "number": 3,
-      "url": "https://github.com/wickra-lib/wickra-strategy-ci/security/dependabot/3",
-      "created": "2026-12-23T03:19:26Z",
-      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
-    },
-    {
-      "repo": "wickra-darwin",
-      "kind": "Dependabot",
-      "severity": "high",
-      "number": 5,
-      "url": "https://github.com/wickra-lib/wickra-darwin/security/dependabot/5",
-      "created": "2026-12-23T03:19:09Z",
-      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
-    },
-    {
-      "repo": "wickra-verify",
-      "kind": "Dependabot",
-      "severity": "high",
-      "number": 3,
-      "url": "https://github.com/wickra-lib/wickra-verify/security/dependabot/3",
-      "created": "2026-12-23T03:14:29Z",
-      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
     },
     {
       "repo": "wickra-zk",
@@ -414,39 +313,12 @@
       "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
     },
     {
-      "repo": "wickra-genome",
-      "kind": "Dependabot",
-      "severity": "high",
-      "number": 4,
-      "url": "https://github.com/wickra-lib/wickra-genome/security/dependabot/4",
-      "created": "2026-12-23T03:08:53Z",
-      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
-    },
-    {
-      "repo": "wickra-gym",
-      "kind": "Dependabot",
-      "severity": "high",
-      "number": 5,
-      "url": "https://github.com/wickra-lib/wickra-gym/security/dependabot/5",
-      "created": "2026-12-23T03:06:19Z",
-      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
-    },
-    {
       "repo": "wickra-shazam",
       "kind": "Dependabot",
       "severity": "high",
       "number": 3,
       "url": "https://github.com/wickra-lib/wickra-shazam/security/dependabot/3",
       "created": "2026-12-23T03:05:29Z",
-      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
-    },
-    {
-      "repo": "wickra-xray",
-      "kind": "Dependabot",
-      "severity": "high",
-      "number": 18,
-      "url": "https://github.com/wickra-lib/wickra-xray/security/dependabot/18",
-      "created": "2026-12-23T03:04:57Z",
       "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
     },
     {
@@ -477,22 +349,688 @@
       "title": "Scorecard: Vulnerabilities"
     },
     {
+      "repo": "wickra-timemachine",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 86,
+      "url": "https://github.com/wickra-lib/wickra-timemachine/security/code-scanning/86",
+      "created": "2026-12-27T21:12:47Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-timemachine",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 85,
+      "url": "https://github.com/wickra-lib/wickra-timemachine/security/code-scanning/85",
+      "created": "2026-12-27T21:12:47Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-timemachine",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 84,
+      "url": "https://github.com/wickra-lib/wickra-timemachine/security/code-scanning/84",
+      "created": "2026-12-27T21:12:47Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-timemachine",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 83,
+      "url": "https://github.com/wickra-lib/wickra-timemachine/security/code-scanning/83",
+      "created": "2026-12-27T21:12:47Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-gym",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 115,
+      "url": "https://github.com/wickra-lib/wickra-gym/security/code-scanning/115",
+      "created": "2026-12-27T21:06:19Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-gym",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 114,
+      "url": "https://github.com/wickra-lib/wickra-gym/security/code-scanning/114",
+      "created": "2026-12-27T21:06:19Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-gym",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 113,
+      "url": "https://github.com/wickra-lib/wickra-gym/security/code-scanning/113",
+      "created": "2026-12-27T21:06:19Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-gym",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 112,
+      "url": "https://github.com/wickra-lib/wickra-gym/security/code-scanning/112",
+      "created": "2026-12-27T21:06:19Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-genome",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 97,
+      "url": "https://github.com/wickra-lib/wickra-genome/security/code-scanning/97",
+      "created": "2026-12-27T21:04:58Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-genome",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 96,
+      "url": "https://github.com/wickra-lib/wickra-genome/security/code-scanning/96",
+      "created": "2026-12-27T21:04:58Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-genome",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 95,
+      "url": "https://github.com/wickra-lib/wickra-genome/security/code-scanning/95",
+      "created": "2026-12-27T21:04:58Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-genome",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 94,
+      "url": "https://github.com/wickra-lib/wickra-genome/security/code-scanning/94",
+      "created": "2026-12-27T21:04:58Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
       "repo": "wickra-screener",
       "kind": "code scanning",
-      "severity": "high",
-      "number": 25,
-      "url": "https://github.com/wickra-lib/wickra-screener/security/code-scanning/25",
-      "created": "2026-07-07T10:37:30Z",
-      "title": "Scorecard: Vulnerabilities"
+      "severity": "medium",
+      "number": 109,
+      "url": "https://github.com/wickra-lib/wickra-screener/security/code-scanning/109",
+      "created": "2026-12-27T20:54:04Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-screener",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 108,
+      "url": "https://github.com/wickra-lib/wickra-screener/security/code-scanning/108",
+      "created": "2026-12-27T20:54:04Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-screener",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 107,
+      "url": "https://github.com/wickra-lib/wickra-screener/security/code-scanning/107",
+      "created": "2026-12-27T20:54:04Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-screener",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 106,
+      "url": "https://github.com/wickra-lib/wickra-screener/security/code-scanning/106",
+      "created": "2026-12-27T20:54:04Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-radar",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 85,
+      "url": "https://github.com/wickra-lib/wickra-radar/security/code-scanning/85",
+      "created": "2026-12-27T20:44:21Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-radar",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 84,
+      "url": "https://github.com/wickra-lib/wickra-radar/security/code-scanning/84",
+      "created": "2026-12-27T20:44:21Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-radar",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 83,
+      "url": "https://github.com/wickra-lib/wickra-radar/security/code-scanning/83",
+      "created": "2026-12-27T20:44:21Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-radar",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 82,
+      "url": "https://github.com/wickra-lib/wickra-radar/security/code-scanning/82",
+      "created": "2026-12-27T20:44:21Z",
+      "title": "Scorecard: Pinned-Dependencies"
     },
     {
       "repo": "wickra-terminal",
       "kind": "code scanning",
-      "severity": "high",
-      "number": 12,
-      "url": "https://github.com/wickra-lib/wickra-terminal/security/code-scanning/12",
-      "created": "2026-07-02T18:55:49Z",
-      "title": "Scorecard: Vulnerabilities"
+      "severity": "medium",
+      "number": 127,
+      "url": "https://github.com/wickra-lib/wickra-terminal/security/code-scanning/127",
+      "created": "2026-12-27T20:34:53Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-terminal",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 126,
+      "url": "https://github.com/wickra-lib/wickra-terminal/security/code-scanning/126",
+      "created": "2026-12-27T20:34:53Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-terminal",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 125,
+      "url": "https://github.com/wickra-lib/wickra-terminal/security/code-scanning/125",
+      "created": "2026-12-27T20:34:53Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-terminal",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 124,
+      "url": "https://github.com/wickra-lib/wickra-terminal/security/code-scanning/124",
+      "created": "2026-12-27T20:34:53Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-xray",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 112,
+      "url": "https://github.com/wickra-lib/wickra-xray/security/code-scanning/112",
+      "created": "2026-12-27T20:30:12Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-xray",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 111,
+      "url": "https://github.com/wickra-lib/wickra-xray/security/code-scanning/111",
+      "created": "2026-12-27T20:30:12Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-xray",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 110,
+      "url": "https://github.com/wickra-lib/wickra-xray/security/code-scanning/110",
+      "created": "2026-12-27T20:30:12Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-xray",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 109,
+      "url": "https://github.com/wickra-lib/wickra-xray/security/code-scanning/109",
+      "created": "2026-12-27T20:30:12Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-darwin",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 95,
+      "url": "https://github.com/wickra-lib/wickra-darwin/security/code-scanning/95",
+      "created": "2026-12-27T18:44:16Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-darwin",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 94,
+      "url": "https://github.com/wickra-lib/wickra-darwin/security/code-scanning/94",
+      "created": "2026-12-27T18:44:16Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-darwin",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 93,
+      "url": "https://github.com/wickra-lib/wickra-darwin/security/code-scanning/93",
+      "created": "2026-12-27T18:44:16Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-darwin",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 92,
+      "url": "https://github.com/wickra-lib/wickra-darwin/security/code-scanning/92",
+      "created": "2026-12-27T18:44:16Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-feature-store",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 109,
+      "url": "https://github.com/wickra-lib/wickra-feature-store/security/code-scanning/109",
+      "created": "2026-12-27T18:35:01Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-feature-store",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 108,
+      "url": "https://github.com/wickra-lib/wickra-feature-store/security/code-scanning/108",
+      "created": "2026-12-27T18:35:01Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-feature-store",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 107,
+      "url": "https://github.com/wickra-lib/wickra-feature-store/security/code-scanning/107",
+      "created": "2026-12-27T18:35:01Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-feature-store",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 106,
+      "url": "https://github.com/wickra-lib/wickra-feature-store/security/code-scanning/106",
+      "created": "2026-12-27T18:35:01Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-compile",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 84,
+      "url": "https://github.com/wickra-lib/wickra-compile/security/code-scanning/84",
+      "created": "2026-12-27T18:26:54Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-compile",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 83,
+      "url": "https://github.com/wickra-lib/wickra-compile/security/code-scanning/83",
+      "created": "2026-12-27T18:26:54Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-compile",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 82,
+      "url": "https://github.com/wickra-lib/wickra-compile/security/code-scanning/82",
+      "created": "2026-12-27T18:26:54Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-compile",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 81,
+      "url": "https://github.com/wickra-lib/wickra-compile/security/code-scanning/81",
+      "created": "2026-12-27T18:26:54Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-strategy-ci",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 123,
+      "url": "https://github.com/wickra-lib/wickra-strategy-ci/security/code-scanning/123",
+      "created": "2026-12-27T18:17:10Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-strategy-ci",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 122,
+      "url": "https://github.com/wickra-lib/wickra-strategy-ci/security/code-scanning/122",
+      "created": "2026-12-27T18:17:10Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-strategy-ci",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 121,
+      "url": "https://github.com/wickra-lib/wickra-strategy-ci/security/code-scanning/121",
+      "created": "2026-12-27T18:17:10Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-strategy-ci",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 120,
+      "url": "https://github.com/wickra-lib/wickra-strategy-ci/security/code-scanning/120",
+      "created": "2026-12-27T18:17:10Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-verify",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 127,
+      "url": "https://github.com/wickra-lib/wickra-verify/security/code-scanning/127",
+      "created": "2026-12-27T18:05:07Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-verify",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 126,
+      "url": "https://github.com/wickra-lib/wickra-verify/security/code-scanning/126",
+      "created": "2026-12-27T18:05:07Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-verify",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 125,
+      "url": "https://github.com/wickra-lib/wickra-verify/security/code-scanning/125",
+      "created": "2026-12-27T18:05:07Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-verify",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 124,
+      "url": "https://github.com/wickra-lib/wickra-verify/security/code-scanning/124",
+      "created": "2026-12-27T18:05:07Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-benchmark",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 113,
+      "url": "https://github.com/wickra-lib/wickra-benchmark/security/code-scanning/113",
+      "created": "2026-12-27T17:59:50Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-benchmark",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 112,
+      "url": "https://github.com/wickra-lib/wickra-benchmark/security/code-scanning/112",
+      "created": "2026-12-27T17:59:50Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-benchmark",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 111,
+      "url": "https://github.com/wickra-lib/wickra-benchmark/security/code-scanning/111",
+      "created": "2026-12-27T17:59:50Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-benchmark",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 110,
+      "url": "https://github.com/wickra-lib/wickra-benchmark/security/code-scanning/110",
+      "created": "2026-12-27T17:59:50Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-benchmark",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 109,
+      "url": "https://github.com/wickra-lib/wickra-benchmark/security/code-scanning/109",
+      "created": "2026-12-27T17:59:50Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-benchmark",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 108,
+      "url": "https://github.com/wickra-lib/wickra-benchmark/security/code-scanning/108",
+      "created": "2026-12-27T17:59:50Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-proof",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 137,
+      "url": "https://github.com/wickra-lib/wickra-proof/security/code-scanning/137",
+      "created": "2026-12-27T17:52:21Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-proof",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 136,
+      "url": "https://github.com/wickra-lib/wickra-proof/security/code-scanning/136",
+      "created": "2026-12-27T17:52:21Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-proof",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 135,
+      "url": "https://github.com/wickra-lib/wickra-proof/security/code-scanning/135",
+      "created": "2026-12-27T17:52:21Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-proof",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 134,
+      "url": "https://github.com/wickra-lib/wickra-proof/security/code-scanning/134",
+      "created": "2026-12-27T17:52:21Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-feature-store-site",
+      "kind": "Dependabot",
+      "severity": "medium",
+      "number": 14,
+      "url": "https://github.com/wickra-lib/wickra-feature-store-site/security/dependabot/14",
+      "created": "2026-12-27T14:00:53Z",
+      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+    },
+    {
+      "repo": "wickra-xray-site",
+      "kind": "Dependabot",
+      "severity": "medium",
+      "number": 14,
+      "url": "https://github.com/wickra-lib/wickra-xray-site/security/dependabot/14",
+      "created": "2026-12-27T14:00:27Z",
+      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+    },
+    {
+      "repo": "wickra-terminal-site",
+      "kind": "Dependabot",
+      "severity": "medium",
+      "number": 14,
+      "url": "https://github.com/wickra-lib/wickra-terminal-site/security/dependabot/14",
+      "created": "2026-12-27T14:00:16Z",
+      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+    },
+    {
+      "repo": "webpage",
+      "kind": "Dependabot",
+      "severity": "medium",
+      "number": 15,
+      "url": "https://github.com/wickra-lib/webpage/security/dependabot/15",
+      "created": "2026-12-27T14:00:12Z",
+      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+    },
+    {
+      "repo": "wickra-copilot-site",
+      "kind": "Dependabot",
+      "severity": "medium",
+      "number": 14,
+      "url": "https://github.com/wickra-lib/wickra-copilot-site/security/dependabot/14",
+      "created": "2026-12-27T14:00:11Z",
+      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+    },
+    {
+      "repo": "wickra-exchange-site",
+      "kind": "Dependabot",
+      "severity": "medium",
+      "number": 14,
+      "url": "https://github.com/wickra-lib/wickra-exchange-site/security/dependabot/14",
+      "created": "2026-12-27T14:00:04Z",
+      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+    },
+    {
+      "repo": "wickra-compile-site",
+      "kind": "Dependabot",
+      "severity": "medium",
+      "number": 14,
+      "url": "https://github.com/wickra-lib/wickra-compile-site/security/dependabot/14",
+      "created": "2026-12-27T14:00:03Z",
+      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+    },
+    {
+      "repo": "wickra-radar-site",
+      "kind": "Dependabot",
+      "severity": "medium",
+      "number": 14,
+      "url": "https://github.com/wickra-lib/wickra-radar-site/security/dependabot/14",
+      "created": "2026-12-27T13:59:07Z",
+      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+    },
+    {
+      "repo": "wickra-genome-site",
+      "kind": "Dependabot",
+      "severity": "medium",
+      "number": 14,
+      "url": "https://github.com/wickra-lib/wickra-genome-site/security/dependabot/14",
+      "created": "2026-12-27T13:58:25Z",
+      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+    },
+    {
+      "repo": "wickra-backtest-site",
+      "kind": "Dependabot",
+      "severity": "medium",
+      "number": 14,
+      "url": "https://github.com/wickra-lib/wickra-backtest-site/security/dependabot/14",
+      "created": "2026-12-27T13:58:05Z",
+      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+    },
+    {
+      "repo": "wickra-timemachine-site",
+      "kind": "Dependabot",
+      "severity": "medium",
+      "number": 14,
+      "url": "https://github.com/wickra-lib/wickra-timemachine-site/security/dependabot/14",
+      "created": "2026-12-27T13:58:05Z",
+      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+    },
+    {
+      "repo": "wickra-synth-site",
+      "kind": "Dependabot",
+      "severity": "medium",
+      "number": 14,
+      "url": "https://github.com/wickra-lib/wickra-synth-site/security/dependabot/14",
+      "created": "2026-12-27T13:57:38Z",
+      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+    },
+    {
+      "repo": "wickra-pico-site",
+      "kind": "Dependabot",
+      "severity": "medium",
+      "number": 14,
+      "url": "https://github.com/wickra-lib/wickra-pico-site/security/dependabot/14",
+      "created": "2026-12-27T13:56:21Z",
+      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+    },
+    {
+      "repo": "wickra-darwin-site",
+      "kind": "Dependabot",
+      "severity": "medium",
+      "number": 14,
+      "url": "https://github.com/wickra-lib/wickra-darwin-site/security/dependabot/14",
+      "created": "2026-12-27T13:56:19Z",
+      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+    },
+    {
+      "repo": "wickra-shazam-site",
+      "kind": "Dependabot",
+      "severity": "medium",
+      "number": 14,
+      "url": "https://github.com/wickra-lib/wickra-shazam-site/security/dependabot/14",
+      "created": "2026-12-27T13:56:17Z",
+      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+    },
+    {
+      "repo": "wickra-embed-site",
+      "kind": "Dependabot",
+      "severity": "medium",
+      "number": 14,
+      "url": "https://github.com/wickra-lib/wickra-embed-site/security/dependabot/14",
+      "created": "2026-12-27T13:55:25Z",
+      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+    },
+    {
+      "repo": "wickra-screener-site",
+      "kind": "Dependabot",
+      "severity": "medium",
+      "number": 14,
+      "url": "https://github.com/wickra-lib/wickra-screener-site/security/dependabot/14",
+      "created": "2026-12-27T13:55:20Z",
+      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+    },
+    {
+      "repo": "wickra-impact-site",
+      "kind": "Dependabot",
+      "severity": "medium",
+      "number": 14,
+      "url": "https://github.com/wickra-lib/wickra-impact-site/security/dependabot/14",
+      "created": "2026-12-27T13:55:19Z",
+      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
     },
     {
       "repo": ".github",
