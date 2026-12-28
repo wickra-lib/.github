@@ -1,25 +1,15 @@
 {
- "scanned_at": "2026-12-28T03:25:48Z",
+ "scanned_at": "2026-12-28T05:19:39Z",
  "counts": {
   "defect": 0,
-  "drift": 15,
+  "drift": 5,
   "explained": 7,
   "info": 84
  },
  "keys": [
-  "decl:actions|github/codeql-action/analyze|1bd86f2fdb4b v4.39.4=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-embed,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-pico,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|9b3254085494 v4.39.1=wickra-playground",
-  "decl:actions|github/codeql-action/init|1bd86f2fdb4b v4.39.4=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-embed,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-pico,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|9b3254085494 v4.39.1=wickra-playground",
-  "decl:actions|github/codeql-action/upload-sarif|1bd86f2fdb4b v4.39.4=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-embed,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-pico,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|9b3254085494 v4.39.1=wickra-playground",
-  "decl:actions|ossf/scorecard-action|23f22cd43608 v2.6.0=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-embed,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-pico,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|fa7117db83c5 v2.5.0=wickra-playground",
   "decl:actions|taiki-e/install-action|5488ac5a9516 v2.87.32=wickra-zk|fe3acb53a98b v2.87.32=wickra-zk|fe3acb53a98b v2.90.8=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-embed,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-pico,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk",
-  "decl:actions|zizmorcore/zizmor-action|1b4550e92964 v0.9.2=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-embed,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-pico,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|53290badfa36 v0.8.0=wickra-playground",
   "decl:ci-matrix|go-version in ci.yml|stable=wickra-benchmark,wickra-terminal|stable,1.23=wickra-compile,wickra-copilot,wickra-darwin,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk",
   "decl:ci-matrix|java-version in ci.yml|22,25=wickra-compile,wickra-copilot,wickra-darwin,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|25=wickra-benchmark",
-  "decl:npm|@vitejs/plugin-vue|^6.0.10=wickra-playground|^6.0.11=wickra-terminal,wickra-xray",
-  "decl:npm|vite|^8.3.5=wickra-playground|^8.4.5=wickra-terminal,wickra-xray",
-  "decl:npm|vitest|^5.0.5=wickra-playground|^5.1.1=wickra-terminal",
-  "decl:npm|vue|^3.5.44=wickra-playground|^3.5.46=wickra-terminal,wickra-xray",
-  "decl:npm|vue-tsc|^3.3.13=wickra-playground|^3.3.14=wickra-terminal,wickra-xray",
   "lock-behind|wickra-embed Cargo.lock|wickra,wickra-embed|wickra-core locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
   "lock-behind|wickra-embed Cargo.lock|wickra,wickra-embed|wickra-simd locked at 2.2.1; wickra main is 2.2.2 (caret pin; the lock refresh is Dependabot's)",
   "decl:cargo|getrandom|0.2=wickra-feature-store,wickra-gym,wickra-strategy-ci,wickra-terminal,wickra-timemachine|0.3=wickra-terminal,wickra-timemachine|0.4=wickra-exchange,wickra-terminal,wickra-timemachine",
@@ -109,148 +99,12 @@
   "lock:cargo|wit-bindgen|0.46.x=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-darwin,wickra-embed,wickra-feature-store,wickra-pico,wickra-proof,wickra-strategy-ci,wickra-synth,wickra-verify|0.57.x=wickra-copilot,wickra-exchange,wickra-genome,wickra-gym,wickra-impact,wickra-radar,wickra-screener,wickra-shazam,wickra-terminal,wickra-timemachine,wickra-xray,wickra-zk,wickra-zk@bindings/wasm,wickra-zk@guest/methods/guest",
   "lock:npm|@octokit/openapi-types|27.x=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|29.x=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk",
   "lock:npm|@octokit/types|16.x=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|18.x=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk",
-  "lock:npm|@oxc-project/types|0.154.x=wickra-playground@package-lock.json|0.163.x=wickra-terminal@web,wickra-xray@web",
+  "lock:npm|@oxc-project/types|0.163.x=wickra-terminal@web,wickra-xray@web|0.164.x=wickra-playground@package-lock.json",
   "lock:npm|estree-walker|2.x=wickra-playground@package-lock.json,wickra-terminal@web,wickra-xray@web|3.x=wickra-playground@package-lock.json,wickra-terminal@web",
   "lock:npm|magic-string|0.30.x=wickra-playground@package-lock.json,wickra-terminal@web,wickra-xray@web|1.x=wickra-playground@package-lock.json,wickra-terminal@web",
   "lock:npm|picomatch|2.x=wickra-playground@package-lock.json|4.x=wickra-playground@package-lock.json,wickra-terminal@web,wickra-xray@web"
  ],
  "findings": [
-  {
-   "severity": "drift",
-   "kind": "decl:actions",
-   "subject": "github/codeql-action/analyze",
-   "detail": "1bd86f2fdb4b v4.39.4: 24 [backtest, benchmark, compile, copilot, darwin, embed, exchange, feature-store, genome, gym, impact, pico, proof, radar, screener, shazam, strategy-ci, synth, terminal, timemachine, verify, wickra, xray, zk] | 9b3254085494 v4.39.1: 1 [playground]",
-   "repos": [
-    "wickra",
-    "wickra-backtest",
-    "wickra-benchmark",
-    "wickra-compile",
-    "wickra-copilot",
-    "wickra-darwin",
-    "wickra-embed",
-    "wickra-exchange",
-    "wickra-feature-store",
-    "wickra-genome",
-    "wickra-gym",
-    "wickra-impact",
-    "wickra-pico",
-    "wickra-playground",
-    "wickra-proof",
-    "wickra-radar",
-    "wickra-screener",
-    "wickra-shazam",
-    "wickra-strategy-ci",
-    "wickra-synth",
-    "wickra-terminal",
-    "wickra-timemachine",
-    "wickra-verify",
-    "wickra-xray",
-    "wickra-zk"
-   ],
-   "key": "decl:actions|github/codeql-action/analyze|1bd86f2fdb4b v4.39.4=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-embed,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-pico,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|9b3254085494 v4.39.1=wickra-playground"
-  },
-  {
-   "severity": "drift",
-   "kind": "decl:actions",
-   "subject": "github/codeql-action/init",
-   "detail": "1bd86f2fdb4b v4.39.4: 24 [backtest, benchmark, compile, copilot, darwin, embed, exchange, feature-store, genome, gym, impact, pico, proof, radar, screener, shazam, strategy-ci, synth, terminal, timemachine, verify, wickra, xray, zk] | 9b3254085494 v4.39.1: 1 [playground]",
-   "repos": [
-    "wickra",
-    "wickra-backtest",
-    "wickra-benchmark",
-    "wickra-compile",
-    "wickra-copilot",
-    "wickra-darwin",
-    "wickra-embed",
-    "wickra-exchange",
-    "wickra-feature-store",
-    "wickra-genome",
-    "wickra-gym",
-    "wickra-impact",
-    "wickra-pico",
-    "wickra-playground",
-    "wickra-proof",
-    "wickra-radar",
-    "wickra-screener",
-    "wickra-shazam",
-    "wickra-strategy-ci",
-    "wickra-synth",
-    "wickra-terminal",
-    "wickra-timemachine",
-    "wickra-verify",
-    "wickra-xray",
-    "wickra-zk"
-   ],
-   "key": "decl:actions|github/codeql-action/init|1bd86f2fdb4b v4.39.4=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-embed,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-pico,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|9b3254085494 v4.39.1=wickra-playground"
-  },
-  {
-   "severity": "drift",
-   "kind": "decl:actions",
-   "subject": "github/codeql-action/upload-sarif",
-   "detail": "1bd86f2fdb4b v4.39.4: 24 [backtest, benchmark, compile, copilot, darwin, embed, exchange, feature-store, genome, gym, impact, pico, proof, radar, screener, shazam, strategy-ci, synth, terminal, timemachine, verify, wickra, xray, zk] | 9b3254085494 v4.39.1: 1 [playground]",
-   "repos": [
-    "wickra",
-    "wickra-backtest",
-    "wickra-benchmark",
-    "wickra-compile",
-    "wickra-copilot",
-    "wickra-darwin",
-    "wickra-embed",
-    "wickra-exchange",
-    "wickra-feature-store",
-    "wickra-genome",
-    "wickra-gym",
-    "wickra-impact",
-    "wickra-pico",
-    "wickra-playground",
-    "wickra-proof",
-    "wickra-radar",
-    "wickra-screener",
-    "wickra-shazam",
-    "wickra-strategy-ci",
-    "wickra-synth",
-    "wickra-terminal",
-    "wickra-timemachine",
-    "wickra-verify",
-    "wickra-xray",
-    "wickra-zk"
-   ],
-   "key": "decl:actions|github/codeql-action/upload-sarif|1bd86f2fdb4b v4.39.4=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-embed,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-pico,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|9b3254085494 v4.39.1=wickra-playground"
-  },
-  {
-   "severity": "drift",
-   "kind": "decl:actions",
-   "subject": "ossf/scorecard-action",
-   "detail": "23f22cd43608 v2.6.0: 24 [backtest, benchmark, compile, copilot, darwin, embed, exchange, feature-store, genome, gym, impact, pico, proof, radar, screener, shazam, strategy-ci, synth, terminal, timemachine, verify, wickra, xray, zk] | fa7117db83c5 v2.5.0: 1 [playground]",
-   "repos": [
-    "wickra",
-    "wickra-backtest",
-    "wickra-benchmark",
-    "wickra-compile",
-    "wickra-copilot",
-    "wickra-darwin",
-    "wickra-embed",
-    "wickra-exchange",
-    "wickra-feature-store",
-    "wickra-genome",
-    "wickra-gym",
-    "wickra-impact",
-    "wickra-pico",
-    "wickra-playground",
-    "wickra-proof",
-    "wickra-radar",
-    "wickra-screener",
-    "wickra-shazam",
-    "wickra-strategy-ci",
-    "wickra-synth",
-    "wickra-terminal",
-    "wickra-timemachine",
-    "wickra-verify",
-    "wickra-xray",
-    "wickra-zk"
-   ],
-   "key": "decl:actions|ossf/scorecard-action|23f22cd43608 v2.6.0=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-embed,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-pico,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|fa7117db83c5 v2.5.0=wickra-playground"
-  },
   {
    "severity": "drift",
    "kind": "decl:actions",
@@ -283,40 +137,6 @@
     "wickra-zk"
    ],
    "key": "decl:actions|taiki-e/install-action|5488ac5a9516 v2.87.32=wickra-zk|fe3acb53a98b v2.87.32=wickra-zk|fe3acb53a98b v2.90.8=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-embed,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-pico,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk"
-  },
-  {
-   "severity": "drift",
-   "kind": "decl:actions",
-   "subject": "zizmorcore/zizmor-action",
-   "detail": "1b4550e92964 v0.9.2: 24 [backtest, benchmark, compile, copilot, darwin, embed, exchange, feature-store, genome, gym, impact, pico, proof, radar, screener, shazam, strategy-ci, synth, terminal, timemachine, verify, wickra, xray, zk] | 53290badfa36 v0.8.0: 1 [playground]",
-   "repos": [
-    "wickra",
-    "wickra-backtest",
-    "wickra-benchmark",
-    "wickra-compile",
-    "wickra-copilot",
-    "wickra-darwin",
-    "wickra-embed",
-    "wickra-exchange",
-    "wickra-feature-store",
-    "wickra-genome",
-    "wickra-gym",
-    "wickra-impact",
-    "wickra-pico",
-    "wickra-playground",
-    "wickra-proof",
-    "wickra-radar",
-    "wickra-screener",
-    "wickra-shazam",
-    "wickra-strategy-ci",
-    "wickra-synth",
-    "wickra-terminal",
-    "wickra-timemachine",
-    "wickra-verify",
-    "wickra-xray",
-    "wickra-zk"
-   ],
-   "key": "decl:actions|zizmorcore/zizmor-action|1b4550e92964 v0.9.2=wickra,wickra-backtest,wickra-benchmark,wickra-compile,wickra-copilot,wickra-darwin,wickra-embed,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-pico,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|53290badfa36 v0.8.0=wickra-playground"
   },
   {
    "severity": "drift",
@@ -375,65 +195,6 @@
     "wickra-zk"
    ],
    "key": "decl:ci-matrix|java-version in ci.yml|22,25=wickra-compile,wickra-copilot,wickra-darwin,wickra-exchange,wickra-feature-store,wickra-genome,wickra-gym,wickra-impact,wickra-proof,wickra-radar,wickra-screener,wickra-shazam,wickra-strategy-ci,wickra-synth,wickra-terminal,wickra-timemachine,wickra-verify,wickra-xray,wickra-zk|25=wickra-benchmark"
-  },
-  {
-   "severity": "drift",
-   "kind": "decl:npm",
-   "subject": "@vitejs/plugin-vue",
-   "detail": "^6.0.11: 2 [terminal, xray] | ^6.0.10: 1 [playground]",
-   "repos": [
-    "wickra-playground",
-    "wickra-terminal",
-    "wickra-xray"
-   ],
-   "key": "decl:npm|@vitejs/plugin-vue|^6.0.10=wickra-playground|^6.0.11=wickra-terminal,wickra-xray"
-  },
-  {
-   "severity": "drift",
-   "kind": "decl:npm",
-   "subject": "vite",
-   "detail": "^8.4.5: 2 [terminal, xray] | ^8.3.5: 1 [playground]",
-   "repos": [
-    "wickra-playground",
-    "wickra-terminal",
-    "wickra-xray"
-   ],
-   "key": "decl:npm|vite|^8.3.5=wickra-playground|^8.4.5=wickra-terminal,wickra-xray"
-  },
-  {
-   "severity": "drift",
-   "kind": "decl:npm",
-   "subject": "vitest",
-   "detail": "^5.0.5: 1 [playground] | ^5.1.1: 1 [terminal]",
-   "repos": [
-    "wickra-playground",
-    "wickra-terminal"
-   ],
-   "key": "decl:npm|vitest|^5.0.5=wickra-playground|^5.1.1=wickra-terminal"
-  },
-  {
-   "severity": "drift",
-   "kind": "decl:npm",
-   "subject": "vue",
-   "detail": "^3.5.46: 2 [terminal, xray] | ^3.5.44: 1 [playground]",
-   "repos": [
-    "wickra-playground",
-    "wickra-terminal",
-    "wickra-xray"
-   ],
-   "key": "decl:npm|vue|^3.5.44=wickra-playground|^3.5.46=wickra-terminal,wickra-xray"
-  },
-  {
-   "severity": "drift",
-   "kind": "decl:npm",
-   "subject": "vue-tsc",
-   "detail": "^3.3.14: 2 [terminal, xray] | ^3.3.13: 1 [playground]",
-   "repos": [
-    "wickra-playground",
-    "wickra-terminal",
-    "wickra-xray"
-   ],
-   "key": "decl:npm|vue-tsc|^3.3.13=wickra-playground|^3.3.14=wickra-terminal,wickra-xray"
   },
   {
    "severity": "drift",
@@ -2303,13 +2064,13 @@
    "severity": "info",
    "kind": "lock:npm",
    "subject": "@oxc-project/types",
-   "detail": "0.163.x: 2 [terminal@web, xray@web] | 0.154.x: 1 [playground@package-lock.json]",
+   "detail": "0.163.x: 2 [terminal@web, xray@web] | 0.164.x: 1 [playground@package-lock.json]",
    "repos": [
     "wickra-playground",
     "wickra-terminal",
     "wickra-xray"
    ],
-   "key": "lock:npm|@oxc-project/types|0.154.x=wickra-playground@package-lock.json|0.163.x=wickra-terminal@web,wickra-xray@web"
+   "key": "lock:npm|@oxc-project/types|0.163.x=wickra-terminal@web,wickra-xray@web|0.164.x=wickra-playground@package-lock.json"
   },
   {
    "severity": "info",

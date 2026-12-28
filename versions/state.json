@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-28T03:23:26Z",
+  "scanned_at": "2026-12-28T05:17:01Z",
   "owner": "wickra-lib",
   "repos": [
     {
@@ -414,6 +414,11 @@
         {
           "registry": "npm",
           "pkg": "wickra-win32-x64-msvc",
+          "version": "2.2.2"
+        },
+        {
+          "registry": "npm",
+          "pkg": "wickra-wasm",
           "version": "2.2.2"
         },
         {
@@ -956,6 +961,11 @@
           "version": "0.2.4"
         },
         {
+          "registry": "npm",
+          "pkg": "wickra-backtest-wasm",
+          "version": "0.2.4"
+        },
+        {
           "registry": "NuGet",
           "pkg": "Wickra.Backtest",
           "version": "0.2.4"
@@ -1472,6 +1482,11 @@
           "version": "0.2.4"
         },
         {
+          "registry": "npm",
+          "pkg": "wickra-benchmark-wasm",
+          "version": "0.2.4"
+        },
+        {
           "registry": "NuGet",
           "pkg": "Wickra.Benchmark",
           "version": "0.2.4"
@@ -1963,6 +1978,11 @@
         {
           "registry": "npm",
           "pkg": "wickra-compile-win32-x64-msvc",
+          "version": "0.2.4"
+        },
+        {
+          "registry": "npm",
+          "pkg": "wickra-compile-wasm",
           "version": "0.2.4"
         },
         {
@@ -2498,6 +2518,11 @@
         {
           "registry": "npm",
           "pkg": "wickra-copilot-win32-x64-msvc",
+          "version": "0.2.4"
+        },
+        {
+          "registry": "npm",
+          "pkg": "wickra-copilot-wasm",
           "version": "0.2.4"
         },
         {
@@ -3057,6 +3082,11 @@
           "version": "0.2.4"
         },
         {
+          "registry": "npm",
+          "pkg": "wickra-darwin-wasm",
+          "version": "0.2.4"
+        },
+        {
           "registry": "NuGet",
           "pkg": "Wickra.Darwin",
           "version": "0.2.4"
@@ -3069,7 +3099,7 @@
         {
           "registry": "r-universe",
           "pkg": "wickradarwin",
-          "version": "0.2.3"
+          "version": "0.2.4"
         }
       ],
       "go": {
@@ -3814,6 +3844,11 @@
           "version": "0.2.4"
         },
         {
+          "registry": "npm",
+          "pkg": "wickra-exchange-wasm",
+          "version": "0.2.4"
+        },
+        {
           "registry": "NuGet",
           "pkg": "WickraExchange",
           "version": "0.2.4"
@@ -4302,6 +4337,11 @@
         {
           "registry": "npm",
           "pkg": "wickra-feature-store-win32-x64-msvc",
+          "version": "0.2.4"
+        },
+        {
+          "registry": "npm",
+          "pkg": "wickra-feature-store-wasm",
           "version": "0.2.4"
         },
         {
@@ -4798,6 +4838,11 @@
           "version": "0.2.4"
         },
         {
+          "registry": "npm",
+          "pkg": "wickra-genome-wasm",
+          "version": "0.2.4"
+        },
+        {
           "registry": "NuGet",
           "pkg": "Wickra.Genome",
           "version": "0.2.4"
@@ -4810,7 +4855,7 @@
         {
           "registry": "r-universe",
           "pkg": "wickragenome",
-          "version": "0.2.3"
+          "version": "0.2.4"
         }
       ],
       "go": {
@@ -5325,6 +5370,11 @@
         {
           "registry": "npm",
           "pkg": "wickra-gym-win32-x64-msvc",
+          "version": "0.2.4"
+        },
+        {
+          "registry": "npm",
+          "pkg": "wickra-gym-wasm",
           "version": "0.2.4"
         },
         {
@@ -5881,6 +5931,11 @@
         {
           "registry": "npm",
           "pkg": "wickra-impact-win32-x64-msvc",
+          "version": "0.2.4"
+        },
+        {
+          "registry": "npm",
+          "pkg": "wickra-impact-wasm",
           "version": "0.2.4"
         },
         {
@@ -6779,6 +6834,11 @@
           "version": "0.2.4"
         },
         {
+          "registry": "npm",
+          "pkg": "wickra-proof-wasm",
+          "version": "0.2.4"
+        },
+        {
           "registry": "NuGet",
           "pkg": "Wickra.Proof",
           "version": "0.2.4"
@@ -7267,6 +7327,11 @@
         {
           "registry": "npm",
           "pkg": "wickra-radar-win32-x64-msvc",
+          "version": "0.2.4"
+        },
+        {
+          "registry": "npm",
+          "pkg": "wickra-radar-wasm",
           "version": "0.2.4"
         },
         {
@@ -7772,6 +7837,11 @@
           "version": "0.3.4"
         },
         {
+          "registry": "npm",
+          "pkg": "wickra-screener-wasm",
+          "version": "0.3.4"
+        },
+        {
           "registry": "NuGet",
           "pkg": "Wickra.Screener",
           "version": "0.3.4"
@@ -7784,7 +7854,7 @@
         {
           "registry": "r-universe",
           "pkg": "wickrascreener",
-          "version": "0.3.3"
+          "version": "0.3.4"
         }
       ],
       "go": {
@@ -8308,6 +8378,11 @@
         {
           "registry": "npm",
           "pkg": "wickra-shazam-win32-x64-msvc",
+          "version": "0.2.4"
+        },
+        {
+          "registry": "npm",
+          "pkg": "wickra-shazam-wasm",
           "version": "0.2.4"
         },
         {
@@ -8841,6 +8916,11 @@
           "version": "0.2.4"
         },
         {
+          "registry": "npm",
+          "pkg": "wickra-strategy-ci-wasm",
+          "version": "0.2.4"
+        },
+        {
           "registry": "NuGet",
           "pkg": "Wickra.StrategyCi",
           "version": "0.2.4"
@@ -9329,6 +9409,11 @@
         {
           "registry": "npm",
           "pkg": "wickra-synth-win32-x64-msvc",
+          "version": "0.2.4"
+        },
+        {
+          "registry": "npm",
+          "pkg": "wickra-synth-wasm",
           "version": "0.2.4"
         },
         {
@@ -9833,6 +9918,11 @@
           "version": "0.2.4"
         },
         {
+          "registry": "npm",
+          "pkg": "wickra-terminal-wasm",
+          "version": "0.2.4"
+        },
+        {
           "registry": "NuGet",
           "pkg": "WickraTerminal",
           "version": "0.2.4"
@@ -9845,7 +9935,7 @@
         {
           "registry": "r-universe",
           "pkg": "wickraterminal",
-          "version": "0.2.3"
+          "version": "0.2.4"
         }
       ],
       "go": {
@@ -10349,6 +10439,11 @@
           "version": "0.2.4"
         },
         {
+          "registry": "npm",
+          "pkg": "wickra-timemachine-wasm",
+          "version": "0.2.4"
+        },
+        {
           "registry": "NuGet",
           "pkg": "Wickra.TimeMachine",
           "version": "0.2.4"
@@ -10361,7 +10456,7 @@
         {
           "registry": "r-universe",
           "pkg": "wickratimemachine",
-          "version": "0.2.3"
+          "version": "0.2.4"
         }
       ],
       "go": {
@@ -10879,6 +10974,11 @@
           "version": "0.2.4"
         },
         {
+          "registry": "npm",
+          "pkg": "wickra-verify-wasm",
+          "version": "0.2.4"
+        },
+        {
           "registry": "NuGet",
           "pkg": "Wickra.Verify",
           "version": "0.2.4"
@@ -11372,6 +11472,11 @@
           "version": "0.2.4"
         },
         {
+          "registry": "npm",
+          "pkg": "wickra-xray-wasm",
+          "version": "0.2.4"
+        },
+        {
           "registry": "NuGet",
           "pkg": "Wickra.Xray",
           "version": "0.2.4"
@@ -11528,7 +11633,7 @@
       "repo": "wickra-zk",
       "declared": "0.2.4",
       "tag": "v0.2.4",
-      "release": "v0.2.3",
+      "release": "v0.2.4",
       "manifests": [
         {
           "file": "Cargo.toml",
@@ -11807,58 +11912,58 @@
         {
           "registry": "crates.io",
           "pkg": "wickra-zk",
-          "version": "0.2.3"
+          "version": "0.2.4"
         },
         {
           "registry": "crates.io",
           "pkg": "wickra-zk-host",
-          "version": "0.2.3"
+          "version": "0.2.4"
         },
         {
           "registry": "crates.io",
           "pkg": "wickra-zk-methods",
-          "version": "0.2.3"
+          "version": "0.2.4"
         },
         {
           "registry": "PyPI",
           "pkg": "wickra-zk",
-          "version": "0.2.3",
+          "version": "0.2.4",
           "note": "7 files"
         },
         {
           "registry": "npm",
           "pkg": "wickra-zk",
-          "version": "0.2.3"
+          "version": "0.2.4"
         },
         {
           "registry": "npm",
           "pkg": "wickra-zk-darwin-arm64",
-          "version": "0.2.3"
+          "version": "0.2.4"
         },
         {
           "registry": "npm",
           "pkg": "wickra-zk-darwin-x64",
-          "version": "0.2.3"
+          "version": "0.2.4"
         },
         {
           "registry": "npm",
           "pkg": "wickra-zk-linux-arm64-gnu",
-          "version": "0.2.3"
+          "version": "0.2.4"
         },
         {
           "registry": "npm",
           "pkg": "wickra-zk-linux-x64-gnu",
-          "version": "0.2.3"
+          "version": "0.2.4"
         },
         {
           "registry": "NuGet",
           "pkg": "Wickra.Zk",
-          "version": "0.2.3"
+          "version": "0.2.4"
         },
         {
           "registry": "Maven",
           "pkg": "org.wickra:wickra-zk",
-          "version": "0.2.3"
+          "version": "0.2.4"
         },
         {
           "registry": "r-universe",
@@ -11870,7 +11975,7 @@
         "repo": "wickra-zk-go",
         "module": "github.com/wickra-lib/wickra-zk-go",
         "declaredInRepo": "github.com/wickra-lib/wickra-zk-go",
-        "tag": "v0.2.3"
+        "tag": "v0.2.4"
       },
       "pins": {
         "wickra-backtest": "=0.2.4",
@@ -12699,12 +12804,6 @@
       "informational": true
     },
     {
-      "repo": "wickra-darwin",
-      "kind": "registry differs",
-      "subject": "r-universe wickradarwin",
-      "detail": "0.2.3 against the declared 0.2.4"
-    },
-    {
       "repo": "wickra-embed",
       "kind": "not in the repository",
       "subject": "bindings/python/pyproject.toml",
@@ -12828,14 +12927,14 @@
       "kind": "lock behind",
       "subject": "wickra-core",
       "maintenance": true,
-      "detail": "locked at 2.2.1 while wickra-core publishes 2.2.2; the pin `2.0` already allows it; Dependabot's weekly cargo refresh (or cargo update -p wickra-core) closes it"
+      "detail": "locked at 2.2.1 while wickra-core publishes 2.2.2; the pin `2.0` already allows it; Dependabot's monthly cargo refresh (or cargo update -p wickra-core) closes it"
     },
     {
       "repo": "wickra-embed",
       "kind": "lock behind",
       "subject": "wickra-simd",
       "maintenance": true,
-      "detail": "locked at 2.2.1 while wickra-simd publishes 2.2.2; the crate is not declared here and follows a sibling's range; Dependabot's weekly cargo refresh (or cargo update -p wickra-simd) closes it"
+      "detail": "locked at 2.2.1 while wickra-simd publishes 2.2.2; the crate is not declared here and follows a sibling's range; Dependabot's monthly cargo refresh (or cargo update -p wickra-simd) closes it"
     },
     {
       "repo": "wickra-exchange",
@@ -13116,12 +13215,6 @@
       "subject": "README.md",
       "detail": "present, and names no version -- legitimate for a file that only may reference one",
       "informational": true
-    },
-    {
-      "repo": "wickra-genome",
-      "kind": "registry differs",
-      "subject": "r-universe wickragenome",
-      "detail": "0.2.3 against the declared 0.2.4"
     },
     {
       "repo": "wickra-gym",
@@ -13780,12 +13873,6 @@
       "informational": true
     },
     {
-      "repo": "wickra-screener",
-      "kind": "registry differs",
-      "subject": "r-universe wickrascreener",
-      "detail": "0.3.3 against the declared 0.3.4"
-    },
-    {
       "repo": "wickra-shazam",
       "kind": "no version reference",
       "subject": "crates/shazam-cli/Cargo.toml",
@@ -14150,12 +14237,6 @@
       "informational": true
     },
     {
-      "repo": "wickra-terminal",
-      "kind": "registry differs",
-      "subject": "r-universe wickraterminal",
-      "detail": "0.2.3 against the declared 0.2.4"
-    },
-    {
       "repo": "wickra-timemachine",
       "kind": "no version reference",
       "subject": "crates/timemachine-cli/Cargo.toml",
@@ -14238,12 +14319,6 @@
       "subject": "README.md",
       "detail": "present, and names no version -- legitimate for a file that only may reference one",
       "informational": true
-    },
-    {
-      "repo": "wickra-timemachine",
-      "kind": "registry differs",
-      "subject": "r-universe wickratimemachine",
-      "detail": "0.2.3 against the declared 0.2.4"
     },
     {
       "repo": "wickra-verify",
@@ -14479,80 +14554,8 @@
     {
       "repo": "wickra-zk",
       "kind": "registry differs",
-      "subject": "crates.io wickra-zk",
-      "detail": "0.2.3 against the declared 0.2.4"
-    },
-    {
-      "repo": "wickra-zk",
-      "kind": "registry differs",
-      "subject": "crates.io wickra-zk-host",
-      "detail": "0.2.3 against the declared 0.2.4"
-    },
-    {
-      "repo": "wickra-zk",
-      "kind": "registry differs",
-      "subject": "crates.io wickra-zk-methods",
-      "detail": "0.2.3 against the declared 0.2.4"
-    },
-    {
-      "repo": "wickra-zk",
-      "kind": "registry differs",
-      "subject": "PyPI wickra-zk",
-      "detail": "0.2.3 against the declared 0.2.4"
-    },
-    {
-      "repo": "wickra-zk",
-      "kind": "registry differs",
-      "subject": "npm wickra-zk",
-      "detail": "0.2.3 against the declared 0.2.4"
-    },
-    {
-      "repo": "wickra-zk",
-      "kind": "registry differs",
-      "subject": "npm wickra-zk-darwin-arm64",
-      "detail": "0.2.3 against the declared 0.2.4"
-    },
-    {
-      "repo": "wickra-zk",
-      "kind": "registry differs",
-      "subject": "npm wickra-zk-darwin-x64",
-      "detail": "0.2.3 against the declared 0.2.4"
-    },
-    {
-      "repo": "wickra-zk",
-      "kind": "registry differs",
-      "subject": "npm wickra-zk-linux-arm64-gnu",
-      "detail": "0.2.3 against the declared 0.2.4"
-    },
-    {
-      "repo": "wickra-zk",
-      "kind": "registry differs",
-      "subject": "npm wickra-zk-linux-x64-gnu",
-      "detail": "0.2.3 against the declared 0.2.4"
-    },
-    {
-      "repo": "wickra-zk",
-      "kind": "registry differs",
-      "subject": "NuGet Wickra.Zk",
-      "detail": "0.2.3 against the declared 0.2.4"
-    },
-    {
-      "repo": "wickra-zk",
-      "kind": "registry differs",
-      "subject": "Maven org.wickra:wickra-zk",
-      "detail": "0.2.3 against the declared 0.2.4"
-    },
-    {
-      "repo": "wickra-zk",
-      "kind": "registry differs",
       "subject": "r-universe wickrazk",
       "detail": "0.2.3 against the declared 0.2.4"
-    },
-    {
-      "repo": "wickra-zk",
-      "kind": "no release for the newest tag",
-      "subject": "v0.2.4",
-      "detail": "the newest release is v0.2.3; attaching assets depends on every publish job, so one failing leaves the tag without one"
     }
   ]
 }
