@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-28T05:17:01Z",
+  "scanned_at": "2026-12-28T12:31:50Z",
   "owner": "wickra-lib",
   "repos": [
     {
@@ -5951,7 +5951,7 @@
         {
           "registry": "r-universe",
           "pkg": "wickraimpact",
-          "version": "0.2.3"
+          "version": "0.2.4"
         }
       ],
       "go": {
@@ -7347,7 +7347,7 @@
         {
           "registry": "r-universe",
           "pkg": "wickraradar",
-          "version": "0.2.3"
+          "version": "0.2.4"
         }
       ],
       "go": {
@@ -11968,7 +11968,7 @@
         {
           "registry": "r-universe",
           "pkg": "wickrazk",
-          "version": "0.2.3"
+          "version": "0.2.4"
         }
       ],
       "go": {
@@ -13378,12 +13378,6 @@
       "informational": true
     },
     {
-      "repo": "wickra-impact",
-      "kind": "registry differs",
-      "subject": "r-universe wickraimpact",
-      "detail": "0.2.3 against the declared 0.2.4"
-    },
-    {
       "repo": "wickra-pico",
       "kind": "not in the repository",
       "subject": "bindings/python/pyproject.toml",
@@ -13781,12 +13775,6 @@
       "subject": "README.md",
       "detail": "present, and names no version -- legitimate for a file that only may reference one",
       "informational": true
-    },
-    {
-      "repo": "wickra-radar",
-      "kind": "registry differs",
-      "subject": "r-universe wickraradar",
-      "detail": "0.2.3 against the declared 0.2.4"
     },
     {
       "repo": "wickra-screener",
@@ -14550,12 +14538,6 @@
       "subject": "README.md",
       "detail": "present, and names no version -- legitimate for a file that only may reference one",
       "informational": true
-    },
-    {
-      "repo": "wickra-zk",
-      "kind": "registry differs",
-      "subject": "r-universe wickrazk",
-      "detail": "0.2.3 against the declared 0.2.4"
     }
   ]
 }
