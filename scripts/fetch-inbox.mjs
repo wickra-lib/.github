@@ -10,16 +10,17 @@
  *   2. Issues and pull requests opened by people outside the org -- anyone who
  *      is neither a bot, nor an automation account, nor an owner, member or
  *      collaborator of the repository (the item's author_association).
- *   3. Open security alerts -- code scanning, Dependabot and secret scanning,
- *      one row per alert.
+ *   3. Open security alerts -- code scanning and Dependabot, one row per alert.
+ *      Secret scanning is left out on purpose: this repository is public, and a
+ *      row would lead anyone to a leaked credential before it is revoked.
  *
  * The token matters. The workflow's own token sees public data only: a
  * private org membership is invisible to it (so a member's author_association
  * reads CONTRIBUTOR and their items land in list 2), and the alert endpoints
  * answer it 403 for every repository but this one. INBOX_TOKEN -- a
- * fine-grained token of an org member with read access to code scanning,
- * Dependabot and secret scanning alerts on the org's repositories -- is used
- * for everything when set. Without it, the inbox says which repositories it
+ * fine-grained token of an org member with read access to code scanning and
+ * Dependabot alerts on the org's repositories -- is used for everything when
+ * set. Without it, the inbox says which repositories it
  * could not read rather than counting them as clean.
  *
  * Every repository the org exposes is scanned, sites and mirrors included,
@@ -129,7 +130,7 @@ const age = (iso) => {
 // not know them as owner, member or collaborator.
 const outsider = (item) => !isBot(item.user) && !INSIDE.has(item.author_association)
 
-// The three alert lists of one repository, each reduced to rows. A 403 means
+// The two alert lists of one repository, each reduced to rows. A 403 means
 // the token cannot read that list (the alert endpoints need security_events);
 // that is reported as unreadable rather than as zero alerts. 404 means the
 // feature is off for the repository, which is a real zero.
@@ -154,9 +155,6 @@ async function alertsOf(repo) {
     const adv = a.security_advisory || {}
     const where = [dep.package && dep.package.name, dep.manifest_path].filter(Boolean).join(' in ')
     rows.push({ repo, kind: 'Dependabot', severity: adv.severity || '', number: a.number, url: a.html_url, created: a.created_at, title: `${where}: ${adv.summary || adv.ghsa_id || ''}` })
-  }
-  for (const a of await pull('secret scanning', 'secret-scanning/alerts')) {
-    rows.push({ repo, kind: 'secret scanning', severity: '', number: a.number, url: a.html_url, created: a.created_at, title: a.secret_type_display_name || a.secret_type })
   }
   return { rows, unreadable }
 }
@@ -230,7 +228,7 @@ if (people.length) {
 }
 
 lines.push(`## Open security alerts (${alerts.length})`, '')
-lines.push('Code scanning, Dependabot and secret scanning alerts.', '')
+lines.push('Code scanning and Dependabot alerts.', '')
 if (unreadable.length === repos.length) {
   lines.push(`None of the ${repos.length} repositories' alert lists are readable with ${TOKEN_NAME}, so nothing is counted. Set INBOX_TOKEN to a token with read access to the three alert lists on the org's repositories.`, '')
 } else if (unreadable.length) {

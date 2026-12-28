@@ -3,7 +3,7 @@ name: Refresh inbox
 # Twice a day, what is waiting for a person across every repository of the org:
 # Dependabot pull requests whose checks have finished (with the verdict),
 # issues or pull requests opened by people outside the org, and the open
-# security alerts (code scanning, Dependabot, secret scanning). The lists are
+# security alerts (code scanning, Dependabot). The lists are
 # rewritten from scratch each run, so inbox/ holds only what is open now; the
 # commit history is the log of what came and went. See scripts/fetch-inbox.mjs.
 #

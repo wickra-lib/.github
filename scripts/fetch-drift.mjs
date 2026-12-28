@@ -350,7 +350,7 @@ function scanCargo(p, owner) {
       if (s.startsWith('git+')) add('defect', 'lock-git', `${p.name} ${r}`, `${n} ${v} comes from ${s.split('#')[0]}; ${own.name} publishes it`, [p.name, own.name])
       else if (own.version && vcmp(v, own.version) < 0) {
         // An exact pin is a promise, and a lock that contradicts it is a defect.
-        // A caret pin leaves the lock to Dependabot's weekly refresh; a lock a
+        // A caret pin leaves the lock to Dependabot's monthly refresh; a lock a
         // release behind is maintenance, not a wrong state -- otherwise every
         // patch of the core would demand a release of every consumer.
         const spec = p.pins.get(n)

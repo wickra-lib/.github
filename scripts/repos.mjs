@@ -59,6 +59,7 @@ export const targets = REPO_NAMES.map((name) => ({
 //   go         repo the go tag is read from  default: <repo>-go
 //   runiv      r-universe package            default: the repo name, unhyphenated
 //   verified   languages the corpus covers   default: 10
+//   wasm       false: no wasm package on npm  default: `<repo>-wasm` where the binding exists
 //   set        which badges apply            default: FULL
 //   overrides  per-slug URL, for one-offs
 //
@@ -77,35 +78,58 @@ export const BEST_PRACTICES_PENDING = 'https://img.shields.io/badge/openssf_best
 export const REPOS = [
   { repo: 'wickra', nuget: 'Wickra', docs: 'docs.wickra.org',
     overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/13094/badge' } },
-  { repo: 'wickra-backtest', nuget: 'Wickra.Backtest', docs: 'backtest.wickra.org' },
-  { repo: 'wickra-benchmark', crate: 'wickra-benchmark-cli', nuget: 'Wickra.Benchmark', docs: 'benchmark.wickra.org' },
-  { repo: 'wickra-compile', nuget: 'Wickra.Compile', docs: 'compile.wickra.org' },
-  { repo: 'wickra-copilot', nuget: 'Wickra.Copilot', docs: 'copilot.wickra.org' },
-  { repo: 'wickra-darwin', nuget: 'Wickra.Darwin', docs: 'darwin.wickra.org' },
+  { repo: 'wickra-backtest', nuget: 'Wickra.Backtest', docs: 'backtest.wickra.org',
+    overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/18832/badge' } },
+  { repo: 'wickra-benchmark', crate: 'wickra-benchmark-cli', nuget: 'Wickra.Benchmark', docs: 'benchmark.wickra.org',
+    overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/18847/badge' } },
+  { repo: 'wickra-compile', nuget: 'Wickra.Compile', docs: 'compile.wickra.org',
+    overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/18852/badge' } },
+  { repo: 'wickra-copilot', nuget: 'Wickra.Copilot', docs: 'copilot.wickra.org',
+    overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/18850/badge' } },
+  { repo: 'wickra-darwin', nuget: 'Wickra.Darwin', docs: 'darwin.wickra.org',
+    overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/18840/badge' } },
   // Ships a C binding only; the one published crate is the core, not a CLI.
-  { repo: 'wickra-embed', crate: 'wickra-embed-core', docs: 'embed.wickra.org', set: RUST_ONLY },
-  { repo: 'wickra-exchange', nuget: 'WickraExchange', docs: 'exchange.wickra.org', verified: 9 },
-  { repo: 'wickra-feature-store', nuget: 'Wickra.FeatureStore', docs: 'feature-store.wickra.org' },
-  { repo: 'wickra-genome', nuget: 'Wickra.Genome', docs: 'genome.wickra.org' },
-  { repo: 'wickra-gym', nuget: 'Wickra.Gym', docs: 'gym.wickra.org' },
-  { repo: 'wickra-impact', nuget: 'Wickra.Impact', docs: 'impact.wickra.org' },
+  { repo: 'wickra-embed', crate: 'wickra-embed-core', docs: 'embed.wickra.org', set: RUST_ONLY,
+    overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/18853/badge' } },
+  { repo: 'wickra-exchange', nuget: 'WickraExchange', docs: 'exchange.wickra.org', verified: 9,
+    overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/18834/badge' } },
+  { repo: 'wickra-feature-store', nuget: 'Wickra.FeatureStore', docs: 'feature-store.wickra.org',
+    overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/18838/badge' } },
+  { repo: 'wickra-genome', nuget: 'Wickra.Genome', docs: 'genome.wickra.org',
+    overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/18837/badge' } },
+  { repo: 'wickra-gym', nuget: 'Wickra.Gym', docs: 'gym.wickra.org',
+    overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/18841/badge' } },
+  { repo: 'wickra-impact', nuget: 'Wickra.Impact', docs: 'impact.wickra.org',
+    overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/18842/badge' } },
   // Firmware: its release workflow attaches artefacts and publishes no package.
-  { repo: 'wickra-pico', docs: 'pico.wickra.org', set: NO_REGISTRY },
+  { repo: 'wickra-pico', docs: 'pico.wickra.org', set: NO_REGISTRY,
+    overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/18854/badge' } },
   // A deployed site, not a released package.
   { repo: 'wickra-playground', docs: 'playground.wickra.org', set: SITE_ONLY },
-  { repo: 'wickra-proof', crate: 'wickra-proof-cli', nuget: 'Wickra.Proof', docs: 'proof.wickra.org' },
-  { repo: 'wickra-radar', nuget: 'Wickra.Radar', docs: 'radar.wickra.org' },
-  { repo: 'wickra-screener', nuget: 'Wickra.Screener', docs: 'screener.wickra.org' },
-  { repo: 'wickra-shazam', nuget: 'Wickra.Shazam', docs: 'shazam.wickra.org' },
-  { repo: 'wickra-strategy-ci', crate: 'wickra-strategy-ci-cli', nuget: 'Wickra.StrategyCi', docs: 'strategy-ci.wickra.org' },
-  { repo: 'wickra-synth', nuget: 'Wickra.Synth', docs: 'synth.wickra.org' },
-  { repo: 'wickra-terminal', nuget: 'WickraTerminal', docs: 'terminal.wickra.org' },
-  { repo: 'wickra-timemachine', nuget: 'Wickra.TimeMachine', docs: 'timemachine.wickra.org' },
-  { repo: 'wickra-verify', crate: 'wickra-verify-cli', nuget: 'Wickra.Verify', docs: 'verify.wickra.org' },
-  { repo: 'wickra-xray', nuget: 'Wickra.Xray', docs: 'xray.wickra.org' },
-  // The CLI crate carries the repo name. Every binding publishes; the wasm
-  // module is built but not released, since the prover needs a host.
-  { repo: 'wickra-zk', nuget: 'Wickra.Zk', docs: 'zk.wickra.org' },
+  { repo: 'wickra-proof', crate: 'wickra-proof-cli', nuget: 'Wickra.Proof', docs: 'proof.wickra.org',
+    overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/18844/badge' } },
+  { repo: 'wickra-radar', nuget: 'Wickra.Radar', docs: 'radar.wickra.org',
+    overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/18833/badge' } },
+  { repo: 'wickra-screener', nuget: 'Wickra.Screener', docs: 'screener.wickra.org',
+    overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/18839/badge' } },
+  { repo: 'wickra-shazam', nuget: 'Wickra.Shazam', docs: 'shazam.wickra.org',
+    overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/18851/badge' } },
+  { repo: 'wickra-strategy-ci', crate: 'wickra-strategy-ci-cli', nuget: 'Wickra.StrategyCi', docs: 'strategy-ci.wickra.org',
+    overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/18846/badge' } },
+  { repo: 'wickra-synth', nuget: 'Wickra.Synth', docs: 'synth.wickra.org',
+    overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/18835/badge' } },
+  { repo: 'wickra-terminal', nuget: 'WickraTerminal', docs: 'terminal.wickra.org',
+    overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/18848/badge' } },
+  { repo: 'wickra-timemachine', nuget: 'Wickra.TimeMachine', docs: 'timemachine.wickra.org',
+    overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/18836/badge' } },
+  { repo: 'wickra-verify', crate: 'wickra-verify-cli', nuget: 'Wickra.Verify', docs: 'verify.wickra.org',
+    overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/18843/badge' } },
+  { repo: 'wickra-xray', nuget: 'Wickra.Xray', docs: 'xray.wickra.org',
+    overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/18849/badge' } },
+  // The CLI crate carries the repo name. wickra-zk-wasm, the verifying half, goes to
+  // npm for the first time with the release after 0.2.3; take `wasm: false` out then.
+  { repo: 'wickra-zk', nuget: 'Wickra.Zk', docs: 'zk.wickra.org', wasm: false,
+    overrides: { 'best-practices': 'https://www.bestpractices.dev/projects/18845/badge' } },
 ]
 
 // ---------------------------------------------------------------------------
@@ -123,7 +147,7 @@ export const REPOS = [
 // ---------------------------------------------------------------------------
 export const STATIC = {
   'built-on': { label: 'built on', message: 'wickra', color: '3b82f6' },
-  status: { label: 'status', message: 'pre-release', color: 'orange' },
+  status: { label: 'status', message: 'pre-1.0', color: 'orange' },
   vitepress: { label: 'built with', message: 'VitePress', color: '5c73e7', logo: 'vite' },
   'vue-vite': { label: 'built with', message: 'Vue 3 + Vite', color: '42b883', logo: 'vuedotjs' },
   'zero-backend': { label: 'backend', message: 'zero', color: '22c55e' },
