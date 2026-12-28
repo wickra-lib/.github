@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-28T12:00:18Z",
+  "scanned_at": "2026-12-28T22:49:50Z",
   "org": "wickra-lib",
   "token": "GITHUB_TOKEN",
   "skipped": [],
@@ -18,10 +18,10 @@
     {
       "repo": ".github",
       "branch": "main",
-      "sha": "46a054df",
-      "full_sha": "46a054df3e923521a1d15f6c3c0901831badc856",
+      "sha": "b343c703",
+      "full_sha": "b343c703ab535fa0575609dc98e50681a4a4fe0e",
       "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-28T08:19:35Z",
+      "committed_at": "2026-12-28T20:06:03Z",
       "passed": [],
       "failed": [],
       "running": [
@@ -38,6 +38,10 @@
       "subject": "deps(npm): bump semver from 7.8.5 to 7.8.6 (#98)",
       "committed_at": "2026-12-28T06:59:10Z",
       "passed": [
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the counts and the released version",
         "Cloudflare Pages",
         "Audit workflows"
       ],
@@ -54,6 +58,8 @@
       "subject": "release: bump 2.2.1 -> 2.2.2 (#527)",
       "committed_at": "2026-12-27T10:21:51Z",
       "passed": [
+        "External links (lychee)",
+        "Audit workflows",
         "Cross-library benchmark report",
         "Rust cross-library benchmark report",
         "Attest the jar's build provenance",
@@ -182,6 +188,9 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#196)",
       "committed_at": "2026-12-27T15:12:26Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Cross-library benchmark report",
         "Attest the jar's build provenance",
@@ -320,6 +329,8 @@
       "subject": "SEO: real 404, head metadata, visible intro, robots and llms.txt (#28)",
       "committed_at": "2026-12-28T05:16:36Z",
       "passed": [
+        "External links (lychee)",
+        "Pull the released engine versions",
         "Cloudflare Pages",
         "Dependabot",
         "Build",
@@ -338,6 +349,10 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T11:43:02Z",
       "passed": [
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -353,6 +368,9 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#119)",
       "committed_at": "2026-12-27T17:58:58Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
@@ -478,6 +496,10 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T06:39:16Z",
       "passed": [
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -493,6 +515,9 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#110)",
       "committed_at": "2026-12-27T18:20:56Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
@@ -595,8 +620,8 @@
       "running": [],
       "skipped": [],
       "links": [
-        "[404] <https://docs.wickra.org/Releases-and-Supply-Chain> (at 45:1) | Rejected status code: 404 Not Found",
-        "[301] <https://napi.rs/> (at 17:21) | Rejected status code: 301 Moved Permanently"
+        "[301] <https://napi.rs/> (at 17:21) | Rejected status code: 301 Moved Permanently",
+        "[404] <https://docs.wickra.org/Releases-and-Supply-Chain> (at 45:1) | Rejected status code: 404 Not Found"
       ]
     },
     {
@@ -620,6 +645,10 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T11:45:21Z",
       "passed": [
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -635,6 +664,9 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#182)",
       "committed_at": "2026-12-27T21:53:11Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
@@ -761,6 +793,10 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T11:43:17Z",
       "passed": [
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -776,6 +812,9 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#127)",
       "committed_at": "2026-12-27T18:42:56Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
@@ -903,6 +942,10 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T08:12:14Z",
       "passed": [
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -919,6 +962,10 @@
       "committed_at": "2026-12-28T06:59:17Z",
       "passed": [
         "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the counts and the released version",
+        "refresh",
         "Cloudflare Pages",
         "Build site",
         "Python/Node doc snippets reference real names",
@@ -930,7 +977,10 @@
       "failed": [],
       "running": [],
       "skipped": [],
-      "links": []
+      "links": [
+        "[301] <https://napi.rs/> (at 11:1) | Rejected status code: 301 Moved Permanently",
+        "[404] <https://docs.wickra.org/Indicators-Overview$%7Banchor%7D> (at 78:52) | Rejected status code: 404 Not Found"
+      ]
     },
     {
       "repo": "wickra-embed",
@@ -940,6 +990,9 @@
       "subject": "release: bump 0.1.4 -> 0.1.5 (#61)",
       "committed_at": "2026-12-27T08:26:04Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Follow family releases",
         "Analyze (rust)",
@@ -1001,6 +1054,10 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T06:32:14Z",
       "passed": [
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -1016,6 +1073,10 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#300)",
       "committed_at": "2026-12-27T14:22:43Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
+        "Live integration (ubuntu-latest)",
         "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
@@ -1146,12 +1207,18 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T06:18:07Z",
       "passed": [
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
       "running": [],
       "skipped": [],
-      "links": []
+      "links": [
+        "[503] <https://raw.githubusercontent.com/wickra-lib/.github/main/profile/badges/wickra-exchange/license.svg> (at 7:2) | Rejected status code: 503 Service Unavailable"
+      ]
     },
     {
       "repo": "wickra-feature-store",
@@ -1161,6 +1228,9 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#131)",
       "committed_at": "2026-12-27T18:33:09Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
@@ -1288,6 +1358,10 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T08:10:40Z",
       "passed": [
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -1303,6 +1377,9 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#130)",
       "committed_at": "2026-12-27T20:50:25Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
@@ -1430,6 +1507,10 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T11:45:39Z",
       "passed": [
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -1460,6 +1541,9 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#124)",
       "committed_at": "2026-12-27T20:57:19Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
@@ -1587,6 +1671,10 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T06:33:24Z",
       "passed": [
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -1602,6 +1690,9 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#137)",
       "committed_at": "2026-12-27T21:48:33Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
@@ -1729,6 +1820,10 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T08:02:59Z",
       "passed": [
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -1760,6 +1855,9 @@
       "committed_at": "2026-12-28T05:16:37Z",
       "passed": [
         "refresh",
+        "External links (lychee)",
+        "Pull the released engine versions and the indicator count",
+        "refresh",
         "Cloudflare Pages",
         "External links (non-blocking)",
         "Type-check & build"
@@ -1777,6 +1875,9 @@
       "subject": "release: bump 0.1.4 -> 0.1.5 (#54)",
       "committed_at": "2026-12-27T08:44:17Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Follow family releases",
         "Analyze (rust)",
@@ -1827,6 +1928,10 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T08:02:42Z",
       "passed": [
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -1842,6 +1947,10 @@
       "subject": "SEO: real 404, head metadata, visible intro, robots and llms.txt (#48)",
       "committed_at": "2026-12-28T05:16:37Z",
       "passed": [
+        "External links (lychee)",
+        "Audit workflows",
+        "Build and prove the wheel",
+        "Pull the released engine versions",
         "Cloudflare Pages",
         "update-pip-graph",
         "Lint",
@@ -1865,6 +1974,10 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T11:44:16Z",
       "passed": [
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -1880,6 +1993,9 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#152)",
       "committed_at": "2026-12-27T17:46:04Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
@@ -2008,6 +2124,10 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T06:29:36Z",
       "passed": [
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -2023,6 +2143,9 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#176)",
       "committed_at": "2026-12-27T20:35:56Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
@@ -2149,6 +2272,10 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T08:01:23Z",
       "passed": [
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -2164,6 +2291,9 @@
       "subject": "release: bump 0.3.3 -> 0.3.4 (#248)",
       "committed_at": "2026-12-27T20:41:20Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
@@ -2289,6 +2419,10 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T06:29:56Z",
       "passed": [
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -2304,6 +2438,9 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#180)",
       "committed_at": "2026-12-27T22:00:08Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
@@ -2430,6 +2567,10 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T06:20:05Z",
       "passed": [
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -2445,6 +2586,9 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#124)",
       "committed_at": "2026-12-27T18:01:12Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Move the @vN major tag",
         "Publish the GitHub Release",
@@ -2547,8 +2691,8 @@
       "running": [],
       "skipped": [],
       "links": [
-        "[404] <https://docs.wickra.org/Releases-and-Supply-Chain> (at 55:5) | Rejected status code: 404 Not Found",
-        "[301] <https://napi.rs/> (at 17:1) | Rejected status code: 301 Moved Permanently"
+        "[301] <https://napi.rs/> (at 17:1) | Rejected status code: 301 Moved Permanently",
+        "[404] <https://docs.wickra.org/Releases-and-Supply-Chain> (at 55:5) | Rejected status code: 404 Not Found"
       ]
     },
     {
@@ -2572,6 +2716,10 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T06:20:36Z",
       "passed": [
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -2587,6 +2735,9 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#121)",
       "committed_at": "2026-12-27T13:56:20Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
@@ -2704,7 +2855,9 @@
       "failed": [],
       "running": [],
       "skipped": [],
-      "links": []
+      "links": [
+        "[301] <https://napi.rs/> (at 16:27) | Rejected status code: 301 Moved Permanently"
+      ]
     },
     {
       "repo": "wickra-synth-go",
@@ -2727,6 +2880,10 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T11:46:06Z",
       "passed": [
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -2742,6 +2899,11 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#193)",
       "committed_at": "2026-12-27T20:28:58Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "wickra-core, locked against published",
+        "Audit workflows",
+        "Live integration (ubuntu-latest)",
         "Per-binding throughput",
         "Criterion benchmark",
         "Attest the jar's build provenance",
@@ -2873,6 +3035,11 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T06:13:26Z",
       "passed": [
+        "Counts match their source repositories",
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -2888,6 +3055,9 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#130)",
       "committed_at": "2026-12-27T20:57:37Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
@@ -3015,6 +3185,10 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T06:37:33Z",
       "passed": [
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -3030,6 +3204,9 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#154)",
       "committed_at": "2026-12-27T17:59:38Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
@@ -3156,6 +3333,10 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T09:53:36Z",
       "passed": [
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -3171,6 +3352,9 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#216)",
       "committed_at": "2026-12-27T20:28:00Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Audit workflows",
         "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
@@ -3305,6 +3489,10 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T06:20:07Z",
       "passed": [
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -3320,6 +3508,11 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#125)",
       "committed_at": "2026-12-28T02:49:38Z",
       "passed": [
+        "Follow family releases",
+        "External links (lychee)",
+        "Criterion (exec vs prod)",
+        "Audit workflows",
+        "Real prove/verify roundtrip",
         "Publish the GitHub Release",
         "Attest build provenance",
         "Attest the jar's build provenance",
@@ -3453,6 +3646,10 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T11:43:31Z",
       "passed": [
+        "refresh",
+        "External links (lychee)",
+        "Audit workflows",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -3480,16 +3677,16 @@
     {
       "kind": "actions",
       "repo": ".github",
-      "id": 52290257730,
+      "id": 52402408731,
       "attempt": 1,
       "name": "Refresh main status",
       "title": "Refresh main status",
       "event": "schedule",
       "branch": "main",
-      "sha": "46a054df",
+      "sha": "b343c703",
       "status": "in_progress",
-      "started_at": "2026-12-28T11:59:18Z",
-      "url": "https://github.com/wickra-lib/.github/actions/runs/52290257730",
+      "started_at": "2026-12-28T22:48:47Z",
+      "url": "https://github.com/wickra-lib/.github/actions/runs/52402408731",
       "stranded": false
     },
     {
@@ -3882,6 +4079,7 @@
         "wickra-copilot-site",
         "wickra-darwin",
         "wickra-darwin-site",
+        "wickra-docs",
         "wickra-embed",
         "wickra-embed-site",
         "wickra-exchange-site",
@@ -3905,6 +4103,7 @@
         "wickra-shazam-site",
         "wickra-strategy-ci",
         "wickra-strategy-ci-site",
+        "wickra-synth",
         "wickra-synth-site",
         "wickra-terminal",
         "wickra-terminal-site",
@@ -3970,6 +4169,15 @@
           "message": "lychee did not pass; the job summary lists every finding",
           "job": "External links (lychee)",
           "url": "https://github.com/wickra-lib/wickra-benchmark-site/actions/runs/52230012061/job/161515460179",
+          "path": null
+        },
+        {
+          "repo": "wickra-compile",
+          "source": "main",
+          "ref": "8049c4ee",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-compile/actions/runs/52321917600/job/161818571481",
           "path": null
         },
         {
@@ -4045,6 +4253,15 @@
           "path": null
         },
         {
+          "repo": "wickra-docs",
+          "source": "main",
+          "ref": "b0ac2832",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-docs/actions/runs/52329800985/job/161845623087",
+          "path": null
+        },
+        {
           "repo": "wickra-embed",
           "source": "main",
           "ref": "fc72892b",
@@ -4069,6 +4286,15 @@
           "message": "lychee did not pass; the job summary lists every finding",
           "job": "External links (lychee)",
           "url": "https://github.com/wickra-lib/wickra-embed-site/actions/runs/52230027960/job/161515509330",
+          "path": null
+        },
+        {
+          "repo": "wickra-exchange-site",
+          "source": "main",
+          "ref": "5dad2f52",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-exchange-site/actions/runs/52323293611/job/161823229869",
           "path": null
         },
         {
@@ -4310,6 +4536,15 @@
           "source": "main",
           "ref": "8c99aa63",
           "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-strategy-ci/actions/runs/52330090813/job/161846623801",
+          "path": null
+        },
+        {
+          "repo": "wickra-strategy-ci",
+          "source": "main",
+          "ref": "8c99aa63",
+          "message": "lychee did not pass; the job summary lists every finding",
           "job": "External links (non-blocking)",
           "url": "https://github.com/wickra-lib/wickra-strategy-ci/actions/runs/52149113678/job/161255618117",
           "path": null
@@ -4330,6 +4565,15 @@
           "message": "lychee did not pass; the job summary lists every finding",
           "job": "External links (lychee)",
           "url": "https://github.com/wickra-lib/wickra-strategy-ci-site/actions/runs/52230106976/job/161515740227",
+          "path": null
+        },
+        {
+          "repo": "wickra-synth",
+          "source": "main",
+          "ref": "18062be4",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-synth/actions/runs/52324748306/job/161828231354",
           "path": null
         },
         {
@@ -5241,9 +5485,20 @@
       "message": "[301] <https://napi.rs/> (at 17:21) | Rejected status code: 301 Moved Permanently",
       "repos": [
         "wickra-compile",
-        "wickra-strategy-ci"
+        "wickra-docs",
+        "wickra-strategy-ci",
+        "wickra-synth"
       ],
       "hits": [
+        {
+          "repo": "wickra-compile",
+          "source": "main",
+          "ref": "8049c4ee",
+          "message": "[301] <https://napi.rs/> (at 17:21) | Rejected status code: 301 Moved Permanently",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-compile/actions/runs/52321917600/job/161818571481",
+          "path": null
+        },
         {
           "repo": "wickra-compile",
           "source": "main",
@@ -5263,6 +5518,24 @@
           "path": null
         },
         {
+          "repo": "wickra-docs",
+          "source": "main",
+          "ref": "b0ac2832",
+          "message": "[301] <https://napi.rs/> (at 11:1) | Rejected status code: 301 Moved Permanently",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-docs/actions/runs/52329800985/job/161845623087",
+          "path": null
+        },
+        {
+          "repo": "wickra-strategy-ci",
+          "source": "main",
+          "ref": "8c99aa63",
+          "message": "[301] <https://napi.rs/> (at 17:1) | Rejected status code: 301 Moved Permanently",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-strategy-ci/actions/runs/52330090813/job/161846623801",
+          "path": null
+        },
+        {
           "repo": "wickra-strategy-ci",
           "source": "main",
           "ref": "8c99aa63",
@@ -5278,6 +5551,15 @@
           "message": "[301] <https://napi.rs/> (at 17:1) | Rejected status code: 301 Moved Permanently",
           "job": "External links (non-blocking)",
           "url": "https://github.com/wickra-lib/wickra-strategy-ci/actions/runs/52146374593/job/161246859951",
+          "path": null
+        },
+        {
+          "repo": "wickra-synth",
+          "source": "main",
+          "ref": "18062be4",
+          "message": "[301] <https://napi.rs/> (at 16:27) | Rejected status code: 301 Moved Permanently",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-synth/actions/runs/52324748306/job/161828231354",
           "path": null
         }
       ]
@@ -5408,6 +5690,23 @@
           "message": "[404] <https://darwin.wickra.org/og-card.jpg> (at 69:48) | Rejected status code: 404 Not Found",
           "job": "External links (lychee)",
           "url": "https://github.com/wickra-lib/wickra-darwin-site/actions/runs/52230028007/job/161515509563",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "[404] <https://docs.wickra.org/Indicators-Overview$%7Banchor%7D> (at 78:52) | Rejected status code: 404 Not Found",
+      "repos": [
+        "wickra-docs"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-docs",
+          "source": "main",
+          "ref": "b0ac2832",
+          "message": "[404] <https://docs.wickra.org/Indicators-Overview$%7Banchor%7D> (at 78:52) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-docs/actions/runs/52329800985/job/161845623087",
           "path": null
         }
       ]
@@ -5694,6 +5993,23 @@
           "message": "[404] <https://radar.wickra.org/og-card.jpg> (at 69:48) | Rejected status code: 404 Not Found",
           "job": "External links (lychee)",
           "url": "https://github.com/wickra-lib/wickra-radar-site/actions/runs/52230087452/job/161515684382",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "[503] <https://raw.githubusercontent.com/wickra-lib/.github/main/profile/badges/wickra-exchange/license.svg> (at 7:2) | Rejected status code: 503 Service Unavailable",
+      "repos": [
+        "wickra-exchange-site"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-exchange-site",
+          "source": "main",
+          "ref": "5dad2f52",
+          "message": "[503] <https://raw.githubusercontent.com/wickra-lib/.github/main/profile/badges/wickra-exchange/license.svg> (at 7:2) | Rejected status code: 503 Service Unavailable",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-exchange-site/actions/runs/52323293611/job/161823229869",
           "path": null
         }
       ]
