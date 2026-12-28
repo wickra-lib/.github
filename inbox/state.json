@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-27T21:30:28Z",
+  "scanned_at": "2026-12-28T05:18:11Z",
   "repos": 77,
   "dependabot": [
     {
@@ -10,9 +10,18 @@
       "created": "2026-12-27T19:07:50Z",
       "failing": [],
       "checks": 3
+    },
+    {
+      "repo": "wickra-docs",
+      "number": 134,
+      "title": "deps(npm): bump semver from 7.8.5 to 7.8.6",
+      "url": "https://github.com/wickra-lib/wickra-docs/pull/134",
+      "created": "2026-12-28T05:13:54Z",
+      "failing": [],
+      "checks": 8
     }
   ],
-  "waiting": 0,
+  "waiting": 1,
   "people": [],
   "alerts": [
     {
@@ -23,240 +32,6 @@
       "url": "https://github.com/wickra-lib/wickra-playground/security/dependabot/59",
       "created": "2026-12-27T14:00:31Z",
       "title": "cross-spawn in package-lock.json: cross-spawn: Command injection on Windows when spawning batch files"
-    },
-    {
-      "repo": "wickra-strategy-ci-site",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 12,
-      "url": "https://github.com/wickra-lib/wickra-strategy-ci-site/security/dependabot/12",
-      "created": "2026-12-22T14:12:38Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-verify-site",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 13,
-      "url": "https://github.com/wickra-lib/wickra-verify-site/security/dependabot/13",
-      "created": "2026-12-22T14:12:38Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-gym-site",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 13,
-      "url": "https://github.com/wickra-lib/wickra-gym-site/security/dependabot/13",
-      "created": "2026-12-22T14:11:53Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-benchmark-site",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 8,
-      "url": "https://github.com/wickra-lib/wickra-benchmark-site/security/dependabot/8",
-      "created": "2026-12-22T14:11:27Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-proof-site",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 13,
-      "url": "https://github.com/wickra-lib/wickra-proof-site/security/dependabot/13",
-      "created": "2026-12-22T14:11:26Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-playground-site",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 13,
-      "url": "https://github.com/wickra-lib/wickra-playground-site/security/dependabot/13",
-      "created": "2026-12-22T14:11:25Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-zk-site",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 13,
-      "url": "https://github.com/wickra-lib/wickra-zk-site/security/dependabot/13",
-      "created": "2026-12-22T14:11:07Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-impact-site",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 13,
-      "url": "https://github.com/wickra-lib/wickra-impact-site/security/dependabot/13",
-      "created": "2026-12-22T14:08:50Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-feature-store-site",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 13,
-      "url": "https://github.com/wickra-lib/wickra-feature-store-site/security/dependabot/13",
-      "created": "2026-12-22T14:08:31Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-embed-site",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 13,
-      "url": "https://github.com/wickra-lib/wickra-embed-site/security/dependabot/13",
-      "created": "2026-12-22T14:08:22Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-pico-site",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 13,
-      "url": "https://github.com/wickra-lib/wickra-pico-site/security/dependabot/13",
-      "created": "2026-12-22T14:07:57Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-darwin-site",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 13,
-      "url": "https://github.com/wickra-lib/wickra-darwin-site/security/dependabot/13",
-      "created": "2026-12-22T14:07:56Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-genome-site",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 13,
-      "url": "https://github.com/wickra-lib/wickra-genome-site/security/dependabot/13",
-      "created": "2026-12-22T14:07:46Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-timemachine-site",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 13,
-      "url": "https://github.com/wickra-lib/wickra-timemachine-site/security/dependabot/13",
-      "created": "2026-12-22T14:07:46Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-synth-site",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 13,
-      "url": "https://github.com/wickra-lib/wickra-synth-site/security/dependabot/13",
-      "created": "2026-12-22T14:07:42Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-compile-site",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 13,
-      "url": "https://github.com/wickra-lib/wickra-compile-site/security/dependabot/13",
-      "created": "2026-12-22T14:07:27Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-xray-site",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 13,
-      "url": "https://github.com/wickra-lib/wickra-xray-site/security/dependabot/13",
-      "created": "2026-12-22T14:07:13Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-exchange-site",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 13,
-      "url": "https://github.com/wickra-lib/wickra-exchange-site/security/dependabot/13",
-      "created": "2026-12-22T14:07:05Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-screener-site",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 13,
-      "url": "https://github.com/wickra-lib/wickra-screener-site/security/dependabot/13",
-      "created": "2026-12-22T14:06:59Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-radar-site",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 13,
-      "url": "https://github.com/wickra-lib/wickra-radar-site/security/dependabot/13",
-      "created": "2026-12-22T14:06:54Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-copilot-site",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 13,
-      "url": "https://github.com/wickra-lib/wickra-copilot-site/security/dependabot/13",
-      "created": "2026-12-22T14:06:37Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-backtest-site",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 13,
-      "url": "https://github.com/wickra-lib/wickra-backtest-site/security/dependabot/13",
-      "created": "2026-12-22T14:06:34Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-terminal-site",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 13,
-      "url": "https://github.com/wickra-lib/wickra-terminal-site/security/dependabot/13",
-      "created": "2026-12-22T14:06:30Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-shazam-site",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 13,
-      "url": "https://github.com/wickra-lib/wickra-shazam-site/security/dependabot/13",
-      "created": "2026-12-22T14:06:29Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-docs",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 11,
-      "url": "https://github.com/wickra-lib/wickra-docs/security/dependabot/11",
-      "created": "2026-12-22T13:58:01Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "webpage",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 14,
-      "url": "https://github.com/wickra-lib/webpage/security/dependabot/14",
-      "created": "2026-12-22T13:57:26Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
     },
     {
       "repo": "wickra-playground",
@@ -275,51 +50,6 @@
       "url": "https://github.com/wickra-lib/wickra-backtest-live/security/dependabot/12",
       "created": "2026-12-17T00:47:13Z",
       "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-live",
-      "kind": "Dependabot",
-      "severity": "critical",
-      "number": 12,
-      "url": "https://github.com/wickra-lib/wickra-live/security/dependabot/12",
-      "created": "2026-12-17T00:44:08Z",
-      "title": "vite in package-lock.json: Vite: Network-exposed development server permits remote code execution"
-    },
-    {
-      "repo": "wickra-zk",
-      "kind": "Dependabot",
-      "severity": "high",
-      "number": 13,
-      "url": "https://github.com/wickra-lib/wickra-zk/security/dependabot/13",
-      "created": "2026-12-23T03:12:46Z",
-      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
-    },
-    {
-      "repo": "wickra-copilot",
-      "kind": "Dependabot",
-      "severity": "high",
-      "number": 3,
-      "url": "https://github.com/wickra-lib/wickra-copilot/security/dependabot/3",
-      "created": "2026-12-23T03:11:54Z",
-      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
-    },
-    {
-      "repo": "wickra-impact",
-      "kind": "Dependabot",
-      "severity": "high",
-      "number": 5,
-      "url": "https://github.com/wickra-lib/wickra-impact/security/dependabot/5",
-      "created": "2026-12-23T03:10:51Z",
-      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
-    },
-    {
-      "repo": "wickra-shazam",
-      "kind": "Dependabot",
-      "severity": "high",
-      "number": 3,
-      "url": "https://github.com/wickra-lib/wickra-shazam/security/dependabot/3",
-      "created": "2026-12-23T03:05:29Z",
-      "title": "es-toolkit in bindings/node/package-lock.json: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)"
     },
     {
       "repo": "wickra-playground",
@@ -347,6 +77,159 @@
       "url": "https://github.com/wickra-lib/wickra-playground/security/code-scanning/11",
       "created": "2026-10-04T18:07:12Z",
       "title": "Scorecard: Vulnerabilities"
+    },
+    {
+      "repo": "wickra-docs",
+      "kind": "Dependabot",
+      "severity": "medium",
+      "number": 12,
+      "url": "https://github.com/wickra-lib/wickra-docs/security/dependabot/12",
+      "created": "2026-12-28T05:12:47Z",
+      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
+    },
+    {
+      "repo": "wickra-zk",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 133,
+      "url": "https://github.com/wickra-lib/wickra-zk/security/code-scanning/133",
+      "created": "2026-12-28T02:50:16Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-zk",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 132,
+      "url": "https://github.com/wickra-lib/wickra-zk/security/code-scanning/132",
+      "created": "2026-12-28T02:50:16Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-zk",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 131,
+      "url": "https://github.com/wickra-lib/wickra-zk/security/code-scanning/131",
+      "created": "2026-12-28T02:50:16Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-zk",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 130,
+      "url": "https://github.com/wickra-lib/wickra-zk/security/code-scanning/130",
+      "created": "2026-12-28T02:50:16Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-shazam",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 78,
+      "url": "https://github.com/wickra-lib/wickra-shazam/security/code-scanning/78",
+      "created": "2026-12-27T22:00:57Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-shazam",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 77,
+      "url": "https://github.com/wickra-lib/wickra-shazam/security/code-scanning/77",
+      "created": "2026-12-27T22:00:57Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-shazam",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 76,
+      "url": "https://github.com/wickra-lib/wickra-shazam/security/code-scanning/76",
+      "created": "2026-12-27T22:00:57Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-shazam",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 75,
+      "url": "https://github.com/wickra-lib/wickra-shazam/security/code-scanning/75",
+      "created": "2026-12-27T22:00:57Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-copilot",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 91,
+      "url": "https://github.com/wickra-lib/wickra-copilot/security/code-scanning/91",
+      "created": "2026-12-27T21:55:54Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-copilot",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 90,
+      "url": "https://github.com/wickra-lib/wickra-copilot/security/code-scanning/90",
+      "created": "2026-12-27T21:55:54Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-copilot",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 89,
+      "url": "https://github.com/wickra-lib/wickra-copilot/security/code-scanning/89",
+      "created": "2026-12-27T21:55:54Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-copilot",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 88,
+      "url": "https://github.com/wickra-lib/wickra-copilot/security/code-scanning/88",
+      "created": "2026-12-27T21:55:54Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-impact",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 95,
+      "url": "https://github.com/wickra-lib/wickra-impact/security/code-scanning/95",
+      "created": "2026-12-27T21:50:23Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-impact",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 94,
+      "url": "https://github.com/wickra-lib/wickra-impact/security/code-scanning/94",
+      "created": "2026-12-27T21:50:23Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-impact",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 93,
+      "url": "https://github.com/wickra-lib/wickra-impact/security/code-scanning/93",
+      "created": "2026-12-27T21:50:23Z",
+      "title": "Scorecard: Pinned-Dependencies"
+    },
+    {
+      "repo": "wickra-impact",
+      "kind": "code scanning",
+      "severity": "medium",
+      "number": 92,
+      "url": "https://github.com/wickra-lib/wickra-impact/security/code-scanning/92",
+      "created": "2026-12-27T21:50:23Z",
+      "title": "Scorecard: Pinned-Dependencies"
     },
     {
       "repo": "wickra-timemachine",
@@ -871,174 +754,12 @@
       "title": "Scorecard: Pinned-Dependencies"
     },
     {
-      "repo": "wickra-feature-store-site",
-      "kind": "Dependabot",
-      "severity": "medium",
-      "number": 14,
-      "url": "https://github.com/wickra-lib/wickra-feature-store-site/security/dependabot/14",
-      "created": "2026-12-27T14:00:53Z",
-      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
-    },
-    {
-      "repo": "wickra-xray-site",
-      "kind": "Dependabot",
-      "severity": "medium",
-      "number": 14,
-      "url": "https://github.com/wickra-lib/wickra-xray-site/security/dependabot/14",
-      "created": "2026-12-27T14:00:27Z",
-      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
-    },
-    {
-      "repo": "wickra-terminal-site",
-      "kind": "Dependabot",
-      "severity": "medium",
-      "number": 14,
-      "url": "https://github.com/wickra-lib/wickra-terminal-site/security/dependabot/14",
-      "created": "2026-12-27T14:00:16Z",
-      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
-    },
-    {
       "repo": "webpage",
       "kind": "Dependabot",
       "severity": "medium",
       "number": 15,
       "url": "https://github.com/wickra-lib/webpage/security/dependabot/15",
       "created": "2026-12-27T14:00:12Z",
-      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
-    },
-    {
-      "repo": "wickra-copilot-site",
-      "kind": "Dependabot",
-      "severity": "medium",
-      "number": 14,
-      "url": "https://github.com/wickra-lib/wickra-copilot-site/security/dependabot/14",
-      "created": "2026-12-27T14:00:11Z",
-      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
-    },
-    {
-      "repo": "wickra-exchange-site",
-      "kind": "Dependabot",
-      "severity": "medium",
-      "number": 14,
-      "url": "https://github.com/wickra-lib/wickra-exchange-site/security/dependabot/14",
-      "created": "2026-12-27T14:00:04Z",
-      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
-    },
-    {
-      "repo": "wickra-compile-site",
-      "kind": "Dependabot",
-      "severity": "medium",
-      "number": 14,
-      "url": "https://github.com/wickra-lib/wickra-compile-site/security/dependabot/14",
-      "created": "2026-12-27T14:00:03Z",
-      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
-    },
-    {
-      "repo": "wickra-radar-site",
-      "kind": "Dependabot",
-      "severity": "medium",
-      "number": 14,
-      "url": "https://github.com/wickra-lib/wickra-radar-site/security/dependabot/14",
-      "created": "2026-12-27T13:59:07Z",
-      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
-    },
-    {
-      "repo": "wickra-genome-site",
-      "kind": "Dependabot",
-      "severity": "medium",
-      "number": 14,
-      "url": "https://github.com/wickra-lib/wickra-genome-site/security/dependabot/14",
-      "created": "2026-12-27T13:58:25Z",
-      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
-    },
-    {
-      "repo": "wickra-backtest-site",
-      "kind": "Dependabot",
-      "severity": "medium",
-      "number": 14,
-      "url": "https://github.com/wickra-lib/wickra-backtest-site/security/dependabot/14",
-      "created": "2026-12-27T13:58:05Z",
-      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
-    },
-    {
-      "repo": "wickra-timemachine-site",
-      "kind": "Dependabot",
-      "severity": "medium",
-      "number": 14,
-      "url": "https://github.com/wickra-lib/wickra-timemachine-site/security/dependabot/14",
-      "created": "2026-12-27T13:58:05Z",
-      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
-    },
-    {
-      "repo": "wickra-synth-site",
-      "kind": "Dependabot",
-      "severity": "medium",
-      "number": 14,
-      "url": "https://github.com/wickra-lib/wickra-synth-site/security/dependabot/14",
-      "created": "2026-12-27T13:57:38Z",
-      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
-    },
-    {
-      "repo": "wickra-pico-site",
-      "kind": "Dependabot",
-      "severity": "medium",
-      "number": 14,
-      "url": "https://github.com/wickra-lib/wickra-pico-site/security/dependabot/14",
-      "created": "2026-12-27T13:56:21Z",
-      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
-    },
-    {
-      "repo": "wickra-darwin-site",
-      "kind": "Dependabot",
-      "severity": "medium",
-      "number": 14,
-      "url": "https://github.com/wickra-lib/wickra-darwin-site/security/dependabot/14",
-      "created": "2026-12-27T13:56:19Z",
-      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
-    },
-    {
-      "repo": "wickra-shazam-site",
-      "kind": "Dependabot",
-      "severity": "medium",
-      "number": 14,
-      "url": "https://github.com/wickra-lib/wickra-shazam-site/security/dependabot/14",
-      "created": "2026-12-27T13:56:17Z",
-      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
-    },
-    {
-      "repo": "wickra-embed-site",
-      "kind": "Dependabot",
-      "severity": "medium",
-      "number": 14,
-      "url": "https://github.com/wickra-lib/wickra-embed-site/security/dependabot/14",
-      "created": "2026-12-27T13:55:25Z",
-      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
-    },
-    {
-      "repo": "wickra-screener-site",
-      "kind": "Dependabot",
-      "severity": "medium",
-      "number": 14,
-      "url": "https://github.com/wickra-lib/wickra-screener-site/security/dependabot/14",
-      "created": "2026-12-27T13:55:20Z",
-      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
-    },
-    {
-      "repo": "wickra-impact-site",
-      "kind": "Dependabot",
-      "severity": "medium",
-      "number": 14,
-      "url": "https://github.com/wickra-lib/wickra-impact-site/security/dependabot/14",
-      "created": "2026-12-27T13:55:19Z",
-      "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
-    },
-    {
-      "repo": ".github",
-      "kind": "Dependabot",
-      "severity": "medium",
-      "number": 4,
-      "url": "https://github.com/wickra-lib/.github/security/dependabot/4",
-      "created": "2026-12-27T04:16:39Z",
       "title": "semver in package-lock.json: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing"
     },
     {
