@@ -1,16 +1,15 @@
 {
-  "scanned_at": "2026-12-28T05:17:45Z",
+  "scanned_at": "2026-12-28T12:00:18Z",
   "org": "wickra-lib",
   "token": "GITHUB_TOKEN",
   "skipped": [],
   "logs_readable": true,
   "summary": {
     "repositories": 77,
-    "green": 46,
-    "running": 27,
+    "green": 73,
+    "running": 1,
     "red": [
       "wickra-backtest",
-      "wickra-terminal-site",
       "wickra-xray",
       "wickra-zk"
     ]
@@ -19,20 +18,14 @@
     {
       "repo": ".github",
       "branch": "main",
-      "sha": "1098c84f",
-      "full_sha": "1098c84f1313265aa16851e8752c1420f27d7180",
-      "subject": "Org profile, status and version pages: say what is really there (#106)",
-      "committed_at": "2026-12-28T05:16:43Z",
+      "sha": "46a054df",
+      "full_sha": "46a054df3e923521a1d15f6c3c0901831badc856",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-28T08:19:35Z",
       "passed": [],
       "failed": [],
       "running": [
-        "refresh",
-        "refresh",
-        "refresh",
-        "refresh",
-        "refresh",
-        "banner",
-        "Audit workflows"
+        "refresh"
       ],
       "skipped": [],
       "links": []
@@ -40,13 +33,12 @@
     {
       "repo": "webpage",
       "branch": "main",
-      "sha": "c93ba2c2",
-      "full_sha": "c93ba2c2f86d474111736c082a609d6cf894ca16",
-      "subject": "SEO: per-page metadata, API page titles, /api redirect, home FAQ (#95)",
-      "committed_at": "2026-12-28T05:12:45Z",
+      "sha": "c5d26525",
+      "full_sha": "c5d265255c43e153ec97d1f9b995307c44d02d71",
+      "subject": "deps(npm): bump semver from 7.8.5 to 7.8.6 (#98)",
+      "committed_at": "2026-12-28T06:59:10Z",
       "passed": [
         "Cloudflare Pages",
-        "Dependabot",
         "Audit workflows"
       ],
       "failed": [],
@@ -62,6 +54,8 @@
       "subject": "release: bump 2.2.1 -> 2.2.2 (#527)",
       "committed_at": "2026-12-27T10:21:51Z",
       "passed": [
+        "Cross-library benchmark report",
+        "Rust cross-library benchmark report",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
         "Attest build provenance",
@@ -188,6 +182,8 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#196)",
       "committed_at": "2026-12-27T15:12:26Z",
       "passed": [
+        "Criterion benchmark",
+        "Cross-library benchmark report",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
         "Attest build provenance",
@@ -324,30 +320,28 @@
       "subject": "SEO: real 404, head metadata, visible intro, robots and llms.txt (#28)",
       "committed_at": "2026-12-28T05:16:36Z",
       "passed": [
+        "Cloudflare Pages",
+        "Dependabot",
         "Build",
         "External links (non-blocking)"
       ],
       "failed": [],
-      "running": [
-        "Cloudflare Pages"
-      ],
+      "running": [],
       "skipped": [],
       "links": []
     },
     {
       "repo": "wickra-backtest-site",
       "branch": "main",
-      "sha": "1c27e8f1",
-      "full_sha": "1c27e8f178f8aff2a47c1adda3e7f41f66f727b6",
-      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#34)",
-      "committed_at": "2026-12-28T05:14:48Z",
+      "sha": "6b1eaf85",
+      "full_sha": "6b1eaf856db3fefa3b764c10837d19e25a67ad24",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-28T11:43:02Z",
       "passed": [
-        "Audit workflows"
-      ],
-      "failed": [],
-      "running": [
         "Cloudflare Pages"
       ],
+      "failed": [],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -359,6 +353,7 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#119)",
       "committed_at": "2026-12-27T17:58:58Z",
       "passed": [
+        "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
         "Attest build provenance",
@@ -478,17 +473,15 @@
     {
       "repo": "wickra-benchmark-site",
       "branch": "main",
-      "sha": "e54ea45a",
-      "full_sha": "e54ea45ad902f788e328e493a9fc4109664aa881",
-      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#16)",
-      "committed_at": "2026-12-28T05:14:48Z",
+      "sha": "1c83bca0",
+      "full_sha": "1c83bca03b701427a0492cda4062e78ebf19a73f",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-28T06:39:16Z",
       "passed": [
-        "Audit workflows"
-      ],
-      "failed": [],
-      "running": [
         "Cloudflare Pages"
       ],
+      "failed": [],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -500,6 +493,7 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#110)",
       "committed_at": "2026-12-27T18:20:56Z",
       "passed": [
+        "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
         "Attest build provenance",
@@ -621,17 +615,15 @@
     {
       "repo": "wickra-compile-site",
       "branch": "main",
-      "sha": "2f37be5a",
-      "full_sha": "2f37be5ac0c0ba6c0315ce2af2b5c13c07be1e6f",
-      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#19)",
-      "committed_at": "2026-12-28T05:14:48Z",
+      "sha": "8639dce7",
+      "full_sha": "8639dce79b2fb122d426b178f7f46168da92f0e7",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-28T11:45:21Z",
       "passed": [
-        "Audit workflows"
-      ],
-      "failed": [],
-      "running": [
         "Cloudflare Pages"
       ],
+      "failed": [],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -643,6 +635,7 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#182)",
       "committed_at": "2026-12-27T21:53:11Z",
       "passed": [
+        "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
         "Attest build provenance",
@@ -763,17 +756,15 @@
     {
       "repo": "wickra-copilot-site",
       "branch": "main",
-      "sha": "50bf0bed",
-      "full_sha": "50bf0bed302f79961300f379153b52cf88eca44a",
-      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#30)",
-      "committed_at": "2026-12-28T05:14:55Z",
+      "sha": "47a6a699",
+      "full_sha": "47a6a6999de909a8783b164b2d5ac63694244fc3",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-28T11:43:17Z",
       "passed": [
-        "Audit workflows"
-      ],
-      "failed": [],
-      "running": [
         "Cloudflare Pages"
       ],
+      "failed": [],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -785,6 +776,7 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#127)",
       "committed_at": "2026-12-27T18:42:56Z",
       "passed": [
+        "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
         "Attest build provenance",
@@ -906,12 +898,12 @@
     {
       "repo": "wickra-darwin-site",
       "branch": "main",
-      "sha": "547be5e4",
-      "full_sha": "547be5e47a184749249f2de9ce68c3aec4ff7787",
-      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#18)",
-      "committed_at": "2026-12-28T05:14:55Z",
+      "sha": "3a727256",
+      "full_sha": "3a72725670bd3620bf0625c816849b98d9cadc4e",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-28T08:12:14Z",
       "passed": [
-        "Audit workflows"
+        "Cloudflare Pages"
       ],
       "failed": [],
       "running": [],
@@ -921,19 +913,19 @@
     {
       "repo": "wickra-docs",
       "branch": "main",
-      "sha": "70289399",
-      "full_sha": "702893998dc60c232e59a49bffb59fdbbb84698a",
-      "subject": "SEO: indicator titles, per-page metadata, lean sidebar (#131)",
-      "committed_at": "2026-12-28T05:12:39Z",
+      "sha": "b0ac2832",
+      "full_sha": "b0ac2832a2ef75428167e692b0227f86568ee29d",
+      "subject": "deps(npm): bump semver from 7.8.5 to 7.8.6 (#134)",
+      "committed_at": "2026-12-28T06:59:17Z",
       "passed": [
+        "refresh",
         "Cloudflare Pages",
-        "Dependabot",
+        "Build site",
         "Python/Node doc snippets reference real names",
         "Doc counts in sync",
-        "Audit workflows",
         "Markdown lint",
-        "Build site",
-        "Rust doc snippets compile"
+        "Rust doc snippets compile",
+        "Audit workflows"
       ],
       "failed": [],
       "running": [],
@@ -948,6 +940,7 @@
       "subject": "release: bump 0.1.4 -> 0.1.5 (#61)",
       "committed_at": "2026-12-27T08:26:04Z",
       "passed": [
+        "Criterion benchmark",
         "Follow family releases",
         "Analyze (rust)",
         "Analyze (c-cpp)",
@@ -1003,17 +996,15 @@
     {
       "repo": "wickra-embed-site",
       "branch": "main",
-      "sha": "137d5d5e",
-      "full_sha": "137d5d5ea9cd359be684ab5feaa296131cc08fd1",
-      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#19)",
-      "committed_at": "2026-12-28T05:14:56Z",
+      "sha": "15b78ac2",
+      "full_sha": "15b78ac21b3733ea8d47da849fdec177647401c2",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-28T06:32:14Z",
       "passed": [
-        "Audit workflows"
-      ],
-      "failed": [],
-      "running": [
         "Cloudflare Pages"
       ],
+      "failed": [],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -1025,6 +1016,7 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#300)",
       "committed_at": "2026-12-27T14:22:43Z",
       "passed": [
+        "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
         "Attest build provenance",
@@ -1149,17 +1141,15 @@
     {
       "repo": "wickra-exchange-site",
       "branch": "main",
-      "sha": "a6dc9244",
-      "full_sha": "a6dc9244ec8862c99e78b53cb908c75feaec6bb8",
-      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#32)",
-      "committed_at": "2026-12-28T05:15:03Z",
+      "sha": "5dad2f52",
+      "full_sha": "5dad2f52db1bd8d1de145f7c754e2af9dd6dbbae",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-28T06:18:07Z",
       "passed": [
-        "Audit workflows"
-      ],
-      "failed": [],
-      "running": [
         "Cloudflare Pages"
       ],
+      "failed": [],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -1171,6 +1161,7 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#131)",
       "committed_at": "2026-12-27T18:33:09Z",
       "passed": [
+        "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
         "Attest build provenance",
@@ -1292,17 +1283,15 @@
     {
       "repo": "wickra-feature-store-site",
       "branch": "main",
-      "sha": "434d6604",
-      "full_sha": "434d6604fbf0b28f958dd49d55a76033b6fe6dae",
-      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#18)",
-      "committed_at": "2026-12-28T05:15:04Z",
+      "sha": "116e99e0",
+      "full_sha": "116e99e0a0c3e114d7ed89a0c0e774e31bb4c2b5",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-28T08:10:40Z",
       "passed": [
-        "Audit workflows"
-      ],
-      "failed": [],
-      "running": [
         "Cloudflare Pages"
       ],
+      "failed": [],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -1314,6 +1303,7 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#130)",
       "committed_at": "2026-12-27T20:50:25Z",
       "passed": [
+        "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
         "Attest build provenance",
@@ -1435,17 +1425,15 @@
     {
       "repo": "wickra-genome-site",
       "branch": "main",
-      "sha": "9fd5e636",
-      "full_sha": "9fd5e63614ed22f091d3ffc6722e44e1b5cfb86b",
-      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#18)",
-      "committed_at": "2026-12-28T05:15:04Z",
+      "sha": "29a3bbe8",
+      "full_sha": "29a3bbe881413725482600fa9277651f996a0f64",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-28T11:45:39Z",
       "passed": [
-        "Audit workflows"
-      ],
-      "failed": [],
-      "running": [
         "Cloudflare Pages"
       ],
+      "failed": [],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -1472,6 +1460,7 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#124)",
       "committed_at": "2026-12-27T20:57:19Z",
       "passed": [
+        "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
         "Attest build provenance",
@@ -1593,17 +1582,15 @@
     {
       "repo": "wickra-gym-site",
       "branch": "main",
-      "sha": "dd0ebf53",
-      "full_sha": "dd0ebf537b4f451c3ad0b52cd65d9d00b5de4655",
-      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#16)",
-      "committed_at": "2026-12-28T05:15:10Z",
+      "sha": "d3fa4df1",
+      "full_sha": "d3fa4df1fd8dcaa76530be6db056dd86934d340d",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-28T06:33:24Z",
       "passed": [
-        "Audit workflows"
-      ],
-      "failed": [],
-      "running": [
         "Cloudflare Pages"
       ],
+      "failed": [],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -1615,6 +1602,7 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#137)",
       "committed_at": "2026-12-27T21:48:33Z",
       "passed": [
+        "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
         "Attest build provenance",
@@ -1710,12 +1698,11 @@
         "Lint workflows",
         "Scorecard analysis",
         "Instruction counts",
-        "Audit workflows"
-      ],
-      "failed": [],
-      "running": [
+        "Audit workflows",
         "status: r-universe/wickra-lib/wickraimpact/deploy"
       ],
+      "failed": [],
+      "running": [],
       "skipped": [],
       "links": [
         "[404] <https://docs.wickra.org/Releases-and-Supply-Chain> (at 35:1) | Rejected status code: 404 Not Found"
@@ -1737,17 +1724,15 @@
     {
       "repo": "wickra-impact-site",
       "branch": "main",
-      "sha": "130665d0",
-      "full_sha": "130665d011ba18a66df91346955551e34d927b7d",
-      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#18)",
-      "committed_at": "2026-12-28T05:15:12Z",
+      "sha": "f413c68d",
+      "full_sha": "f413c68da5315fb8b3ca30c81551fb55f4fbd84a",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-28T08:02:59Z",
       "passed": [
-        "Audit workflows"
-      ],
-      "failed": [],
-      "running": [
         "Cloudflare Pages"
       ],
+      "failed": [],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -1774,13 +1759,13 @@
       "subject": "SEO: real 404, head metadata, visible intro, robots and llms.txt (#33)",
       "committed_at": "2026-12-28T05:16:37Z",
       "passed": [
+        "refresh",
+        "Cloudflare Pages",
         "External links (non-blocking)",
         "Type-check & build"
       ],
       "failed": [],
-      "running": [
-        "Cloudflare Pages"
-      ],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -1792,6 +1777,7 @@
       "subject": "release: bump 0.1.4 -> 0.1.5 (#54)",
       "committed_at": "2026-12-27T08:44:17Z",
       "passed": [
+        "Criterion benchmark",
         "Follow family releases",
         "Analyze (rust)",
         "Criterion benchmark",
@@ -1836,17 +1822,15 @@
     {
       "repo": "wickra-pico-site",
       "branch": "main",
-      "sha": "aacefba9",
-      "full_sha": "aacefba9372f081d634001b233b8b016be49b57b",
-      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#19)",
-      "committed_at": "2026-12-28T05:15:11Z",
+      "sha": "491b63b2",
+      "full_sha": "491b63b2db12b438f9ad09a9242ff2400c1ec3b5",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-28T08:02:42Z",
       "passed": [
-        "Audit workflows"
-      ],
-      "failed": [],
-      "running": [
         "Cloudflare Pages"
       ],
+      "failed": [],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -1858,35 +1842,33 @@
       "subject": "SEO: real 404, head metadata, visible intro, robots and llms.txt (#48)",
       "committed_at": "2026-12-28T05:16:37Z",
       "passed": [
+        "Cloudflare Pages",
+        "update-pip-graph",
         "Lint",
         "Build & type-check (node 24)",
+        "Build & type-check (node 22)",
         "Test (vitest)",
-        "Audit workflows"
+        "Scorecard analysis",
+        "Audit workflows",
+        "Analyze (javascript-typescript)"
       ],
       "failed": [],
-      "running": [
-        "Build & type-check (node 22)",
-        "Scorecard analysis",
-        "Analyze (javascript-typescript)",
-        "Cloudflare Pages"
-      ],
+      "running": [],
       "skipped": [],
       "links": []
     },
     {
       "repo": "wickra-playground-site",
       "branch": "main",
-      "sha": "2b7f70ae",
-      "full_sha": "2b7f70aec16037ba99bcbff80ffb9096877fb75d",
-      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#16)",
-      "committed_at": "2026-12-28T05:15:18Z",
+      "sha": "35db9a08",
+      "full_sha": "35db9a0845b90d06a88253c047b9d36a1ff6f554",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-28T11:44:16Z",
       "passed": [
-        "Audit workflows"
-      ],
-      "failed": [],
-      "running": [
         "Cloudflare Pages"
       ],
+      "failed": [],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -1898,6 +1880,7 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#152)",
       "committed_at": "2026-12-27T17:46:04Z",
       "passed": [
+        "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
         "Attest build provenance",
@@ -2020,17 +2003,15 @@
     {
       "repo": "wickra-proof-site",
       "branch": "main",
-      "sha": "23fec9af",
-      "full_sha": "23fec9af2964b34e7edce829d79d56f140d8dfc1",
-      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#16)",
-      "committed_at": "2026-12-28T05:15:19Z",
+      "sha": "924db5e2",
+      "full_sha": "924db5e2f9c56e1d130a51b6ca05da2324b8af52",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-28T06:29:36Z",
       "passed": [
-        "Audit workflows"
-      ],
-      "failed": [],
-      "running": [
         "Cloudflare Pages"
       ],
+      "failed": [],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -2042,6 +2023,7 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#176)",
       "committed_at": "2026-12-27T20:35:56Z",
       "passed": [
+        "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
         "Attest build provenance",
@@ -2136,12 +2118,11 @@
         "metadata audit",
         "Analyze (javascript-typescript)",
         "Lint workflows",
-        "Audit workflows"
-      ],
-      "failed": [],
-      "running": [
+        "Audit workflows",
         "status: r-universe/wickra-lib/wickraradar/deploy"
       ],
+      "failed": [],
+      "running": [],
       "skipped": [],
       "links": [
         "[404] <https://docs.wickra.org/Releases-and-Supply-Chain> (at 52:4) | Rejected status code: 404 Not Found"
@@ -2163,17 +2144,15 @@
     {
       "repo": "wickra-radar-site",
       "branch": "main",
-      "sha": "86f4e9cb",
-      "full_sha": "86f4e9cb91210b2ce2b2484f70b10ed4b14bf9db",
-      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#32)",
-      "committed_at": "2026-12-28T05:15:20Z",
+      "sha": "21cfa48d",
+      "full_sha": "21cfa48d55f59ac93c3a5627f47ffdd5c74b714d",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-28T08:01:23Z",
       "passed": [
-        "Audit workflows"
-      ],
-      "failed": [],
-      "running": [
         "Cloudflare Pages"
       ],
+      "failed": [],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -2185,6 +2164,7 @@
       "subject": "release: bump 0.3.3 -> 0.3.4 (#248)",
       "committed_at": "2026-12-27T20:41:20Z",
       "passed": [
+        "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
         "Attest build provenance",
@@ -2304,17 +2284,15 @@
     {
       "repo": "wickra-screener-site",
       "branch": "main",
-      "sha": "16a6448f",
-      "full_sha": "16a6448fb6cf6dabffe00936202f0688cd1c41cb",
-      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#32)",
-      "committed_at": "2026-12-28T05:15:26Z",
+      "sha": "0971d4be",
+      "full_sha": "0971d4be55b72c3393cc37a71fe2788beaef2ce7",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-28T06:29:56Z",
       "passed": [
-        "Audit workflows"
-      ],
-      "failed": [],
-      "running": [
         "Cloudflare Pages"
       ],
+      "failed": [],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -2326,6 +2304,7 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#180)",
       "committed_at": "2026-12-27T22:00:08Z",
       "passed": [
+        "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
         "Attest build provenance",
@@ -2446,17 +2425,15 @@
     {
       "repo": "wickra-shazam-site",
       "branch": "main",
-      "sha": "42b7e0a2",
-      "full_sha": "42b7e0a23204ae0efceb247d664d8b69e993578b",
-      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#31)",
-      "committed_at": "2026-12-28T05:15:26Z",
+      "sha": "9cfa19b7",
+      "full_sha": "9cfa19b705df1c18f0cb8c07835638676f36776e",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-28T06:20:05Z",
       "passed": [
-        "Audit workflows"
-      ],
-      "failed": [],
-      "running": [
         "Cloudflare Pages"
       ],
+      "failed": [],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -2468,6 +2445,7 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#124)",
       "committed_at": "2026-12-27T18:01:12Z",
       "passed": [
+        "Criterion benchmark",
         "Move the @vN major tag",
         "Publish the GitHub Release",
         "Attest build provenance",
@@ -2589,17 +2567,15 @@
     {
       "repo": "wickra-strategy-ci-site",
       "branch": "main",
-      "sha": "b3db5996",
-      "full_sha": "b3db59968a6ea92601114ff4108bf075569faa0a",
-      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#16)",
-      "committed_at": "2026-12-28T05:15:27Z",
+      "sha": "707891bd",
+      "full_sha": "707891bdcd82a721af29e8ff8713d1166e7e6b49",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-28T06:20:36Z",
       "passed": [
-        "Audit workflows"
-      ],
-      "failed": [],
-      "running": [
         "Cloudflare Pages"
       ],
+      "failed": [],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -2611,6 +2587,7 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#121)",
       "committed_at": "2026-12-27T13:56:20Z",
       "passed": [
+        "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
         "Attest build provenance",
@@ -2745,17 +2722,15 @@
     {
       "repo": "wickra-synth-site",
       "branch": "main",
-      "sha": "7965bb83",
-      "full_sha": "7965bb83be5115c8053f8ef0a1fddc2a73fca498",
-      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#19)",
-      "committed_at": "2026-12-28T05:15:33Z",
+      "sha": "86b18e93",
+      "full_sha": "86b18e93cbe7ece0194fe36dc9802dcae577b841",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-28T11:46:06Z",
       "passed": [
-        "Audit workflows"
-      ],
-      "failed": [],
-      "running": [
         "Cloudflare Pages"
       ],
+      "failed": [],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -2767,6 +2742,8 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#193)",
       "committed_at": "2026-12-27T20:28:58Z",
       "passed": [
+        "Per-binding throughput",
+        "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
         "Attest build provenance",
@@ -2891,28 +2868,15 @@
     {
       "repo": "wickra-terminal-site",
       "branch": "main",
-      "sha": "b0784fab",
-      "full_sha": "b0784fabf8a5bbd729de4f501a57a7e9f1ddbc99",
-      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#38)",
-      "committed_at": "2026-12-28T05:15:34Z",
+      "sha": "2fe1bbff",
+      "full_sha": "2fe1bbffcdf5e44b6ad0230d527db3f2c106818b",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-28T06:13:26Z",
       "passed": [
-        "Audit workflows"
-      ],
-      "failed": [
-        {
-          "name": "Counts match their source repositories",
-          "conclusion": "failure",
-          "url": "https://github.com/wickra-lib/wickra-terminal-site/actions/runs/52230133108/job/161515820554",
-          "errors": [
-            "Process completed with exit code 1.",
-            "Error: ENOENT: no such file or directory, open 'demo.md'",
-            "##[error]Process completed with exit code 1."
-          ]
-        }
-      ],
-      "running": [
         "Cloudflare Pages"
       ],
+      "failed": [],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -2924,6 +2888,7 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#130)",
       "committed_at": "2026-12-27T20:57:37Z",
       "passed": [
+        "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
         "Attest build provenance",
@@ -3045,17 +3010,15 @@
     {
       "repo": "wickra-timemachine-site",
       "branch": "main",
-      "sha": "de877349",
-      "full_sha": "de87734909efe73e418c12ec59d9d30f23183461",
-      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#18)",
-      "committed_at": "2026-12-28T05:15:35Z",
+      "sha": "2797af72",
+      "full_sha": "2797af72378353a41a2821b3e630518ac9dc8ffb",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-28T06:37:33Z",
       "passed": [
-        "Audit workflows"
-      ],
-      "failed": [],
-      "running": [
         "Cloudflare Pages"
       ],
+      "failed": [],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -3067,6 +3030,7 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#154)",
       "committed_at": "2026-12-27T17:59:38Z",
       "passed": [
+        "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
         "Attest build provenance",
@@ -3187,17 +3151,15 @@
     {
       "repo": "wickra-verify-site",
       "branch": "main",
-      "sha": "40e13ce9",
-      "full_sha": "40e13ce90205743d1863bd53a6b4f099ebba043c",
-      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#16)",
-      "committed_at": "2026-12-28T05:15:41Z",
+      "sha": "536e1bb5",
+      "full_sha": "536e1bb5010002da8a61eb5652bddc73a54467c1",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-28T09:53:36Z",
       "passed": [
-        "Audit workflows"
-      ],
-      "failed": [],
-      "running": [
         "Cloudflare Pages"
       ],
+      "failed": [],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -3209,6 +3171,7 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#216)",
       "committed_at": "2026-12-27T20:28:00Z",
       "passed": [
+        "Criterion benchmark",
         "Attest the jar's build provenance",
         "Publish the GitHub Release",
         "Attest build provenance",
@@ -3337,17 +3300,15 @@
     {
       "repo": "wickra-xray-site",
       "branch": "main",
-      "sha": "59e4d8c5",
-      "full_sha": "59e4d8c5b0d724ab04a1779087e1a735b415d66a",
-      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#34)",
-      "committed_at": "2026-12-28T05:15:41Z",
+      "sha": "7b8103ec",
+      "full_sha": "7b8103ec8c5ed7d2c26de423e0ab89834191f4ac",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-28T06:20:07Z",
       "passed": [
-        "Audit workflows"
-      ],
-      "failed": [],
-      "running": [
         "Cloudflare Pages"
       ],
+      "failed": [],
+      "running": [],
       "skipped": [],
       "links": []
     },
@@ -3440,7 +3401,8 @@
         "Analyze (rust)",
         "Lint workflows",
         "Analyze (python)",
-        "Audit workflows"
+        "Audit workflows",
+        "status: r-universe/wickra-lib/wickrazk/deploy"
       ],
       "failed": [
         {
@@ -3486,12 +3448,12 @@
     {
       "repo": "wickra-zk-site",
       "branch": "main",
-      "sha": "d61a5d0d",
-      "full_sha": "d61a5d0db3691539fbdfa28fe34185a4d8c734db",
-      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#17)",
-      "committed_at": "2026-12-28T05:15:43Z",
+      "sha": "e2e850b7",
+      "full_sha": "e2e850b7ddf405abf63192c85f3f08782033f10c",
+      "subject": "chore: refresh status badge snapshots",
+      "committed_at": "2026-12-28T11:43:31Z",
       "passed": [
-        "Audit workflows"
+        "Cloudflare Pages"
       ],
       "failed": [],
       "running": [],
@@ -3518,91 +3480,16 @@
     {
       "kind": "actions",
       "repo": ".github",
-      "id": 52230289313,
-      "attempt": 1,
-      "name": "Regenerate profile banner",
-      "title": "Org profile, status and version pages: say what is really there (#106)",
-      "event": "push",
-      "branch": "main",
-      "sha": "1098c84f",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:16:46Z",
-      "url": "https://github.com/wickra-lib/.github/actions/runs/52230289313",
-      "stranded": false
-    },
-    {
-      "kind": "actions",
-      "repo": ".github",
-      "id": 52230289356,
-      "attempt": 1,
-      "name": "Refresh inbox",
-      "title": "Org profile, status and version pages: say what is really there (#106)",
-      "event": "push",
-      "branch": "main",
-      "sha": "1098c84f",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:16:46Z",
-      "url": "https://github.com/wickra-lib/.github/actions/runs/52230289356",
-      "stranded": false
-    },
-    {
-      "kind": "actions",
-      "repo": ".github",
-      "id": 52230289337,
-      "attempt": 1,
-      "name": "Refresh social badges",
-      "title": "Org profile, status and version pages: say what is really there (#106)",
-      "event": "push",
-      "branch": "main",
-      "sha": "1098c84f",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:16:46Z",
-      "url": "https://github.com/wickra-lib/.github/actions/runs/52230289337",
-      "stranded": false
-    },
-    {
-      "kind": "actions",
-      "repo": ".github",
-      "id": 52230289320,
+      "id": 52290257730,
       "attempt": 1,
       "name": "Refresh main status",
-      "title": "Org profile, status and version pages: say what is really there (#106)",
-      "event": "push",
+      "title": "Refresh main status",
+      "event": "schedule",
       "branch": "main",
-      "sha": "1098c84f",
+      "sha": "46a054df",
       "status": "in_progress",
-      "started_at": "2026-12-28T05:16:46Z",
-      "url": "https://github.com/wickra-lib/.github/actions/runs/52230289320",
-      "stranded": false
-    },
-    {
-      "kind": "actions",
-      "repo": ".github",
-      "id": 52230289274,
-      "attempt": 1,
-      "name": "Refresh status badges",
-      "title": "Org profile, status and version pages: say what is really there (#106)",
-      "event": "push",
-      "branch": "main",
-      "sha": "1098c84f",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:16:46Z",
-      "url": "https://github.com/wickra-lib/.github/actions/runs/52230289274",
-      "stranded": false
-    },
-    {
-      "kind": "actions",
-      "repo": ".github",
-      "id": 52230290462,
-      "attempt": 1,
-      "name": "Refresh version snapshot",
-      "title": "Org profile, status and version pages: say what is really there (#106)",
-      "event": "push",
-      "branch": "main",
-      "sha": "1098c84f",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:16:47Z",
-      "url": "https://github.com/wickra-lib/.github/actions/runs/52230290462",
+      "started_at": "2026-12-28T11:59:18Z",
+      "url": "https://github.com/wickra-lib/.github/actions/runs/52290257730",
       "stranded": false
     },
     {
@@ -3636,19 +3523,6 @@
       "stranded": true
     },
     {
-      "kind": "check",
-      "repo": "wickra-backtest-live",
-      "id": 161516251799,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "b6b4dddd",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:16:39Z",
-      "url": "https://github.com/wickra-lib/wickra-backtest-live/runs/161516251799",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-backtest-live/474296d7-dd76-44b4-9988-eb2313a54774",
-      "superseded": false
-    },
-    {
       "kind": "actions",
       "repo": "wickra-backtest-site",
       "id": 37655508427,
@@ -3662,19 +3536,6 @@
       "started_at": "2026-10-07T16:53:39Z",
       "url": "https://github.com/wickra-lib/wickra-backtest-site/actions/runs/37655508427",
       "stranded": true
-    },
-    {
-      "kind": "check",
-      "repo": "wickra-backtest-site",
-      "id": 161515490089,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "1c27e8f1",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:14:51Z",
-      "url": "https://github.com/wickra-lib/wickra-backtest-site/runs/161515490089",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-backtest-site/0cd6780b-3201-45d1-866a-aa1321bbcbe1",
-      "superseded": false
     },
     {
       "kind": "actions",
@@ -3692,19 +3553,6 @@
       "stranded": true
     },
     {
-      "kind": "check",
-      "repo": "wickra-benchmark-site",
-      "id": 161515492361,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "e54ea45a",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:14:51Z",
-      "url": "https://github.com/wickra-lib/wickra-benchmark-site/runs/161515492361",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-benchmark-site/61dfe3af-e9bf-4ee6-988e-99f8dd3b4d94",
-      "superseded": false
-    },
-    {
       "kind": "actions",
       "repo": "wickra-compile-site",
       "id": 37655514883,
@@ -3720,19 +3568,6 @@
       "stranded": true
     },
     {
-      "kind": "check",
-      "repo": "wickra-compile-site",
-      "id": 161515491524,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "2f37be5a",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:14:51Z",
-      "url": "https://github.com/wickra-lib/wickra-compile-site/runs/161515491524",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-compile-site/33eb0847-6130-4e32-a6df-b5c286c881e4",
-      "superseded": false
-    },
-    {
       "kind": "actions",
       "repo": "wickra-copilot-site",
       "id": 37655527277,
@@ -3746,19 +3581,6 @@
       "started_at": "2026-10-07T16:56:26Z",
       "url": "https://github.com/wickra-lib/wickra-copilot-site/actions/runs/37655527277",
       "stranded": true
-    },
-    {
-      "kind": "check",
-      "repo": "wickra-copilot-site",
-      "id": 161515541181,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "50bf0bed",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:14:58Z",
-      "url": "https://github.com/wickra-lib/wickra-copilot-site/runs/161515541181",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-copilot-site/3b2ce860-3266-441c-9ea1-35d647bd96ac",
-      "superseded": false
     },
     {
       "kind": "actions",
@@ -3791,19 +3613,6 @@
       "stranded": true
     },
     {
-      "kind": "check",
-      "repo": "wickra-embed-site",
-      "id": 161515546237,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "137d5d5e",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:14:59Z",
-      "url": "https://github.com/wickra-lib/wickra-embed-site/runs/161515546237",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-embed-site/7e992dd8-f16f-4773-a46f-53017303577f",
-      "superseded": false
-    },
-    {
       "kind": "actions",
       "repo": "wickra-exchange-site",
       "id": 37655526322,
@@ -3817,19 +3626,6 @@
       "started_at": "2026-10-07T16:56:15Z",
       "url": "https://github.com/wickra-lib/wickra-exchange-site/actions/runs/37655526322",
       "stranded": true
-    },
-    {
-      "kind": "check",
-      "repo": "wickra-exchange-site",
-      "id": 161515594144,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "a6dc9244",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:15:06Z",
-      "url": "https://github.com/wickra-lib/wickra-exchange-site/runs/161515594144",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-exchange-site/d0814405-095a-47ad-9a38-06310c719878",
-      "superseded": false
     },
     {
       "kind": "actions",
@@ -3847,19 +3643,6 @@
       "stranded": true
     },
     {
-      "kind": "check",
-      "repo": "wickra-feature-store-site",
-      "id": 161515603230,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "434d6604",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:15:07Z",
-      "url": "https://github.com/wickra-lib/wickra-feature-store-site/runs/161515603230",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-feature-store-site/a3a63eda-2e5b-47a5-ac2a-5c857db27468",
-      "superseded": false
-    },
-    {
       "kind": "actions",
       "repo": "wickra-genome-site",
       "id": 37655508740,
@@ -3873,19 +3656,6 @@
       "started_at": "2026-10-07T16:53:41Z",
       "url": "https://github.com/wickra-lib/wickra-genome-site/actions/runs/37655508740",
       "stranded": true
-    },
-    {
-      "kind": "check",
-      "repo": "wickra-genome-site",
-      "id": 161515598552,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "9fd5e636",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:15:07Z",
-      "url": "https://github.com/wickra-lib/wickra-genome-site/runs/161515598552",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-genome-site/b63d4d7c-6aef-48cb-8603-47127037f612",
-      "superseded": false
     },
     {
       "kind": "actions",
@@ -3903,32 +3673,6 @@
       "stranded": true
     },
     {
-      "kind": "check",
-      "repo": "wickra-gym-site",
-      "id": 161515648616,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "dd0ebf53",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:15:13Z",
-      "url": "https://github.com/wickra-lib/wickra-gym-site/runs/161515648616",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-gym-site/b9191f81-e8f2-4588-9f02-34ec5a0ac65d",
-      "superseded": false
-    },
-    {
-      "kind": "check",
-      "repo": "wickra-impact-site",
-      "id": 161515663275,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "130665d0",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:15:15Z",
-      "url": "https://github.com/wickra-lib/wickra-impact-site/runs/161515663275",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-impact-site/4c2f61d6-c48f-403d-bde1-4525947c2b04",
-      "superseded": false
-    },
-    {
       "kind": "actions",
       "repo": "wickra-live",
       "id": 37655505869,
@@ -3944,19 +3688,6 @@
       "stranded": true
     },
     {
-      "kind": "check",
-      "repo": "wickra-live",
-      "id": 161516257097,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "f135197b",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:16:40Z",
-      "url": "https://github.com/wickra-lib/wickra-live/runs/161516257097",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-live/5a00355d-5396-4c55-a0a7-57a865d20267",
-      "superseded": false
-    },
-    {
       "kind": "actions",
       "repo": "wickra-pico-site",
       "id": 37655500994,
@@ -3970,19 +3701,6 @@
       "started_at": "2026-10-07T16:53:07Z",
       "url": "https://github.com/wickra-lib/wickra-pico-site/actions/runs/37655500994",
       "stranded": true
-    },
-    {
-      "kind": "check",
-      "repo": "wickra-pico-site",
-      "id": 161515656060,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "aacefba9",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:15:14Z",
-      "url": "https://github.com/wickra-lib/wickra-pico-site/runs/161515656060",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-pico-site/8c391579-b05d-4da2-9ff0-25a864d412bc",
-      "superseded": false
     },
     {
       "kind": "actions",
@@ -4001,107 +3719,6 @@
     },
     {
       "kind": "actions",
-      "repo": "wickra-playground",
-      "id": 52230262669,
-      "attempt": 1,
-      "name": "Build the Pyodide wheel",
-      "title": "SEO: real 404, head metadata, visible intro, robots and llms.txt",
-      "event": "pull_request",
-      "branch": "seo/indexing-fixes",
-      "sha": "b26ccfc6",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:16:34Z",
-      "url": "https://github.com/wickra-lib/wickra-playground/actions/runs/52230262669",
-      "stranded": false
-    },
-    {
-      "kind": "actions",
-      "repo": "wickra-playground",
-      "id": 52230262670,
-      "attempt": 1,
-      "name": "CodeQL",
-      "title": "SEO: real 404, head metadata, visible intro, robots and llms.txt",
-      "event": "pull_request",
-      "branch": "seo/indexing-fixes",
-      "sha": "b26ccfc6",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:16:34Z",
-      "url": "https://github.com/wickra-lib/wickra-playground/actions/runs/52230262670",
-      "stranded": false
-    },
-    {
-      "kind": "actions",
-      "repo": "wickra-playground",
-      "id": 52230276743,
-      "attempt": 1,
-      "name": "CodeQL",
-      "title": "SEO: real 404, head metadata, visible intro, robots and llms.txt (#48)",
-      "event": "push",
-      "branch": "main",
-      "sha": "49dbf4db",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:16:41Z",
-      "url": "https://github.com/wickra-lib/wickra-playground/actions/runs/52230276743",
-      "stranded": false
-    },
-    {
-      "kind": "actions",
-      "repo": "wickra-playground",
-      "id": 52230276887,
-      "attempt": 1,
-      "name": "OpenSSF Scorecard",
-      "title": "SEO: real 404, head metadata, visible intro, robots and llms.txt (#48)",
-      "event": "push",
-      "branch": "main",
-      "sha": "49dbf4db",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:16:41Z",
-      "url": "https://github.com/wickra-lib/wickra-playground/actions/runs/52230276887",
-      "stranded": false
-    },
-    {
-      "kind": "check",
-      "repo": "wickra-playground",
-      "id": 161516262462,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "49dbf4db",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:16:41Z",
-      "url": "https://github.com/wickra-lib/wickra-playground/runs/161516262462",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-playground/e8e229f6-d4c8-41e7-a986-9d268ad45550",
-      "superseded": false
-    },
-    {
-      "kind": "actions",
-      "repo": "wickra-playground",
-      "id": 52230364005,
-      "attempt": 1,
-      "name": "Configured Graph Update: pip in /.github/requirements #1828544620",
-      "title": "Configured Graph Update: pip in /.github/requirements #1828544620",
-      "event": "dynamic",
-      "branch": "main",
-      "sha": "49dbf4db",
-      "status": "queued",
-      "started_at": "2026-12-28T05:17:20Z",
-      "url": "https://github.com/wickra-lib/wickra-playground/actions/runs/52230364005",
-      "stranded": false
-    },
-    {
-      "kind": "check",
-      "repo": "wickra-playground-site",
-      "id": 161515705880,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "2b7f70ae",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:15:21Z",
-      "url": "https://github.com/wickra-lib/wickra-playground-site/runs/161515705880",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-playground-site/7c273d55-56f4-4ed6-9168-5e80539bd5c0",
-      "superseded": false
-    },
-    {
-      "kind": "actions",
       "repo": "wickra-proof-site",
       "id": 37655508055,
       "attempt": 1,
@@ -4114,19 +3731,6 @@
       "started_at": "2026-10-07T16:53:37Z",
       "url": "https://github.com/wickra-lib/wickra-proof-site/actions/runs/37655508055",
       "stranded": true
-    },
-    {
-      "kind": "check",
-      "repo": "wickra-proof-site",
-      "id": 161515716547,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "23fec9af",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:15:23Z",
-      "url": "https://github.com/wickra-lib/wickra-proof-site/runs/161515716547",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-proof-site/418d3ead-9ffd-4458-85c1-ffc8240c7c7c",
-      "superseded": false
     },
     {
       "kind": "actions",
@@ -4144,32 +3748,6 @@
       "stranded": true
     },
     {
-      "kind": "check",
-      "repo": "wickra-radar-site",
-      "id": 161515715903,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "86f4e9cb",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:15:23Z",
-      "url": "https://github.com/wickra-lib/wickra-radar-site/runs/161515715903",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-radar-site/d0c55d59-51ff-4560-bfcd-d3a38b475d86",
-      "superseded": false
-    },
-    {
-      "kind": "check",
-      "repo": "wickra-screener-site",
-      "id": 161515758083,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "16a6448f",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:15:29Z",
-      "url": "https://github.com/wickra-lib/wickra-screener-site/runs/161515758083",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-screener-site/23cc2e22-b16b-4a01-98d5-e56f7b473b9d",
-      "superseded": false
-    },
-    {
       "kind": "actions",
       "repo": "wickra-shazam-site",
       "id": 37655501023,
@@ -4185,32 +3763,6 @@
       "stranded": true
     },
     {
-      "kind": "check",
-      "repo": "wickra-shazam-site",
-      "id": 161515762423,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "42b7e0a2",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:15:29Z",
-      "url": "https://github.com/wickra-lib/wickra-shazam-site/runs/161515762423",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-shazam-site/8f961d00-c6ab-4c16-9830-b77a73c91ce8",
-      "superseded": false
-    },
-    {
-      "kind": "check",
-      "repo": "wickra-strategy-ci-site",
-      "id": 161515774060,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "b3db5996",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:15:31Z",
-      "url": "https://github.com/wickra-lib/wickra-strategy-ci-site/runs/161515774060",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-strategy-ci-site/e9f5608d-165d-409c-8556-9ca8c31a89ab",
-      "superseded": false
-    },
-    {
       "kind": "actions",
       "repo": "wickra-synth-site",
       "id": 37655507420,
@@ -4224,19 +3776,6 @@
       "started_at": "2026-10-07T16:53:34Z",
       "url": "https://github.com/wickra-lib/wickra-synth-site/actions/runs/37655507420",
       "stranded": true
-    },
-    {
-      "kind": "check",
-      "repo": "wickra-synth-site",
-      "id": 161515816162,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "7965bb83",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:15:37Z",
-      "url": "https://github.com/wickra-lib/wickra-synth-site/runs/161515816162",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-synth-site/3dfe00af-71a7-4ab7-919d-c12e07597bb1",
-      "superseded": false
     },
     {
       "kind": "actions",
@@ -4264,20 +3803,7 @@
       "started_at": "2026-12-28T05:15:37Z",
       "url": "https://github.com/wickra-lib/wickra-terminal-site/runs/161515815572",
       "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-terminal-site/d586f32c-bc64-43bf-958f-c2edb3da53a1",
-      "superseded": false
-    },
-    {
-      "kind": "check",
-      "repo": "wickra-terminal-site",
-      "id": 161516603862,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "386b1b1f",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:17:29Z",
-      "url": "https://github.com/wickra-lib/wickra-terminal-site/runs/161516603862",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-terminal-site/93184327-302a-4a31-a8a7-b1851dac4888",
-      "superseded": false
+      "superseded": true
     },
     {
       "kind": "actions",
@@ -4295,19 +3821,6 @@
       "stranded": true
     },
     {
-      "kind": "check",
-      "repo": "wickra-timemachine-site",
-      "id": 161515826062,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "de877349",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:15:38Z",
-      "url": "https://github.com/wickra-lib/wickra-timemachine-site/runs/161515826062",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-timemachine-site/66aff316-1242-494d-b2a4-10993827ea55",
-      "superseded": false
-    },
-    {
       "kind": "actions",
       "repo": "wickra-verify-site",
       "id": 37655505511,
@@ -4323,19 +3836,6 @@
       "stranded": true
     },
     {
-      "kind": "check",
-      "repo": "wickra-verify-site",
-      "id": 161515862525,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "40e13ce9",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:15:44Z",
-      "url": "https://github.com/wickra-lib/wickra-verify-site/runs/161515862525",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-verify-site/5e3e0af6-281f-4ae5-aa5c-78940d416b8e",
-      "superseded": false
-    },
-    {
       "kind": "actions",
       "repo": "wickra-xray-site",
       "id": 37655533341,
@@ -4349,19 +3849,6 @@
       "started_at": "2026-10-07T16:57:05Z",
       "url": "https://github.com/wickra-lib/wickra-xray-site/actions/runs/37655533341",
       "stranded": true
-    },
-    {
-      "kind": "check",
-      "repo": "wickra-xray-site",
-      "id": 161515872757,
-      "app": "cloudflare-workers-and-pages",
-      "name": "Cloudflare Pages",
-      "sha": "59e4d8c5",
-      "status": "in_progress",
-      "started_at": "2026-12-28T05:15:45Z",
-      "url": "https://github.com/wickra-lib/wickra-xray-site/runs/161515872757",
-      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-xray-site/84acd881-1d03-41b3-8e96-5ad479a686bf",
-      "superseded": false
     },
     {
       "kind": "actions",
@@ -4420,6 +3907,7 @@
         "wickra-strategy-ci-site",
         "wickra-synth-site",
         "wickra-terminal",
+        "wickra-terminal-site",
         "wickra-timemachine",
         "wickra-timemachine-site",
         "wickra-verify",
@@ -4869,6 +4357,15 @@
           "message": "lychee did not pass; the job summary lists every finding",
           "job": "External links (non-blocking)",
           "url": "https://github.com/wickra-lib/wickra-terminal/actions/runs/52163651461/job/161302158865",
+          "path": null
+        },
+        {
+          "repo": "wickra-terminal-site",
+          "source": "pr#41",
+          "ref": "386b1b1f",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-terminal-site/actions/runs/52230390893/job/161516632347",
           "path": null
         },
         {
@@ -6306,6 +5803,32 @@
       ]
     },
     {
+      "message": "[404] <https://terminal.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+      "repos": [
+        "wickra-terminal-site"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-terminal-site",
+          "source": "pr#41",
+          "ref": "386b1b1f",
+          "message": "[404] <https://terminal.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-terminal-site/actions/runs/52230390893/job/161516632347",
+          "path": null
+        },
+        {
+          "repo": "wickra-terminal-site",
+          "source": "pr#41",
+          "ref": "386b1b1f",
+          "message": "[404] <https://terminal.wickra.org/og-card.jpg> (at 69:48) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-terminal-site/actions/runs/52230390893/job/161516632347",
+          "path": null
+        }
+      ]
+    },
+    {
       "message": "[404] <https://timemachine.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
       "repos": [
         "wickra-timemachine-site"
@@ -6457,6 +5980,23 @@
           "message": "Back off 14.293 seconds before retry.",
           "job": "Instruction counts",
           "url": "https://github.com/wickra-lib/wickra-embed/actions/runs/52078302038/job/161028791810",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "Error retrieving diff main...wickra-lib:seo/indexing-fixes: Not Found - https://docs.github.com/rest/commits/commits#compare-two-commits",
+      "repos": [
+        "wickra-playground"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-playground",
+          "source": "pr#48",
+          "ref": "b26ccfc6",
+          "message": "Error retrieving diff main...wickra-lib:seo/indexing-fixes: Not Found - https://docs.github.com/rest/commits/commits#compare-two-commits",
+          "job": "Analyze (javascript-typescript)",
+          "url": "https://github.com/wickra-lib/wickra-playground/actions/runs/52230262670/job/161516221482",
           "path": null
         }
       ]
