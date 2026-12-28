@@ -1,19 +1,16 @@
 {
-  "scanned_at": "2026-12-28T03:01:05Z",
+  "scanned_at": "2026-12-28T05:17:45Z",
   "org": "wickra-lib",
   "token": "GITHUB_TOKEN",
   "skipped": [],
   "logs_readable": true,
   "summary": {
     "repositories": 77,
-    "green": 67,
-    "running": 3,
+    "green": 46,
+    "running": 27,
     "red": [
-      "webpage",
       "wickra-backtest",
-      "wickra-gym-site",
-      "wickra-impact-site",
-      "wickra-shazam-site",
+      "wickra-terminal-site",
       "wickra-xray",
       "wickra-zk"
     ]
@@ -22,14 +19,20 @@
     {
       "repo": ".github",
       "branch": "main",
-      "sha": "a23bb133",
-      "full_sha": "a23bb133dff4b4978f292e20f1a0b4fc4fcee10d",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-28T01:15:36Z",
+      "sha": "1098c84f",
+      "full_sha": "1098c84f1313265aa16851e8752c1420f27d7180",
+      "subject": "Org profile, status and version pages: say what is really there (#106)",
+      "committed_at": "2026-12-28T05:16:43Z",
       "passed": [],
       "failed": [],
       "running": [
-        "refresh"
+        "refresh",
+        "refresh",
+        "refresh",
+        "refresh",
+        "refresh",
+        "banner",
+        "Audit workflows"
       ],
       "skipped": [],
       "links": []
@@ -37,27 +40,16 @@
     {
       "repo": "webpage",
       "branch": "main",
-      "sha": "e9620edc",
-      "full_sha": "e9620edcaa6daccd09140579d7c7c94bd4f37b50",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-27T14:36:25Z",
+      "sha": "c93ba2c2",
+      "full_sha": "c93ba2c2f86d474111736c082a609d6cf894ca16",
+      "subject": "SEO: per-page metadata, API page titles, /api redirect, home FAQ (#95)",
+      "committed_at": "2026-12-28T05:12:45Z",
       "passed": [
-        "refresh",
-        "refresh",
-        "Pull the counts and the released version",
-        "Cloudflare Pages"
+        "Cloudflare Pages",
+        "Dependabot",
+        "Audit workflows"
       ],
-      "failed": [
-        {
-          "name": "Pull the counts and the released version",
-          "conclusion": "failure",
-          "url": "https://github.com/wickra-lib/webpage/actions/runs/52186777454/job/161376877788",
-          "errors": [
-            "Process completed with exit code 2.",
-            "##[error]Process completed with exit code 2."
-          ]
-        }
-      ],
+      "failed": [],
       "running": [],
       "skipped": [],
       "links": []
@@ -327,33 +319,35 @@
     {
       "repo": "wickra-backtest-live",
       "branch": "main",
-      "sha": "66ccb356",
-      "full_sha": "66ccb356c34752c792da4060823f9d67deb0373c",
-      "subject": "chore: follow the released engine versions",
-      "committed_at": "2026-12-27T19:06:41Z",
+      "sha": "b6b4dddd",
+      "full_sha": "b6b4dddd5911c6f5bad644ae75d4ba7dc3d0951c",
+      "subject": "SEO: real 404, head metadata, visible intro, robots and llms.txt (#28)",
+      "committed_at": "2026-12-28T05:16:36Z",
       "passed": [
-        "Pull the released engine versions",
-        "Cloudflare Pages",
-        "Dependabot"
+        "Build",
+        "External links (non-blocking)"
       ],
       "failed": [],
-      "running": [],
+      "running": [
+        "Cloudflare Pages"
+      ],
       "skipped": [],
       "links": []
     },
     {
       "repo": "wickra-backtest-site",
       "branch": "main",
-      "sha": "a70c1193",
-      "full_sha": "a70c11936b0872d939add1b60c042d3da29feeb5",
-      "subject": "chore: sync the released version to 0.2.4 and the indicator counts",
-      "committed_at": "2026-12-27T23:14:47Z",
+      "sha": "1c27e8f1",
+      "full_sha": "1c27e8f178f8aff2a47c1adda3e7f41f66f727b6",
+      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#34)",
+      "committed_at": "2026-12-28T05:14:48Z",
       "passed": [
-        "refresh",
-        "Cloudflare Pages"
+        "Audit workflows"
       ],
       "failed": [],
-      "running": [],
+      "running": [
+        "Cloudflare Pages"
+      ],
       "skipped": [],
       "links": []
     },
@@ -484,15 +478,17 @@
     {
       "repo": "wickra-benchmark-site",
       "branch": "main",
-      "sha": "10b85a65",
-      "full_sha": "10b85a65d5389bf2a10c6b1bb83301eb7366b76e",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-27T23:56:40Z",
+      "sha": "e54ea45a",
+      "full_sha": "e54ea45ad902f788e328e493a9fc4109664aa881",
+      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#16)",
+      "committed_at": "2026-12-28T05:14:48Z",
       "passed": [
-        "Cloudflare Pages"
+        "Audit workflows"
       ],
       "failed": [],
-      "running": [],
+      "running": [
+        "Cloudflare Pages"
+      ],
       "skipped": [],
       "links": []
     },
@@ -625,15 +621,17 @@
     {
       "repo": "wickra-compile-site",
       "branch": "main",
-      "sha": "bf50ef8f",
-      "full_sha": "bf50ef8f0db694703ee9b709d5543f1b7a11ca71",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-28T02:54:04Z",
+      "sha": "2f37be5a",
+      "full_sha": "2f37be5ac0c0ba6c0315ce2af2b5c13c07be1e6f",
+      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#19)",
+      "committed_at": "2026-12-28T05:14:48Z",
       "passed": [
-        "Cloudflare Pages"
+        "Audit workflows"
       ],
       "failed": [],
-      "running": [],
+      "running": [
+        "Cloudflare Pages"
+      ],
       "skipped": [],
       "links": []
     },
@@ -765,15 +763,17 @@
     {
       "repo": "wickra-copilot-site",
       "branch": "main",
-      "sha": "846ebedb",
-      "full_sha": "846ebedb0269ce493c70414708495e64ad335577",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-28T02:54:28Z",
+      "sha": "50bf0bed",
+      "full_sha": "50bf0bed302f79961300f379153b52cf88eca44a",
+      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#30)",
+      "committed_at": "2026-12-28T05:14:55Z",
       "passed": [
-        "Cloudflare Pages"
+        "Audit workflows"
       ],
       "failed": [],
-      "running": [],
+      "running": [
+        "Cloudflare Pages"
+      ],
       "skipped": [],
       "links": []
     },
@@ -880,7 +880,8 @@
         "Lint workflows",
         "Instruction counts",
         "metadata audit",
-        "Scorecard analysis"
+        "Scorecard analysis",
+        "status: r-universe/wickra-lib/wickradarwin/deploy"
       ],
       "failed": [],
       "running": [],
@@ -905,12 +906,12 @@
     {
       "repo": "wickra-darwin-site",
       "branch": "main",
-      "sha": "3f59b07d",
-      "full_sha": "3f59b07d4bcd278a17b169fc7a1d1f7dc5fda018",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-28T01:11:33Z",
+      "sha": "547be5e4",
+      "full_sha": "547be5e47a184749249f2de9ce68c3aec4ff7787",
+      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#18)",
+      "committed_at": "2026-12-28T05:14:55Z",
       "passed": [
-        "Cloudflare Pages"
+        "Audit workflows"
       ],
       "failed": [],
       "running": [],
@@ -920,16 +921,19 @@
     {
       "repo": "wickra-docs",
       "branch": "main",
-      "sha": "3621e395",
-      "full_sha": "3621e395feeb22c468dd6b23d20c1d1e533ba661",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-27T15:26:33Z",
+      "sha": "70289399",
+      "full_sha": "702893998dc60c232e59a49bffb59fdbbb84698a",
+      "subject": "SEO: indicator titles, per-page metadata, lean sidebar (#131)",
+      "committed_at": "2026-12-28T05:12:39Z",
       "passed": [
-        "refresh",
-        "Pull the counts and the released version",
-        "refresh",
-        "Pull the counts and the released version",
-        "Cloudflare Pages"
+        "Cloudflare Pages",
+        "Dependabot",
+        "Python/Node doc snippets reference real names",
+        "Doc counts in sync",
+        "Audit workflows",
+        "Markdown lint",
+        "Build site",
+        "Rust doc snippets compile"
       ],
       "failed": [],
       "running": [],
@@ -999,19 +1003,17 @@
     {
       "repo": "wickra-embed-site",
       "branch": "main",
-      "sha": "165ea581",
-      "full_sha": "165ea581e6c0c8922c9cc104fd44167eaff2485a",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-27T14:37:23Z",
+      "sha": "137d5d5e",
+      "full_sha": "137d5d5ea9cd359be684ab5feaa296131cc08fd1",
+      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#19)",
+      "committed_at": "2026-12-28T05:14:56Z",
       "passed": [
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "Cloudflare Pages"
+        "Audit workflows"
       ],
       "failed": [],
-      "running": [],
+      "running": [
+        "Cloudflare Pages"
+      ],
       "skipped": [],
       "links": []
     },
@@ -1147,15 +1149,17 @@
     {
       "repo": "wickra-exchange-site",
       "branch": "main",
-      "sha": "19e5a584",
-      "full_sha": "19e5a5848bd8986b6102942181cef2b68ea06b2a",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-27T23:48:22Z",
+      "sha": "a6dc9244",
+      "full_sha": "a6dc9244ec8862c99e78b53cb908c75feaec6bb8",
+      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#32)",
+      "committed_at": "2026-12-28T05:15:03Z",
       "passed": [
-        "Cloudflare Pages"
+        "Audit workflows"
       ],
       "failed": [],
-      "running": [],
+      "running": [
+        "Cloudflare Pages"
+      ],
       "skipped": [],
       "links": []
     },
@@ -1288,15 +1292,17 @@
     {
       "repo": "wickra-feature-store-site",
       "branch": "main",
-      "sha": "ea7be264",
-      "full_sha": "ea7be264277d2e1131e4a9ab12c5714ceaed3bd7",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-28T01:09:02Z",
+      "sha": "434d6604",
+      "full_sha": "434d6604fbf0b28f958dd49d55a76033b6fe6dae",
+      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#18)",
+      "committed_at": "2026-12-28T05:15:04Z",
       "passed": [
-        "Cloudflare Pages"
+        "Audit workflows"
       ],
       "failed": [],
-      "running": [],
+      "running": [
+        "Cloudflare Pages"
+      ],
       "skipped": [],
       "links": []
     },
@@ -1403,7 +1409,8 @@
         "Instruction counts",
         "Analyze (csharp)",
         "metadata audit",
-        "Lint workflows"
+        "Lint workflows",
+        "status: r-universe/wickra-lib/wickragenome/deploy"
       ],
       "failed": [],
       "running": [],
@@ -1428,15 +1435,17 @@
     {
       "repo": "wickra-genome-site",
       "branch": "main",
-      "sha": "3d4ef76f",
-      "full_sha": "3d4ef76f733e005e5c7271246bb1e11edf900fe9",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-28T02:54:13Z",
+      "sha": "9fd5e636",
+      "full_sha": "9fd5e63614ed22f091d3ffc6722e44e1b5cfb86b",
+      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#18)",
+      "committed_at": "2026-12-28T05:15:04Z",
       "passed": [
-        "Cloudflare Pages"
+        "Audit workflows"
       ],
       "failed": [],
-      "running": [],
+      "running": [
+        "Cloudflare Pages"
+      ],
       "skipped": [],
       "links": []
     },
@@ -1584,155 +1593,19 @@
     {
       "repo": "wickra-gym-site",
       "branch": "main",
-      "sha": "b7ec1d1b",
-      "full_sha": "b7ec1d1bd375775a9f87388a3227561ce0dd5639",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-09T05:46:03Z",
+      "sha": "dd0ebf53",
+      "full_sha": "dd0ebf537b4f451c3ad0b52cd65d9d00b5de4655",
+      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#16)",
+      "committed_at": "2026-12-28T05:15:10Z",
       "passed": [
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "External links (lychee)",
-        "Audit workflows",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "External links (lychee)",
-        "Audit workflows",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
+        "Audit workflows"
+      ],
+      "failed": [],
+      "running": [
         "Cloudflare Pages"
       ],
-      "failed": [
-        {
-          "name": "Dependabot",
-          "conclusion": "failure",
-          "url": "https://github.com/wickra-lib/wickra-gym-site/actions/runs/51078754091/job/157718035586",
-          "errors": [
-            "Dependabot encountered an error performing the update Error: The updater encountered one or more errors. For more information see: https://github.com/wickra-lib/wickra-gym-site/network/updates/1812879484 (write access to the repository is required to view the log)",
-            "Failure running container e436195f5bc293a946a143c59eea82fe6c44be38c32787420ef2eef01671e34a: Error: Command failed with exit code 1: /bin/sh -c $DEPENDABOT_HOME/dependabot-updater/bin/run update_files",
-            "##[error]Dependabot encountered an error performing the update",
-            "Error: The updater encountered one or more errors."
-          ]
-        }
-      ],
-      "running": [],
       "skipped": [],
-      "links": [
-        "[403] <https://wickra-lib.r-universe.dev/> (at 39:3) | Rejected status code: 403 Forbidden",
-        "[403] <https://wickra-lib.r-universe.dev/> (at 121:40) | Rejected status code: 403 Forbidden"
-      ]
+      "links": []
     },
     {
       "repo": "wickra-impact",
@@ -1742,7 +1615,17 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#137)",
       "committed_at": "2026-12-27T21:48:33Z",
       "passed": [
+        "Attest the jar's build provenance",
+        "Publish the GitHub Release",
+        "Attest build provenance",
+        "Attach assets to the draft GitHub Release",
+        "Publish wickra-impact-wasm to npm",
+        "Publish to PyPI",
+        "Publish to crates.io",
         "Mirror the Go module to wickra-impact-go",
+        "Publish to Maven Central",
+        "Publish to NuGet",
+        "Publish to npm",
         "Nothing publishes before this",
         "C ABI library (x86_64-unknown-linux-gnu)",
         "Build wheels (x86_64/musllinux_1_2 on ubuntu-latest)",
@@ -1831,12 +1714,7 @@
       ],
       "failed": [],
       "running": [
-        "Publish wickra-impact-wasm to npm",
-        "Publish to PyPI",
-        "Publish to crates.io",
-        "Publish to Maven Central",
-        "Publish to NuGet",
-        "Publish to npm"
+        "status: r-universe/wickra-lib/wickraimpact/deploy"
       ],
       "skipped": [],
       "links": [
@@ -1859,32 +1737,17 @@
     {
       "repo": "wickra-impact-site",
       "branch": "main",
-      "sha": "9dd90af1",
-      "full_sha": "9dd90af1cb162b78c13269d0ee41aa06ba5cac36",
-      "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
-      "committed_at": "2026-12-27T13:55:15Z",
+      "sha": "130665d0",
+      "full_sha": "130665d011ba18a66df91346955551e34d927b7d",
+      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#18)",
+      "committed_at": "2026-12-28T05:15:12Z",
       "passed": [
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
+        "Audit workflows"
+      ],
+      "failed": [],
+      "running": [
         "Cloudflare Pages"
       ],
-      "failed": [
-        {
-          "name": "Dependabot",
-          "conclusion": "failure",
-          "url": "https://github.com/wickra-lib/wickra-impact-site/actions/runs/52118822023/job/161158682307",
-          "errors": [
-            "Dependabot encountered an error performing the update Error: The updater encountered one or more errors. For more information see: https://github.com/wickra-lib/wickra-impact-site/network/updates/1826865754 (write access to the repository is required to view the log)",
-            "Failure running container 5731bc2ea595da687def09d8fefd2f8faec1db5afab17624b49f0d49724500c1: Error: Command failed with exit code 1: /bin/sh -c $DEPENDABOT_HOME/dependabot-updater/bin/run update_files",
-            "##[error]Dependabot encountered an error performing the update",
-            "Error: The updater encountered one or more errors."
-          ]
-        }
-      ],
-      "running": [],
       "skipped": [],
       "links": []
     },
@@ -1906,21 +1769,18 @@
     {
       "repo": "wickra-live",
       "branch": "main",
-      "sha": "214ca00e",
-      "full_sha": "214ca00e50eebae322c4da57da5783a2264fa66a",
-      "subject": "chore: follow the released engine versions and the indicator count",
-      "committed_at": "2026-12-27T13:56:43Z",
+      "sha": "f135197b",
+      "full_sha": "f135197bdf68a9fd6702eacd6cc8264e1048ade5",
+      "subject": "SEO: real 404, head metadata, visible intro, robots and llms.txt (#33)",
+      "committed_at": "2026-12-28T05:16:37Z",
       "passed": [
-        "refresh",
-        "Pull the released engine versions and the indicator count",
-        "refresh",
-        "Pull the released engine versions and the indicator count",
-        "refresh",
-        "Cloudflare Pages",
-        "Dependabot"
+        "External links (non-blocking)",
+        "Type-check & build"
       ],
       "failed": [],
-      "running": [],
+      "running": [
+        "Cloudflare Pages"
+      ],
       "skipped": [],
       "links": []
     },
@@ -1976,96 +1836,57 @@
     {
       "repo": "wickra-pico-site",
       "branch": "main",
-      "sha": "ce081170",
-      "full_sha": "ce081170d601d9a8461d982978e281e1f2745a88",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-27T16:06:31Z",
+      "sha": "aacefba9",
+      "full_sha": "aacefba9372f081d634001b233b8b016be49b57b",
+      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#19)",
+      "committed_at": "2026-12-28T05:15:11Z",
       "passed": [
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "Cloudflare Pages"
+        "Audit workflows"
       ],
       "failed": [],
-      "running": [],
+      "running": [
+        "Cloudflare Pages"
+      ],
       "skipped": [],
       "links": []
     },
     {
       "repo": "wickra-playground",
       "branch": "main",
-      "sha": "4e877210",
-      "full_sha": "4e87721003698b31caa88190934e711c934ffaae",
-      "subject": "chore: build the Pyodide wheel of wickra-backtest 0.2.4",
-      "committed_at": "2026-12-27T19:13:43Z",
+      "sha": "49dbf4db",
+      "full_sha": "49dbf4dbbc54317096299ba42b1c73c8d6451e49",
+      "subject": "SEO: real 404, head metadata, visible intro, robots and llms.txt (#48)",
+      "committed_at": "2026-12-28T05:16:37Z",
       "passed": [
-        "Build and prove the wheel",
-        "Pull the released engine versions",
-        "Cloudflare Pages"
+        "Lint",
+        "Build & type-check (node 24)",
+        "Test (vitest)",
+        "Audit workflows"
       ],
       "failed": [],
-      "running": [],
+      "running": [
+        "Build & type-check (node 22)",
+        "Scorecard analysis",
+        "Analyze (javascript-typescript)",
+        "Cloudflare Pages"
+      ],
       "skipped": [],
       "links": []
     },
     {
       "repo": "wickra-playground-site",
       "branch": "main",
-      "sha": "6fd52dad",
-      "full_sha": "6fd52dad004b42652bfdad99932808637d88ae98",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-22T16:54:00Z",
+      "sha": "2b7f70ae",
+      "full_sha": "2b7f70aec16037ba99bcbff80ffb9096877fb75d",
+      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#16)",
+      "committed_at": "2026-12-28T05:15:18Z",
       "passed": [
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "refresh",
-        "Pull the indicator counts",
-        "Cloudflare Pages"
+        "Audit workflows"
       ],
       "failed": [],
-      "running": [],
+      "running": [
+        "Cloudflare Pages"
+      ],
       "skipped": [],
       "links": []
     },
@@ -2199,15 +2020,17 @@
     {
       "repo": "wickra-proof-site",
       "branch": "main",
-      "sha": "fd4a02d8",
-      "full_sha": "fd4a02d8c9dd73facdb4473c5f54dd0590d4c1b7",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-27T23:51:48Z",
+      "sha": "23fec9af",
+      "full_sha": "23fec9af2964b34e7edce829d79d56f140d8dfc1",
+      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#16)",
+      "committed_at": "2026-12-28T05:15:19Z",
       "passed": [
-        "Cloudflare Pages"
+        "Audit workflows"
       ],
       "failed": [],
-      "running": [],
+      "running": [
+        "Cloudflare Pages"
+      ],
       "skipped": [],
       "links": []
     },
@@ -2316,7 +2139,9 @@
         "Audit workflows"
       ],
       "failed": [],
-      "running": [],
+      "running": [
+        "status: r-universe/wickra-lib/wickraradar/deploy"
+      ],
       "skipped": [],
       "links": [
         "[404] <https://docs.wickra.org/Releases-and-Supply-Chain> (at 52:4) | Rejected status code: 404 Not Found"
@@ -2338,15 +2163,17 @@
     {
       "repo": "wickra-radar-site",
       "branch": "main",
-      "sha": "76195226",
-      "full_sha": "76195226b86c47aec5cc02e0a0ab004db13b1ad5",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-28T01:00:21Z",
+      "sha": "86f4e9cb",
+      "full_sha": "86f4e9cb91210b2ce2b2484f70b10ed4b14bf9db",
+      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#32)",
+      "committed_at": "2026-12-28T05:15:20Z",
       "passed": [
-        "Cloudflare Pages"
+        "Audit workflows"
       ],
       "failed": [],
-      "running": [],
+      "running": [
+        "Cloudflare Pages"
+      ],
       "skipped": [],
       "links": []
     },
@@ -2453,7 +2280,8 @@
         "metadata audit",
         "Scorecard analysis",
         "Audit workflows",
-        "Analyze (python)"
+        "Analyze (python)",
+        "status: r-universe/wickra-lib/wickrascreener/deploy"
       ],
       "failed": [],
       "running": [],
@@ -2476,15 +2304,17 @@
     {
       "repo": "wickra-screener-site",
       "branch": "main",
-      "sha": "f72223f2",
-      "full_sha": "f72223f2d355f9c1081cd523dd1ceff60f4cadcc",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-27T23:51:45Z",
+      "sha": "16a6448f",
+      "full_sha": "16a6448fb6cf6dabffe00936202f0688cd1c41cb",
+      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#32)",
+      "committed_at": "2026-12-28T05:15:26Z",
       "passed": [
-        "Cloudflare Pages"
+        "Audit workflows"
       ],
       "failed": [],
-      "running": [],
+      "running": [
+        "Cloudflare Pages"
+      ],
       "skipped": [],
       "links": []
     },
@@ -2616,32 +2446,17 @@
     {
       "repo": "wickra-shazam-site",
       "branch": "main",
-      "sha": "370cee36",
-      "full_sha": "370cee36060b4599f9de7c831b45c92c888b2a88",
-      "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
-      "committed_at": "2026-12-27T13:56:13Z",
+      "sha": "42b7e0a2",
+      "full_sha": "42b7e0a23204ae0efceb247d664d8b69e993578b",
+      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#31)",
+      "committed_at": "2026-12-28T05:15:26Z",
       "passed": [
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
+        "Audit workflows"
+      ],
+      "failed": [],
+      "running": [
         "Cloudflare Pages"
       ],
-      "failed": [
-        {
-          "name": "Dependabot",
-          "conclusion": "failure",
-          "url": "https://github.com/wickra-lib/wickra-shazam-site/actions/runs/52118935570/job/161159044747",
-          "errors": [
-            "Dependabot encountered an error performing the update Error: The updater encountered one or more errors. For more information see: https://github.com/wickra-lib/wickra-shazam-site/network/updates/1826866222 (write access to the repository is required to view the log)",
-            "Failure running container 909e1e7e8c3184792ba70713c90c88657b6b1884a736321176f5a81c1858d573: Error: Command failed with exit code 1: /bin/sh -c $DEPENDABOT_HOME/dependabot-updater/bin/run update_files",
-            "##[error]Dependabot encountered an error performing the update",
-            "Error: The updater encountered one or more errors."
-          ]
-        }
-      ],
-      "running": [],
       "skipped": [],
       "links": []
     },
@@ -2774,15 +2589,17 @@
     {
       "repo": "wickra-strategy-ci-site",
       "branch": "main",
-      "sha": "a0b3776d",
-      "full_sha": "a0b3776dd49b933bc0f85da21ef0fc92b3a6ae9d",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-27T23:49:03Z",
+      "sha": "b3db5996",
+      "full_sha": "b3db59968a6ea92601114ff4108bf075569faa0a",
+      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#16)",
+      "committed_at": "2026-12-28T05:15:27Z",
       "passed": [
-        "Cloudflare Pages"
+        "Audit workflows"
       ],
       "failed": [],
-      "running": [],
+      "running": [
+        "Cloudflare Pages"
+      ],
       "skipped": [],
       "links": []
     },
@@ -2928,15 +2745,17 @@
     {
       "repo": "wickra-synth-site",
       "branch": "main",
-      "sha": "a68d7c30",
-      "full_sha": "a68d7c3005296a7c1fa9f2b895b0e0b37a4c4d5f",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-28T02:54:38Z",
+      "sha": "7965bb83",
+      "full_sha": "7965bb83be5115c8053f8ef0a1fddc2a73fca498",
+      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#19)",
+      "committed_at": "2026-12-28T05:15:33Z",
       "passed": [
-        "Cloudflare Pages"
+        "Audit workflows"
       ],
       "failed": [],
-      "running": [],
+      "running": [
+        "Cloudflare Pages"
+      ],
       "skipped": [],
       "links": []
     },
@@ -3046,12 +2865,11 @@
         "Audit workflows",
         "Lint workflows",
         "Analyze (c-cpp)",
-        "metadata audit"
-      ],
-      "failed": [],
-      "running": [
+        "metadata audit",
         "status: r-universe/wickra-lib/wickraterminal/deploy"
       ],
+      "failed": [],
+      "running": [],
       "skipped": [],
       "links": [
         "[404] <https://docs.wickra.org/Releases-and-Supply-Chain> (at 137:1) | Rejected status code: 404 Not Found"
@@ -3073,15 +2891,28 @@
     {
       "repo": "wickra-terminal-site",
       "branch": "main",
-      "sha": "9aa36124",
-      "full_sha": "9aa361242a60be022e0554a28ac87f3036a65f95",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-27T23:47:12Z",
+      "sha": "b0784fab",
+      "full_sha": "b0784fabf8a5bbd729de4f501a57a7e9f1ddbc99",
+      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#38)",
+      "committed_at": "2026-12-28T05:15:34Z",
       "passed": [
+        "Audit workflows"
+      ],
+      "failed": [
+        {
+          "name": "Counts match their source repositories",
+          "conclusion": "failure",
+          "url": "https://github.com/wickra-lib/wickra-terminal-site/actions/runs/52230133108/job/161515820554",
+          "errors": [
+            "Process completed with exit code 1.",
+            "Error: ENOENT: no such file or directory, open 'demo.md'",
+            "##[error]Process completed with exit code 1."
+          ]
+        }
+      ],
+      "running": [
         "Cloudflare Pages"
       ],
-      "failed": [],
-      "running": [],
       "skipped": [],
       "links": []
     },
@@ -3188,7 +3019,8 @@
         "Analyze (javascript-typescript)",
         "Instruction counts",
         "Lint workflows",
-        "Audit workflows"
+        "Audit workflows",
+        "status: r-universe/wickra-lib/wickratimemachine/deploy"
       ],
       "failed": [],
       "running": [],
@@ -3213,21 +3045,17 @@
     {
       "repo": "wickra-timemachine-site",
       "branch": "main",
-      "sha": "6c453c90",
-      "full_sha": "6c453c90be480a9f1f558ed5f420f8cda2458d1e",
-      "subject": "chore: sync the released version to 0.2.3 and the indicator counts",
-      "committed_at": "2026-12-27T13:57:57Z",
+      "sha": "de877349",
+      "full_sha": "de87734909efe73e418c12ec59d9d30f23183461",
+      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#18)",
+      "committed_at": "2026-12-28T05:15:35Z",
       "passed": [
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Cloudflare Pages",
-        "Dependabot"
+        "Audit workflows"
       ],
       "failed": [],
-      "running": [],
+      "running": [
+        "Cloudflare Pages"
+      ],
       "skipped": [],
       "links": []
     },
@@ -3359,15 +3187,17 @@
     {
       "repo": "wickra-verify-site",
       "branch": "main",
-      "sha": "0dcd04cc",
-      "full_sha": "0dcd04cc770b95db74f894dda3674854ac2ba328",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-28T02:12:16Z",
+      "sha": "40e13ce9",
+      "full_sha": "40e13ce90205743d1863bd53a6b4f099ebba043c",
+      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#16)",
+      "committed_at": "2026-12-28T05:15:41Z",
       "passed": [
-        "Cloudflare Pages"
+        "Audit workflows"
       ],
       "failed": [],
-      "running": [],
+      "running": [
+        "Cloudflare Pages"
+      ],
       "skipped": [],
       "links": []
     },
@@ -3507,15 +3337,17 @@
     {
       "repo": "wickra-xray-site",
       "branch": "main",
-      "sha": "9dd29a47",
-      "full_sha": "9dd29a474eff9b9debb10863a49bd9500255dde4",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-27T23:49:16Z",
+      "sha": "59e4d8c5",
+      "full_sha": "59e4d8c5b0d724ab04a1779087e1a735b415d66a",
+      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#34)",
+      "committed_at": "2026-12-28T05:15:41Z",
       "passed": [
-        "Cloudflare Pages"
+        "Audit workflows"
       ],
       "failed": [],
-      "running": [],
+      "running": [
+        "Cloudflare Pages"
+      ],
       "skipped": [],
       "links": []
     },
@@ -3527,39 +3359,85 @@
       "subject": "release: bump 0.2.3 -> 0.2.4 (#125)",
       "committed_at": "2026-12-28T02:49:38Z",
       "passed": [
+        "Publish the GitHub Release",
+        "Attest build provenance",
+        "Attest the jar's build provenance",
+        "Attach assets to the draft GitHub Release",
+        "Publish to npm",
+        "Publish to NuGet",
+        "Publish to crates.io",
+        "Publish to PyPI",
+        "Mirror the Go module to wickra-zk-go",
+        "Publish to Maven Central",
+        "Publish wickra-zk-wasm to npm",
+        "Nothing publishes before this",
+        "Build wheels (x86_64/2_28 on ubuntu-latest)",
+        "Node build (x86_64-unknown-linux-gnu)",
+        "Guest ELF + image id",
+        "Node build (aarch64-unknown-linux-gnu)",
+        "Build wheels (aarch64/musllinux_1_2 on ubuntu-latest)",
+        "CLI binary (aarch64-apple-darwin)",
+        "CLI binary (x86_64-apple-darwin)",
+        "C ABI library (x86_64-apple-darwin)",
+        "Build wickra-zk-wasm",
+        "CLI binary (x86_64-unknown-linux-gnu)",
+        "CLI binary (aarch64-unknown-linux-gnu)",
+        "Build wheels (x86_64/auto on macos-latest)",
+        "Build wheels (x86_64/musllinux_1_2 on ubuntu-latest)",
+        "Node build (aarch64-apple-darwin)",
+        "Build wheels (aarch64/auto on macos-latest)",
+        "Build wheels (aarch64/2_28 on ubuntu-24.04-arm)",
+        "C ABI library (aarch64-unknown-linux-gnu)",
         "Build Python sdist",
+        "C ABI library (x86_64-unknown-linux-gnu)",
+        "Node build (x86_64-apple-darwin)",
         "Refuse to publish from anything but a tag",
-        "update-pip-graph",
-        "Repository checks",
-        "Java on ubuntu-latest",
-        "Binding surface parity",
+        "C ABI library (aarch64-apple-darwin)",
+        "ci-ok",
         "Node 22 on ubuntu-latest",
-        "External links (non-blocking)",
-        "CLI roundtrip (dev-mode)",
-        "Public API (cargo-semver-checks)",
-        "cargo-deny",
-        "Node 24 on ubuntu-latest",
-        "R on ubuntu-latest",
-        "Python 3.13 on ubuntu-latest",
-        "Python 3.11 on ubuntu-latest",
         "Guest build (ELF + image id)",
-        "Clippy (host)",
-        "Test (ubuntu-latest)",
-        "Coverage (host, dev-mode)",
+        "Python wheel (x86_64 2_28 smoke)",
+        "Binding surface parity",
+        "Python wheel (x86_64 musllinux_1_2 smoke)",
+        "Python 3.11 on ubuntu-latest",
+        "Fuzz (smoke)",
+        "Repository checks",
+        "External links (non-blocking)",
         "Format",
-        "Python 3.9 on ubuntu-24.04",
         "Clippy (guest, riscv)",
-        "Golden hash chain (dev-mode)",
+        "CLI roundtrip (dev-mode)",
+        "C# on ubuntu-latest",
+        "Clippy (host)",
+        "Python wheel (aarch64 musllinux_1_2 smoke)",
+        "cargo-deny",
+        "Coverage (host, dev-mode)",
         "WASM",
+        "Go on ubuntu-latest",
+        "Node 24 on ubuntu-latest",
+        "Java on ubuntu-latest",
         "Python 3.12 on ubuntu-latest",
+        "Golden hash chain (dev-mode)",
+        "Python 3.9 on ubuntu-24.04",
+        "C ABI on ubuntu-latest",
+        "Python 3.13 on ubuntu-latest",
+        "Test (ubuntu-latest)",
+        "Python wheel (aarch64 2_28 smoke)",
+        "Public API (cargo-semver-checks)",
+        "Examples",
+        "R on ubuntu-latest",
         "MSRV (1.90)",
+        "macOS (every test and binding)",
+        "CodSpeed Performance Analysis",
+        "update-pip-graph",
         "metadata audit",
         "Scorecard analysis",
         "Analyze (java-kotlin)",
         "Analyze (c-cpp)",
         "Analyze (csharp)",
+        "Instruction counts",
         "Analyze (go)",
         "Analyze (javascript-typescript)",
+        "Analyze (rust)",
         "Lint workflows",
         "Analyze (python)",
         "Audit workflows"
@@ -3579,17 +3457,6 @@
         {
           "name": "Dependabot",
           "conclusion": "failure",
-          "url": "https://github.com/wickra-lib/wickra-zk/actions/runs/52212581714/job/161459693702",
-          "errors": [
-            "Dependabot encountered an error performing the update Error: The updater encountered one or more errors. For more information see: https://github.com/wickra-lib/wickra-zk/network/updates/1828066793 (write access to the repository is required to view the log)",
-            "Failure running container b904da05d8d68ecca5c2da50ce79705443112a6dd756e0feb4011f36d997b16c: Error: Command failed with exit code 1: /bin/sh -c $DEPENDABOT_HOME/dependabot-updater/bin/run update_files",
-            "##[error]Dependabot encountered an error performing the update",
-            "Error: The updater encountered one or more errors."
-          ]
-        },
-        {
-          "name": "Dependabot",
-          "conclusion": "failure",
           "url": "https://github.com/wickra-lib/wickra-zk/actions/runs/52212581673/job/161459693219",
           "errors": [
             "Dependabot encountered an error performing the update Error: The updater encountered one or more errors. For more information see: https://github.com/wickra-lib/wickra-zk/network/updates/1828066792 (write access to the repository is required to view the log)",
@@ -3599,52 +3466,17 @@
           ]
         }
       ],
-      "running": [
-        "C ABI library (aarch64-apple-darwin)",
-        "C ABI library (x86_64-apple-darwin)",
-        "C ABI library (aarch64-unknown-linux-gnu)",
-        "Build wheels (aarch64/musllinux_1_2 on ubuntu-latest)",
-        "Build wheels (x86_64/auto on macos-latest)",
-        "C ABI library (x86_64-unknown-linux-gnu)",
-        "Build wheels (x86_64/2_28 on ubuntu-latest)",
-        "Node build (aarch64-unknown-linux-gnu)",
-        "Node build (x86_64-unknown-linux-gnu)",
-        "Build wheels (aarch64/2_28 on ubuntu-24.04-arm)",
-        "Build wheels (aarch64/auto on macos-latest)",
-        "CLI binary (aarch64-apple-darwin)",
-        "Node build (aarch64-apple-darwin)",
-        "CLI binary (x86_64-unknown-linux-gnu)",
-        "Build wheels (x86_64/musllinux_1_2 on ubuntu-latest)",
-        "Node build (x86_64-apple-darwin)",
-        "CLI binary (x86_64-apple-darwin)",
-        "CLI binary (aarch64-unknown-linux-gnu)",
-        "Build wickra-zk-wasm",
-        "Guest ELF + image id",
-        "C# on ubuntu-latest",
-        "Go on ubuntu-latest",
-        "Examples",
-        "C ABI on ubuntu-latest",
-        "macOS (every test and binding)",
-        "Fuzz (smoke)",
-        "Python wheel (x86_64 musllinux_1_2 smoke)",
-        "Python wheel (aarch64 musllinux_1_2 smoke)",
-        "Python wheel (aarch64 2_28 smoke)",
-        "Python wheel (x86_64 2_28 smoke)",
-        "Instruction counts",
-        "Analyze (rust)"
-      ],
+      "running": [],
       "skipped": [],
-      "links": [
-        "[404] <https://docs.wickra.org/Releases-and-Supply-Chain> (at 32:1) | Rejected status code: 404 Not Found"
-      ]
+      "links": []
     },
     {
       "repo": "wickra-zk-go",
       "branch": "main",
-      "sha": "a820c24b",
-      "full_sha": "a820c24b6481bb97c10661b90f63a70c7b3afc19",
-      "subject": "Release v0.2.3",
-      "committed_at": "2026-11-29T00:53:37Z",
+      "sha": "c6993807",
+      "full_sha": "c69938079695d4e55d6e3044c3473483745daa0b",
+      "subject": "Release v0.2.4",
+      "committed_at": "2026-12-28T04:50:49Z",
       "passed": [],
       "failed": [],
       "running": [],
@@ -3654,18 +3486,12 @@
     {
       "repo": "wickra-zk-site",
       "branch": "main",
-      "sha": "b4e346b6",
-      "full_sha": "b4e346b6b91c9cbe67a2df0b2ca1ad1a167408cc",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-27T10:26:11Z",
+      "sha": "d61a5d0d",
+      "full_sha": "d61a5d0db3691539fbdfa28fe34185a4d8c734db",
+      "subject": "SEO: per-page metadata, mobile nav, robots and caching (#17)",
+      "committed_at": "2026-12-28T05:15:43Z",
       "passed": [
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "refresh",
-        "Pull the released version and the indicator counts",
-        "Cloudflare Pages"
+        "Audit workflows"
       ],
       "failed": [],
       "running": [],
@@ -3692,16 +3518,91 @@
     {
       "kind": "actions",
       "repo": ".github",
-      "id": 52213511428,
+      "id": 52230289313,
+      "attempt": 1,
+      "name": "Regenerate profile banner",
+      "title": "Org profile, status and version pages: say what is really there (#106)",
+      "event": "push",
+      "branch": "main",
+      "sha": "1098c84f",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:16:46Z",
+      "url": "https://github.com/wickra-lib/.github/actions/runs/52230289313",
+      "stranded": false
+    },
+    {
+      "kind": "actions",
+      "repo": ".github",
+      "id": 52230289356,
+      "attempt": 1,
+      "name": "Refresh inbox",
+      "title": "Org profile, status and version pages: say what is really there (#106)",
+      "event": "push",
+      "branch": "main",
+      "sha": "1098c84f",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:16:46Z",
+      "url": "https://github.com/wickra-lib/.github/actions/runs/52230289356",
+      "stranded": false
+    },
+    {
+      "kind": "actions",
+      "repo": ".github",
+      "id": 52230289337,
+      "attempt": 1,
+      "name": "Refresh social badges",
+      "title": "Org profile, status and version pages: say what is really there (#106)",
+      "event": "push",
+      "branch": "main",
+      "sha": "1098c84f",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:16:46Z",
+      "url": "https://github.com/wickra-lib/.github/actions/runs/52230289337",
+      "stranded": false
+    },
+    {
+      "kind": "actions",
+      "repo": ".github",
+      "id": 52230289320,
       "attempt": 1,
       "name": "Refresh main status",
-      "title": "Refresh main status",
-      "event": "schedule",
+      "title": "Org profile, status and version pages: say what is really there (#106)",
+      "event": "push",
       "branch": "main",
-      "sha": "a23bb133",
+      "sha": "1098c84f",
       "status": "in_progress",
-      "started_at": "2026-12-28T02:59:52Z",
-      "url": "https://github.com/wickra-lib/.github/actions/runs/52213511428",
+      "started_at": "2026-12-28T05:16:46Z",
+      "url": "https://github.com/wickra-lib/.github/actions/runs/52230289320",
+      "stranded": false
+    },
+    {
+      "kind": "actions",
+      "repo": ".github",
+      "id": 52230289274,
+      "attempt": 1,
+      "name": "Refresh status badges",
+      "title": "Org profile, status and version pages: say what is really there (#106)",
+      "event": "push",
+      "branch": "main",
+      "sha": "1098c84f",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:16:46Z",
+      "url": "https://github.com/wickra-lib/.github/actions/runs/52230289274",
+      "stranded": false
+    },
+    {
+      "kind": "actions",
+      "repo": ".github",
+      "id": 52230290462,
+      "attempt": 1,
+      "name": "Refresh version snapshot",
+      "title": "Org profile, status and version pages: say what is really there (#106)",
+      "event": "push",
+      "branch": "main",
+      "sha": "1098c84f",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:16:47Z",
+      "url": "https://github.com/wickra-lib/.github/actions/runs/52230290462",
       "stranded": false
     },
     {
@@ -3735,6 +3636,19 @@
       "stranded": true
     },
     {
+      "kind": "check",
+      "repo": "wickra-backtest-live",
+      "id": 161516251799,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "b6b4dddd",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:16:39Z",
+      "url": "https://github.com/wickra-lib/wickra-backtest-live/runs/161516251799",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-backtest-live/474296d7-dd76-44b4-9988-eb2313a54774",
+      "superseded": false
+    },
+    {
       "kind": "actions",
       "repo": "wickra-backtest-site",
       "id": 37655508427,
@@ -3748,6 +3662,19 @@
       "started_at": "2026-10-07T16:53:39Z",
       "url": "https://github.com/wickra-lib/wickra-backtest-site/actions/runs/37655508427",
       "stranded": true
+    },
+    {
+      "kind": "check",
+      "repo": "wickra-backtest-site",
+      "id": 161515490089,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "1c27e8f1",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:14:51Z",
+      "url": "https://github.com/wickra-lib/wickra-backtest-site/runs/161515490089",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-backtest-site/0cd6780b-3201-45d1-866a-aa1321bbcbe1",
+      "superseded": false
     },
     {
       "kind": "actions",
@@ -3765,6 +3692,19 @@
       "stranded": true
     },
     {
+      "kind": "check",
+      "repo": "wickra-benchmark-site",
+      "id": 161515492361,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "e54ea45a",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:14:51Z",
+      "url": "https://github.com/wickra-lib/wickra-benchmark-site/runs/161515492361",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-benchmark-site/61dfe3af-e9bf-4ee6-988e-99f8dd3b4d94",
+      "superseded": false
+    },
+    {
       "kind": "actions",
       "repo": "wickra-compile-site",
       "id": 37655514883,
@@ -3780,6 +3720,19 @@
       "stranded": true
     },
     {
+      "kind": "check",
+      "repo": "wickra-compile-site",
+      "id": 161515491524,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "2f37be5a",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:14:51Z",
+      "url": "https://github.com/wickra-lib/wickra-compile-site/runs/161515491524",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-compile-site/33eb0847-6130-4e32-a6df-b5c286c881e4",
+      "superseded": false
+    },
+    {
       "kind": "actions",
       "repo": "wickra-copilot-site",
       "id": 37655527277,
@@ -3793,6 +3746,19 @@
       "started_at": "2026-10-07T16:56:26Z",
       "url": "https://github.com/wickra-lib/wickra-copilot-site/actions/runs/37655527277",
       "stranded": true
+    },
+    {
+      "kind": "check",
+      "repo": "wickra-copilot-site",
+      "id": 161515541181,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "50bf0bed",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:14:58Z",
+      "url": "https://github.com/wickra-lib/wickra-copilot-site/runs/161515541181",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-copilot-site/3b2ce860-3266-441c-9ea1-35d647bd96ac",
+      "superseded": false
     },
     {
       "kind": "actions",
@@ -3825,6 +3791,19 @@
       "stranded": true
     },
     {
+      "kind": "check",
+      "repo": "wickra-embed-site",
+      "id": 161515546237,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "137d5d5e",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:14:59Z",
+      "url": "https://github.com/wickra-lib/wickra-embed-site/runs/161515546237",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-embed-site/7e992dd8-f16f-4773-a46f-53017303577f",
+      "superseded": false
+    },
+    {
       "kind": "actions",
       "repo": "wickra-exchange-site",
       "id": 37655526322,
@@ -3838,6 +3817,19 @@
       "started_at": "2026-10-07T16:56:15Z",
       "url": "https://github.com/wickra-lib/wickra-exchange-site/actions/runs/37655526322",
       "stranded": true
+    },
+    {
+      "kind": "check",
+      "repo": "wickra-exchange-site",
+      "id": 161515594144,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "a6dc9244",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:15:06Z",
+      "url": "https://github.com/wickra-lib/wickra-exchange-site/runs/161515594144",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-exchange-site/d0814405-095a-47ad-9a38-06310c719878",
+      "superseded": false
     },
     {
       "kind": "actions",
@@ -3855,6 +3847,19 @@
       "stranded": true
     },
     {
+      "kind": "check",
+      "repo": "wickra-feature-store-site",
+      "id": 161515603230,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "434d6604",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:15:07Z",
+      "url": "https://github.com/wickra-lib/wickra-feature-store-site/runs/161515603230",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-feature-store-site/a3a63eda-2e5b-47a5-ac2a-5c857db27468",
+      "superseded": false
+    },
+    {
       "kind": "actions",
       "repo": "wickra-genome-site",
       "id": 37655508740,
@@ -3868,6 +3873,19 @@
       "started_at": "2026-10-07T16:53:41Z",
       "url": "https://github.com/wickra-lib/wickra-genome-site/actions/runs/37655508740",
       "stranded": true
+    },
+    {
+      "kind": "check",
+      "repo": "wickra-genome-site",
+      "id": 161515598552,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "9fd5e636",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:15:07Z",
+      "url": "https://github.com/wickra-lib/wickra-genome-site/runs/161515598552",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-genome-site/b63d4d7c-6aef-48cb-8603-47127037f612",
+      "superseded": false
     },
     {
       "kind": "actions",
@@ -3885,19 +3903,30 @@
       "stranded": true
     },
     {
-      "kind": "actions",
-      "repo": "wickra-impact",
-      "id": 52176860511,
-      "attempt": 7,
-      "name": "Release",
-      "title": "release: bump 0.2.3 -> 0.2.4 (#137)",
-      "event": "push",
-      "branch": "v0.2.4",
-      "sha": "221ed8de",
-      "status": "queued",
-      "started_at": "2026-12-28T02:56:43Z",
-      "url": "https://github.com/wickra-lib/wickra-impact/actions/runs/52176860511",
-      "stranded": false
+      "kind": "check",
+      "repo": "wickra-gym-site",
+      "id": 161515648616,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "dd0ebf53",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:15:13Z",
+      "url": "https://github.com/wickra-lib/wickra-gym-site/runs/161515648616",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-gym-site/b9191f81-e8f2-4588-9f02-34ec5a0ac65d",
+      "superseded": false
+    },
+    {
+      "kind": "check",
+      "repo": "wickra-impact-site",
+      "id": 161515663275,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "130665d0",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:15:15Z",
+      "url": "https://github.com/wickra-lib/wickra-impact-site/runs/161515663275",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-impact-site/4c2f61d6-c48f-403d-bde1-4525947c2b04",
+      "superseded": false
     },
     {
       "kind": "actions",
@@ -3915,6 +3944,19 @@
       "stranded": true
     },
     {
+      "kind": "check",
+      "repo": "wickra-live",
+      "id": 161516257097,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "f135197b",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:16:40Z",
+      "url": "https://github.com/wickra-lib/wickra-live/runs/161516257097",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-live/5a00355d-5396-4c55-a0a7-57a865d20267",
+      "superseded": false
+    },
+    {
       "kind": "actions",
       "repo": "wickra-pico-site",
       "id": 37655500994,
@@ -3928,6 +3970,19 @@
       "started_at": "2026-10-07T16:53:07Z",
       "url": "https://github.com/wickra-lib/wickra-pico-site/actions/runs/37655500994",
       "stranded": true
+    },
+    {
+      "kind": "check",
+      "repo": "wickra-pico-site",
+      "id": 161515656060,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "aacefba9",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:15:14Z",
+      "url": "https://github.com/wickra-lib/wickra-pico-site/runs/161515656060",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-pico-site/8c391579-b05d-4da2-9ff0-25a864d412bc",
+      "superseded": false
     },
     {
       "kind": "actions",
@@ -3946,6 +4001,107 @@
     },
     {
       "kind": "actions",
+      "repo": "wickra-playground",
+      "id": 52230262669,
+      "attempt": 1,
+      "name": "Build the Pyodide wheel",
+      "title": "SEO: real 404, head metadata, visible intro, robots and llms.txt",
+      "event": "pull_request",
+      "branch": "seo/indexing-fixes",
+      "sha": "b26ccfc6",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:16:34Z",
+      "url": "https://github.com/wickra-lib/wickra-playground/actions/runs/52230262669",
+      "stranded": false
+    },
+    {
+      "kind": "actions",
+      "repo": "wickra-playground",
+      "id": 52230262670,
+      "attempt": 1,
+      "name": "CodeQL",
+      "title": "SEO: real 404, head metadata, visible intro, robots and llms.txt",
+      "event": "pull_request",
+      "branch": "seo/indexing-fixes",
+      "sha": "b26ccfc6",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:16:34Z",
+      "url": "https://github.com/wickra-lib/wickra-playground/actions/runs/52230262670",
+      "stranded": false
+    },
+    {
+      "kind": "actions",
+      "repo": "wickra-playground",
+      "id": 52230276743,
+      "attempt": 1,
+      "name": "CodeQL",
+      "title": "SEO: real 404, head metadata, visible intro, robots and llms.txt (#48)",
+      "event": "push",
+      "branch": "main",
+      "sha": "49dbf4db",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:16:41Z",
+      "url": "https://github.com/wickra-lib/wickra-playground/actions/runs/52230276743",
+      "stranded": false
+    },
+    {
+      "kind": "actions",
+      "repo": "wickra-playground",
+      "id": 52230276887,
+      "attempt": 1,
+      "name": "OpenSSF Scorecard",
+      "title": "SEO: real 404, head metadata, visible intro, robots and llms.txt (#48)",
+      "event": "push",
+      "branch": "main",
+      "sha": "49dbf4db",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:16:41Z",
+      "url": "https://github.com/wickra-lib/wickra-playground/actions/runs/52230276887",
+      "stranded": false
+    },
+    {
+      "kind": "check",
+      "repo": "wickra-playground",
+      "id": 161516262462,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "49dbf4db",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:16:41Z",
+      "url": "https://github.com/wickra-lib/wickra-playground/runs/161516262462",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-playground/e8e229f6-d4c8-41e7-a986-9d268ad45550",
+      "superseded": false
+    },
+    {
+      "kind": "actions",
+      "repo": "wickra-playground",
+      "id": 52230364005,
+      "attempt": 1,
+      "name": "Configured Graph Update: pip in /.github/requirements #1828544620",
+      "title": "Configured Graph Update: pip in /.github/requirements #1828544620",
+      "event": "dynamic",
+      "branch": "main",
+      "sha": "49dbf4db",
+      "status": "queued",
+      "started_at": "2026-12-28T05:17:20Z",
+      "url": "https://github.com/wickra-lib/wickra-playground/actions/runs/52230364005",
+      "stranded": false
+    },
+    {
+      "kind": "check",
+      "repo": "wickra-playground-site",
+      "id": 161515705880,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "2b7f70ae",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:15:21Z",
+      "url": "https://github.com/wickra-lib/wickra-playground-site/runs/161515705880",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-playground-site/7c273d55-56f4-4ed6-9168-5e80539bd5c0",
+      "superseded": false
+    },
+    {
+      "kind": "actions",
       "repo": "wickra-proof-site",
       "id": 37655508055,
       "attempt": 1,
@@ -3958,6 +4114,19 @@
       "started_at": "2026-10-07T16:53:37Z",
       "url": "https://github.com/wickra-lib/wickra-proof-site/actions/runs/37655508055",
       "stranded": true
+    },
+    {
+      "kind": "check",
+      "repo": "wickra-proof-site",
+      "id": 161515716547,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "23fec9af",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:15:23Z",
+      "url": "https://github.com/wickra-lib/wickra-proof-site/runs/161515716547",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-proof-site/418d3ead-9ffd-4458-85c1-ffc8240c7c7c",
+      "superseded": false
     },
     {
       "kind": "actions",
@@ -3975,6 +4144,32 @@
       "stranded": true
     },
     {
+      "kind": "check",
+      "repo": "wickra-radar-site",
+      "id": 161515715903,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "86f4e9cb",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:15:23Z",
+      "url": "https://github.com/wickra-lib/wickra-radar-site/runs/161515715903",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-radar-site/d0c55d59-51ff-4560-bfcd-d3a38b475d86",
+      "superseded": false
+    },
+    {
+      "kind": "check",
+      "repo": "wickra-screener-site",
+      "id": 161515758083,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "16a6448f",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:15:29Z",
+      "url": "https://github.com/wickra-lib/wickra-screener-site/runs/161515758083",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-screener-site/23cc2e22-b16b-4a01-98d5-e56f7b473b9d",
+      "superseded": false
+    },
+    {
       "kind": "actions",
       "repo": "wickra-shazam-site",
       "id": 37655501023,
@@ -3988,6 +4183,32 @@
       "started_at": "2026-10-07T16:53:07Z",
       "url": "https://github.com/wickra-lib/wickra-shazam-site/actions/runs/37655501023",
       "stranded": true
+    },
+    {
+      "kind": "check",
+      "repo": "wickra-shazam-site",
+      "id": 161515762423,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "42b7e0a2",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:15:29Z",
+      "url": "https://github.com/wickra-lib/wickra-shazam-site/runs/161515762423",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-shazam-site/8f961d00-c6ab-4c16-9830-b77a73c91ce8",
+      "superseded": false
+    },
+    {
+      "kind": "check",
+      "repo": "wickra-strategy-ci-site",
+      "id": 161515774060,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "b3db5996",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:15:31Z",
+      "url": "https://github.com/wickra-lib/wickra-strategy-ci-site/runs/161515774060",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-strategy-ci-site/e9f5608d-165d-409c-8556-9ca8c31a89ab",
+      "superseded": false
     },
     {
       "kind": "actions",
@@ -4005,6 +4226,19 @@
       "stranded": true
     },
     {
+      "kind": "check",
+      "repo": "wickra-synth-site",
+      "id": 161515816162,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "7965bb83",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:15:37Z",
+      "url": "https://github.com/wickra-lib/wickra-synth-site/runs/161515816162",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-synth-site/3dfe00af-71a7-4ab7-919d-c12e07597bb1",
+      "superseded": false
+    },
+    {
       "kind": "actions",
       "repo": "wickra-terminal-site",
       "id": 37655524293,
@@ -4018,6 +4252,32 @@
       "started_at": "2026-10-07T16:55:42Z",
       "url": "https://github.com/wickra-lib/wickra-terminal-site/actions/runs/37655524293",
       "stranded": true
+    },
+    {
+      "kind": "check",
+      "repo": "wickra-terminal-site",
+      "id": 161515815572,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "b0784fab",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:15:37Z",
+      "url": "https://github.com/wickra-lib/wickra-terminal-site/runs/161515815572",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-terminal-site/d586f32c-bc64-43bf-958f-c2edb3da53a1",
+      "superseded": false
+    },
+    {
+      "kind": "check",
+      "repo": "wickra-terminal-site",
+      "id": 161516603862,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "386b1b1f",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:17:29Z",
+      "url": "https://github.com/wickra-lib/wickra-terminal-site/runs/161516603862",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-terminal-site/93184327-302a-4a31-a8a7-b1851dac4888",
+      "superseded": false
     },
     {
       "kind": "actions",
@@ -4035,6 +4295,19 @@
       "stranded": true
     },
     {
+      "kind": "check",
+      "repo": "wickra-timemachine-site",
+      "id": 161515826062,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "de877349",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:15:38Z",
+      "url": "https://github.com/wickra-lib/wickra-timemachine-site/runs/161515826062",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-timemachine-site/66aff316-1242-494d-b2a4-10993827ea55",
+      "superseded": false
+    },
+    {
       "kind": "actions",
       "repo": "wickra-verify-site",
       "id": 37655505511,
@@ -4048,6 +4321,19 @@
       "started_at": "2026-10-07T16:53:24Z",
       "url": "https://github.com/wickra-lib/wickra-verify-site/actions/runs/37655505511",
       "stranded": true
+    },
+    {
+      "kind": "check",
+      "repo": "wickra-verify-site",
+      "id": 161515862525,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "40e13ce9",
+      "status": "in_progress",
+      "started_at": "2026-12-28T05:15:44Z",
+      "url": "https://github.com/wickra-lib/wickra-verify-site/runs/161515862525",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-verify-site/5e3e0af6-281f-4ae5-aa5c-78940d416b8e",
+      "superseded": false
     },
     {
       "kind": "actions",
@@ -4065,64 +4351,17 @@
       "stranded": true
     },
     {
-      "kind": "actions",
-      "repo": "wickra-zk",
-      "id": 52212323399,
-      "attempt": 1,
-      "name": "CI",
-      "title": "release: bump 0.2.3 -> 0.2.4 (#125)",
-      "event": "push",
-      "branch": "main",
-      "sha": "59af4499",
-      "status": "queued",
-      "started_at": "2026-12-28T02:49:42Z",
-      "url": "https://github.com/wickra-lib/wickra-zk/actions/runs/52212323399",
-      "stranded": false
-    },
-    {
-      "kind": "actions",
-      "repo": "wickra-zk",
-      "id": 52212323368,
-      "attempt": 1,
-      "name": "CodSpeed",
-      "title": "release: bump 0.2.3 -> 0.2.4 (#125)",
-      "event": "push",
-      "branch": "main",
-      "sha": "59af4499",
+      "kind": "check",
+      "repo": "wickra-xray-site",
+      "id": 161515872757,
+      "app": "cloudflare-workers-and-pages",
+      "name": "Cloudflare Pages",
+      "sha": "59e4d8c5",
       "status": "in_progress",
-      "started_at": "2026-12-28T02:49:42Z",
-      "url": "https://github.com/wickra-lib/wickra-zk/actions/runs/52212323368",
-      "stranded": false
-    },
-    {
-      "kind": "actions",
-      "repo": "wickra-zk",
-      "id": 52212323326,
-      "attempt": 1,
-      "name": "CodeQL",
-      "title": "release: bump 0.2.3 -> 0.2.4 (#125)",
-      "event": "push",
-      "branch": "main",
-      "sha": "59af4499",
-      "status": "in_progress",
-      "started_at": "2026-12-28T02:49:42Z",
-      "url": "https://github.com/wickra-lib/wickra-zk/actions/runs/52212323326",
-      "stranded": false
-    },
-    {
-      "kind": "actions",
-      "repo": "wickra-zk",
-      "id": 52212703523,
-      "attempt": 1,
-      "name": "Release",
-      "title": "release: bump 0.2.3 -> 0.2.4 (#125)",
-      "event": "push",
-      "branch": "v0.2.4",
-      "sha": "59af4499",
-      "status": "queued",
-      "started_at": "2026-12-28T02:52:53Z",
-      "url": "https://github.com/wickra-lib/wickra-zk/actions/runs/52212703523",
-      "stranded": false
+      "started_at": "2026-12-28T05:15:45Z",
+      "url": "https://github.com/wickra-lib/wickra-xray-site/runs/161515872757",
+      "details_url": "https://dash.cloudflare.com/?to=/ac11eee95d18386f4c3ccabef4426703/pages/view/wickra-xray-site/84acd881-1d03-41b3-8e96-5ad479a686bf",
+      "superseded": false
     },
     {
       "kind": "actions",
@@ -4145,29 +4384,61 @@
     {
       "message": "lychee did not pass; the job summary lists every finding",
       "repos": [
+        "webpage",
         "wickra",
+        "wickra-backtest-site",
         "wickra-benchmark",
+        "wickra-benchmark-site",
         "wickra-compile",
+        "wickra-compile-site",
         "wickra-copilot",
+        "wickra-copilot-site",
         "wickra-darwin",
+        "wickra-darwin-site",
         "wickra-embed",
+        "wickra-embed-site",
+        "wickra-exchange-site",
         "wickra-feature-store",
+        "wickra-feature-store-site",
         "wickra-genome",
+        "wickra-genome-site",
         "wickra-gym",
         "wickra-gym-site",
         "wickra-impact",
+        "wickra-impact-site",
         "wickra-pico",
+        "wickra-pico-site",
+        "wickra-playground-site",
         "wickra-proof",
+        "wickra-proof-site",
         "wickra-radar",
+        "wickra-radar-site",
+        "wickra-screener-site",
         "wickra-shazam",
+        "wickra-shazam-site",
         "wickra-strategy-ci",
+        "wickra-strategy-ci-site",
+        "wickra-synth-site",
         "wickra-terminal",
         "wickra-timemachine",
+        "wickra-timemachine-site",
         "wickra-verify",
+        "wickra-verify-site",
         "wickra-xray",
-        "wickra-zk"
+        "wickra-xray-site",
+        "wickra-zk",
+        "wickra-zk-site"
       ],
       "hits": [
+        {
+          "repo": "webpage",
+          "source": "pr#95",
+          "ref": "32a70d17",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/webpage/actions/runs/52229737508/job/161514592197",
+          "path": null
+        },
         {
           "repo": "wickra",
           "source": "main",
@@ -4187,12 +4458,30 @@
           "path": null
         },
         {
+          "repo": "wickra-backtest-site",
+          "source": "pr#34",
+          "ref": "e9e3b4a2",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-backtest-site/actions/runs/52230011964/job/161515460152",
+          "path": null
+        },
+        {
           "repo": "wickra-benchmark",
           "source": "pr#119",
           "ref": "ffc7b1bb",
           "message": "lychee did not pass; the job summary lists every finding",
           "job": "External links (non-blocking)",
           "url": "https://github.com/wickra-lib/wickra-benchmark/actions/runs/52146187451/job/161246258842",
+          "path": null
+        },
+        {
+          "repo": "wickra-benchmark-site",
+          "source": "pr#16",
+          "ref": "a63d2da2",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-benchmark-site/actions/runs/52230012061/job/161515460179",
           "path": null
         },
         {
@@ -4214,6 +4503,15 @@
           "path": null
         },
         {
+          "repo": "wickra-compile-site",
+          "source": "pr#19",
+          "ref": "d4adb3f4",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-compile-site/actions/runs/52230012035/job/161515460137",
+          "path": null
+        },
+        {
           "repo": "wickra-copilot",
           "source": "main",
           "ref": "5289b0ac",
@@ -4232,12 +4530,30 @@
           "path": null
         },
         {
+          "repo": "wickra-copilot-site",
+          "source": "pr#30",
+          "ref": "094b523e",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-copilot-site/actions/runs/52230028074/job/161515509859",
+          "path": null
+        },
+        {
           "repo": "wickra-darwin",
           "source": "main",
           "ref": "3f4a65a7",
           "message": "lychee did not pass; the job summary lists every finding",
           "job": "Links (advisory)",
           "url": "https://github.com/wickra-lib/wickra-darwin/actions/runs/52154275301/job/161272200119",
+          "path": null
+        },
+        {
+          "repo": "wickra-darwin-site",
+          "source": "pr#18",
+          "ref": "ead138cb",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-darwin-site/actions/runs/52230028007/job/161515509563",
           "path": null
         },
         {
@@ -4259,12 +4575,39 @@
           "path": null
         },
         {
+          "repo": "wickra-embed-site",
+          "source": "pr#19",
+          "ref": "6d98d059",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-embed-site/actions/runs/52230027960/job/161515509330",
+          "path": null
+        },
+        {
+          "repo": "wickra-exchange-site",
+          "source": "pr#32",
+          "ref": "d3c0a80b",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-exchange-site/actions/runs/52230044301/job/161515560856",
+          "path": null
+        },
+        {
           "repo": "wickra-feature-store",
           "source": "main",
           "ref": "2374ee44",
           "message": "lychee did not pass; the job summary lists every finding",
           "job": "Links (advisory)",
           "url": "https://github.com/wickra-lib/wickra-feature-store/actions/runs/52153094716/job/161268375309",
+          "path": null
+        },
+        {
+          "repo": "wickra-feature-store-site",
+          "source": "pr#18",
+          "ref": "717b4902",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-feature-store-site/actions/runs/52230044023/job/161515559439",
           "path": null
         },
         {
@@ -4283,6 +4626,15 @@
           "message": "lychee did not pass; the job summary lists every finding",
           "job": "Links (advisory)",
           "url": "https://github.com/wickra-lib/wickra-genome/actions/runs/52164719931/job/161307065983",
+          "path": null
+        },
+        {
+          "repo": "wickra-genome-site",
+          "source": "pr#18",
+          "ref": "38c0a62a",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-genome-site/actions/runs/52230046011/job/161515565133",
           "path": null
         },
         {
@@ -4305,11 +4657,11 @@
         },
         {
           "repo": "wickra-gym-site",
-          "source": "main",
-          "ref": "b7ec1d1b",
+          "source": "pr#16",
+          "ref": "ba56fa43",
           "message": "lychee did not pass; the job summary lists every finding",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-gym-site/actions/runs/50825954815/job/156860449784",
+          "url": "https://github.com/wickra-lib/wickra-gym-site/actions/runs/52230063914/job/161515614400",
           "path": null
         },
         {
@@ -4331,6 +4683,15 @@
           "path": null
         },
         {
+          "repo": "wickra-impact-site",
+          "source": "pr#18",
+          "ref": "e202b288",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-impact-site/actions/runs/52230067286/job/161515624745",
+          "path": null
+        },
+        {
           "repo": "wickra-pico",
           "source": "main",
           "ref": "da23fe0c",
@@ -4346,6 +4707,24 @@
           "message": "lychee did not pass; the job summary lists every finding",
           "job": "External links (non-blocking)",
           "url": "https://github.com/wickra-lib/wickra-pico/actions/runs/52082792186/job/161043305398",
+          "path": null
+        },
+        {
+          "repo": "wickra-pico-site",
+          "source": "pr#19",
+          "ref": "970b6c94",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-pico-site/actions/runs/52230067212/job/161515624172",
+          "path": null
+        },
+        {
+          "repo": "wickra-playground-site",
+          "source": "pr#16",
+          "ref": "cfcf0b41",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-playground-site/actions/runs/52230082571/job/161515669413",
           "path": null
         },
         {
@@ -4367,6 +4746,15 @@
           "path": null
         },
         {
+          "repo": "wickra-proof-site",
+          "source": "pr#16",
+          "ref": "df63c994",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-proof-site/actions/runs/52230086186/job/161515680393",
+          "path": null
+        },
+        {
           "repo": "wickra-radar",
           "source": "main",
           "ref": "3a0b086a",
@@ -4382,6 +4770,24 @@
           "message": "lychee did not pass; the job summary lists every finding",
           "job": "External links (non-blocking)",
           "url": "https://github.com/wickra-lib/wickra-radar/actions/runs/52164056411/job/161303454754",
+          "path": null
+        },
+        {
+          "repo": "wickra-radar-site",
+          "source": "pr#32",
+          "ref": "fd23fc79",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-radar-site/actions/runs/52230087452/job/161515684382",
+          "path": null
+        },
+        {
+          "repo": "wickra-screener-site",
+          "source": "pr#32",
+          "ref": "46995ec9",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-screener-site/actions/runs/52230102746/job/161515727749",
           "path": null
         },
         {
@@ -4403,6 +4809,15 @@
           "path": null
         },
         {
+          "repo": "wickra-shazam-site",
+          "source": "pr#31",
+          "ref": "108ac14b",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-shazam-site/actions/runs/52230104487/job/161515733090",
+          "path": null
+        },
+        {
           "repo": "wickra-strategy-ci",
           "source": "main",
           "ref": "8c99aa63",
@@ -4418,6 +4833,24 @@
           "message": "lychee did not pass; the job summary lists every finding",
           "job": "External links (non-blocking)",
           "url": "https://github.com/wickra-lib/wickra-strategy-ci/actions/runs/52146374593/job/161246859951",
+          "path": null
+        },
+        {
+          "repo": "wickra-strategy-ci-site",
+          "source": "pr#16",
+          "ref": "ad1199df",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-strategy-ci-site/actions/runs/52230106976/job/161515740227",
+          "path": null
+        },
+        {
+          "repo": "wickra-synth-site",
+          "source": "pr#19",
+          "ref": "5f26170c",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-synth-site/actions/runs/52230119225/job/161515777830",
           "path": null
         },
         {
@@ -4457,12 +4890,30 @@
           "path": null
         },
         {
+          "repo": "wickra-timemachine-site",
+          "source": "pr#18",
+          "ref": "0bfbf513",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-timemachine-site/actions/runs/52230123897/job/161515791744",
+          "path": null
+        },
+        {
           "repo": "wickra-verify",
           "source": "pr#154",
           "ref": "8849deb6",
           "message": "lychee did not pass; the job summary lists every finding",
           "job": "External links (non-blocking)",
           "url": "https://github.com/wickra-lib/wickra-verify/actions/runs/52146436660/job/161247522456",
+          "path": null
+        },
+        {
+          "repo": "wickra-verify-site",
+          "source": "pr#16",
+          "ref": "ab701834",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-verify-site/actions/runs/52230136444/job/161515831684",
           "path": null
         },
         {
@@ -4484,12 +4935,12 @@
           "path": null
         },
         {
-          "repo": "wickra-zk",
-          "source": "main",
-          "ref": "59af4499",
+          "repo": "wickra-xray-site",
+          "source": "pr#34",
+          "ref": "35a86302",
           "message": "lychee did not pass; the job summary lists every finding",
-          "job": "External links (non-blocking)",
-          "url": "https://github.com/wickra-lib/wickra-zk/actions/runs/52212323399/job/161458874357",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-xray-site/actions/runs/52230137699/job/161515835603",
           "path": null
         },
         {
@@ -4499,6 +4950,15 @@
           "message": "lychee did not pass; the job summary lists every finding",
           "job": "External links (non-blocking)",
           "url": "https://github.com/wickra-lib/wickra-zk/actions/runs/52201431246/job/161423968994",
+          "path": null
+        },
+        {
+          "repo": "wickra-zk-site",
+          "source": "pr#17",
+          "ref": "e9ad7ecf",
+          "message": "lychee did not pass; the job summary lists every finding",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-zk-site/actions/runs/52230141384/job/161515846806",
           "path": null
         }
       ]
@@ -4516,6 +4976,7 @@
         "wickra-feature-store",
         "wickra-genome",
         "wickra-gym",
+        "wickra-impact",
         "wickra-proof",
         "wickra-radar",
         "wickra-screener",
@@ -4525,7 +4986,8 @@
         "wickra-terminal",
         "wickra-timemachine",
         "wickra-verify",
-        "wickra-xray"
+        "wickra-xray",
+        "wickra-zk"
       ],
       "hits": [
         {
@@ -4619,6 +5081,15 @@
           "path": null
         },
         {
+          "repo": "wickra-impact",
+          "source": "main",
+          "ref": "221ed8de",
+          "message": "A new Trusted Publisher for the currently running publishing workflow can be created by accessing the following link(s) while logged-in as an owner of the package(s):",
+          "job": "Publish to PyPI",
+          "url": "https://github.com/wickra-lib/wickra-impact/actions/runs/52176860511/job/161462459061",
+          "path": null
+        },
+        {
           "repo": "wickra-proof",
           "source": "main",
           "ref": "d06a38b9",
@@ -4706,6 +5177,15 @@
           "message": "A new Trusted Publisher for the currently running publishing workflow can be created by accessing the following link(s) while logged-in as an owner of the package(s):",
           "job": "Publish to PyPI",
           "url": "https://github.com/wickra-lib/wickra-xray/actions/runs/52167085708/job/161391420471",
+          "path": null
+        },
+        {
+          "repo": "wickra-zk",
+          "source": "main",
+          "ref": "59af4499",
+          "message": "A new Trusted Publisher for the currently running publishing workflow can be created by accessing the following link(s) while logged-in as an owner of the package(s):",
+          "job": "Publish to PyPI",
+          "url": "https://github.com/wickra-lib/wickra-zk/actions/runs/52212703523/job/161505892889",
           "path": null
         }
       ]
@@ -4723,6 +5203,7 @@
         "wickra-feature-store",
         "wickra-genome",
         "wickra-gym",
+        "wickra-impact",
         "wickra-proof",
         "wickra-radar",
         "wickra-screener",
@@ -4732,7 +5213,8 @@
         "wickra-terminal",
         "wickra-timemachine",
         "wickra-verify",
-        "wickra-xray"
+        "wickra-xray",
+        "wickra-zk"
       ],
       "hits": [
         {
@@ -4826,6 +5308,15 @@
           "path": null
         },
         {
+          "repo": "wickra-impact",
+          "source": "main",
+          "ref": "221ed8de",
+          "message": "Trusted Publishers allows publishing packages to PyPI from automated environments like GitHub Actions without needing to use username/password combinations or API tokens to authenticate with PyPI. Read more: https://docs.pypi.org/trusted-publishers",
+          "job": "Publish to PyPI",
+          "url": "https://github.com/wickra-lib/wickra-impact/actions/runs/52176860511/job/161462459061",
+          "path": null
+        },
+        {
           "repo": "wickra-proof",
           "source": "main",
           "ref": "d06a38b9",
@@ -4913,6 +5404,15 @@
           "message": "Trusted Publishers allows publishing packages to PyPI from automated environments like GitHub Actions without needing to use username/password combinations or API tokens to authenticate with PyPI. Read more: https://docs.pypi.org/trusted-publishers",
           "job": "Publish to PyPI",
           "url": "https://github.com/wickra-lib/wickra-xray/actions/runs/52167085708/job/161391420471",
+          "path": null
+        },
+        {
+          "repo": "wickra-zk",
+          "source": "main",
+          "ref": "59af4499",
+          "message": "Trusted Publishers allows publishing packages to PyPI from automated environments like GitHub Actions without needing to use username/password combinations or API tokens to authenticate with PyPI. Read more: https://docs.pypi.org/trusted-publishers",
+          "job": "Publish to PyPI",
+          "url": "https://github.com/wickra-lib/wickra-zk/actions/runs/52212703523/job/161505892889",
           "path": null
         }
       ]
@@ -5231,15 +5731,6 @@
         },
         {
           "repo": "wickra-zk",
-          "source": "main",
-          "ref": "59af4499",
-          "message": "[404] <https://docs.wickra.org/Releases-and-Supply-Chain> (at 32:1) | Rejected status code: 404 Not Found",
-          "job": "External links (non-blocking)",
-          "url": "https://github.com/wickra-lib/wickra-zk/actions/runs/52212323399/job/161458874357",
-          "path": null
-        },
-        {
-          "repo": "wickra-zk",
           "source": "pr#125",
           "ref": "ea6f0052",
           "message": "[404] <https://docs.wickra.org/Releases-and-Supply-Chain> (at 32:1) | Rejected status code: 404 Not Found",
@@ -5295,6 +5786,136 @@
       ]
     },
     {
+      "message": "[404] <https://backtest.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+      "repos": [
+        "wickra-backtest-site"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-backtest-site",
+          "source": "pr#34",
+          "ref": "e9e3b4a2",
+          "message": "[404] <https://backtest.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-backtest-site/actions/runs/52230011964/job/161515460152",
+          "path": null
+        },
+        {
+          "repo": "wickra-backtest-site",
+          "source": "pr#34",
+          "ref": "e9e3b4a2",
+          "message": "[404] <https://backtest.wickra.org/og-card.jpg> (at 69:48) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-backtest-site/actions/runs/52230011964/job/161515460152",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "[404] <https://benchmark.wickra.org/og-card.jpg> (at 71:49) | Rejected status code: 404 Not Found",
+      "repos": [
+        "wickra-benchmark-site"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-benchmark-site",
+          "source": "pr#16",
+          "ref": "a63d2da2",
+          "message": "[404] <https://benchmark.wickra.org/og-card.jpg> (at 71:49) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-benchmark-site/actions/runs/52230012061/job/161515460179",
+          "path": null
+        },
+        {
+          "repo": "wickra-benchmark-site",
+          "source": "pr#16",
+          "ref": "a63d2da2",
+          "message": "[404] <https://benchmark.wickra.org/og-card.jpg> (at 65:48) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-benchmark-site/actions/runs/52230012061/job/161515460179",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "[404] <https://compile.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+      "repos": [
+        "wickra-compile-site"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-compile-site",
+          "source": "pr#19",
+          "ref": "d4adb3f4",
+          "message": "[404] <https://compile.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-compile-site/actions/runs/52230012035/job/161515460137",
+          "path": null
+        },
+        {
+          "repo": "wickra-compile-site",
+          "source": "pr#19",
+          "ref": "d4adb3f4",
+          "message": "[404] <https://compile.wickra.org/og-card.jpg> (at 69:48) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-compile-site/actions/runs/52230012035/job/161515460137",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "[404] <https://copilot.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+      "repos": [
+        "wickra-copilot-site"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-copilot-site",
+          "source": "pr#30",
+          "ref": "094b523e",
+          "message": "[404] <https://copilot.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-copilot-site/actions/runs/52230028074/job/161515509859",
+          "path": null
+        },
+        {
+          "repo": "wickra-copilot-site",
+          "source": "pr#30",
+          "ref": "094b523e",
+          "message": "[404] <https://copilot.wickra.org/og-card.jpg> (at 69:48) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-copilot-site/actions/runs/52230028074/job/161515509859",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "[404] <https://darwin.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+      "repos": [
+        "wickra-darwin-site"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-darwin-site",
+          "source": "pr#18",
+          "ref": "ead138cb",
+          "message": "[404] <https://darwin.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-darwin-site/actions/runs/52230028007/job/161515509563",
+          "path": null
+        },
+        {
+          "repo": "wickra-darwin-site",
+          "source": "pr#18",
+          "ref": "ead138cb",
+          "message": "[404] <https://darwin.wickra.org/og-card.jpg> (at 69:48) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-darwin-site/actions/runs/52230028007/job/161515509563",
+          "path": null
+        }
+      ]
+    },
+    {
       "message": "[404] <https://docs.wickra.org/Wickra-vs-TA-Lib> (at 150:1) | Rejected status code: 404 Not Found",
       "repos": [
         "wickra"
@@ -5321,27 +5942,495 @@
       ]
     },
     {
-      "message": "[403] <https://wickra-lib.r-universe.dev/> (at 39:3) | Rejected status code: 403 Forbidden",
+      "message": "[404] <https://embed.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+      "repos": [
+        "wickra-embed-site"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-embed-site",
+          "source": "pr#19",
+          "ref": "6d98d059",
+          "message": "[404] <https://embed.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-embed-site/actions/runs/52230027960/job/161515509330",
+          "path": null
+        },
+        {
+          "repo": "wickra-embed-site",
+          "source": "pr#19",
+          "ref": "6d98d059",
+          "message": "[404] <https://embed.wickra.org/og-card.jpg> (at 69:48) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-embed-site/actions/runs/52230027960/job/161515509330",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "[404] <https://exchange.wickra.org/og-card.jpg> (at 78:49) | Rejected status code: 404 Not Found",
+      "repos": [
+        "wickra-exchange-site"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-exchange-site",
+          "source": "pr#32",
+          "ref": "d3c0a80b",
+          "message": "[404] <https://exchange.wickra.org/og-card.jpg> (at 78:49) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-exchange-site/actions/runs/52230044301/job/161515560856",
+          "path": null
+        },
+        {
+          "repo": "wickra-exchange-site",
+          "source": "pr#32",
+          "ref": "d3c0a80b",
+          "message": "[404] <https://exchange.wickra.org/og-card.jpg> (at 72:48) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-exchange-site/actions/runs/52230044301/job/161515560856",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "[404] <https://feature-store.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+      "repos": [
+        "wickra-feature-store-site"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-feature-store-site",
+          "source": "pr#18",
+          "ref": "717b4902",
+          "message": "[404] <https://feature-store.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-feature-store-site/actions/runs/52230044023/job/161515559439",
+          "path": null
+        },
+        {
+          "repo": "wickra-feature-store-site",
+          "source": "pr#18",
+          "ref": "717b4902",
+          "message": "[404] <https://feature-store.wickra.org/og-card.jpg> (at 69:48) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-feature-store-site/actions/runs/52230044023/job/161515559439",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "[404] <https://genome.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+      "repos": [
+        "wickra-genome-site"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-genome-site",
+          "source": "pr#18",
+          "ref": "38c0a62a",
+          "message": "[404] <https://genome.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-genome-site/actions/runs/52230046011/job/161515565133",
+          "path": null
+        },
+        {
+          "repo": "wickra-genome-site",
+          "source": "pr#18",
+          "ref": "38c0a62a",
+          "message": "[404] <https://genome.wickra.org/og-card.jpg> (at 69:48) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-genome-site/actions/runs/52230046011/job/161515565133",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "[404] <https://gym.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
       "repos": [
         "wickra-gym-site"
       ],
       "hits": [
         {
           "repo": "wickra-gym-site",
-          "source": "main",
-          "ref": "b7ec1d1b",
-          "message": "[403] <https://wickra-lib.r-universe.dev/> (at 39:3) | Rejected status code: 403 Forbidden",
+          "source": "pr#16",
+          "ref": "ba56fa43",
+          "message": "[404] <https://gym.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-gym-site/actions/runs/50825954815/job/156860449784",
+          "url": "https://github.com/wickra-lib/wickra-gym-site/actions/runs/52230063914/job/161515614400",
           "path": null
         },
         {
           "repo": "wickra-gym-site",
-          "source": "main",
-          "ref": "b7ec1d1b",
-          "message": "[403] <https://wickra-lib.r-universe.dev/> (at 121:40) | Rejected status code: 403 Forbidden",
+          "source": "pr#16",
+          "ref": "ba56fa43",
+          "message": "[404] <https://gym.wickra.org/og-card.jpg> (at 69:48) | Rejected status code: 404 Not Found",
           "job": "External links (lychee)",
-          "url": "https://github.com/wickra-lib/wickra-gym-site/actions/runs/50825954815/job/156860449784",
+          "url": "https://github.com/wickra-lib/wickra-gym-site/actions/runs/52230063914/job/161515614400",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "[404] <https://impact.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+      "repos": [
+        "wickra-impact-site"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-impact-site",
+          "source": "pr#18",
+          "ref": "e202b288",
+          "message": "[404] <https://impact.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-impact-site/actions/runs/52230067286/job/161515624745",
+          "path": null
+        },
+        {
+          "repo": "wickra-impact-site",
+          "source": "pr#18",
+          "ref": "e202b288",
+          "message": "[404] <https://impact.wickra.org/og-card.jpg> (at 69:48) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-impact-site/actions/runs/52230067286/job/161515624745",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "[404] <https://pico.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+      "repos": [
+        "wickra-pico-site"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-pico-site",
+          "source": "pr#19",
+          "ref": "970b6c94",
+          "message": "[404] <https://pico.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-pico-site/actions/runs/52230067212/job/161515624172",
+          "path": null
+        },
+        {
+          "repo": "wickra-pico-site",
+          "source": "pr#19",
+          "ref": "970b6c94",
+          "message": "[404] <https://pico.wickra.org/og-card.jpg> (at 69:48) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-pico-site/actions/runs/52230067212/job/161515624172",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "[404] <https://playground.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+      "repos": [
+        "wickra-playground-site"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-playground-site",
+          "source": "pr#16",
+          "ref": "cfcf0b41",
+          "message": "[404] <https://playground.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-playground-site/actions/runs/52230082571/job/161515669413",
+          "path": null
+        },
+        {
+          "repo": "wickra-playground-site",
+          "source": "pr#16",
+          "ref": "cfcf0b41",
+          "message": "[404] <https://playground.wickra.org/og-card.jpg> (at 69:48) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-playground-site/actions/runs/52230082571/job/161515669413",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "[404] <https://proof.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+      "repos": [
+        "wickra-proof-site"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-proof-site",
+          "source": "pr#16",
+          "ref": "df63c994",
+          "message": "[404] <https://proof.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-proof-site/actions/runs/52230086186/job/161515680393",
+          "path": null
+        },
+        {
+          "repo": "wickra-proof-site",
+          "source": "pr#16",
+          "ref": "df63c994",
+          "message": "[404] <https://proof.wickra.org/og-card.jpg> (at 69:48) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-proof-site/actions/runs/52230086186/job/161515680393",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "[404] <https://radar.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+      "repos": [
+        "wickra-radar-site"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-radar-site",
+          "source": "pr#32",
+          "ref": "fd23fc79",
+          "message": "[404] <https://radar.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-radar-site/actions/runs/52230087452/job/161515684382",
+          "path": null
+        },
+        {
+          "repo": "wickra-radar-site",
+          "source": "pr#32",
+          "ref": "fd23fc79",
+          "message": "[404] <https://radar.wickra.org/og-card.jpg> (at 69:48) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-radar-site/actions/runs/52230087452/job/161515684382",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "[404] <https://screener.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+      "repos": [
+        "wickra-screener-site"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-screener-site",
+          "source": "pr#32",
+          "ref": "46995ec9",
+          "message": "[404] <https://screener.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-screener-site/actions/runs/52230102746/job/161515727749",
+          "path": null
+        },
+        {
+          "repo": "wickra-screener-site",
+          "source": "pr#32",
+          "ref": "46995ec9",
+          "message": "[404] <https://screener.wickra.org/og-card.jpg> (at 69:48) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-screener-site/actions/runs/52230102746/job/161515727749",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "[404] <https://shazam.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+      "repos": [
+        "wickra-shazam-site"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-shazam-site",
+          "source": "pr#31",
+          "ref": "108ac14b",
+          "message": "[404] <https://shazam.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-shazam-site/actions/runs/52230104487/job/161515733090",
+          "path": null
+        },
+        {
+          "repo": "wickra-shazam-site",
+          "source": "pr#31",
+          "ref": "108ac14b",
+          "message": "[404] <https://shazam.wickra.org/og-card.jpg> (at 69:48) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-shazam-site/actions/runs/52230104487/job/161515733090",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "[404] <https://strategy-ci.wickra.org/og-card.jpg> (at 73:49) | Rejected status code: 404 Not Found",
+      "repos": [
+        "wickra-strategy-ci-site"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-strategy-ci-site",
+          "source": "pr#16",
+          "ref": "ad1199df",
+          "message": "[404] <https://strategy-ci.wickra.org/og-card.jpg> (at 73:49) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-strategy-ci-site/actions/runs/52230106976/job/161515740227",
+          "path": null
+        },
+        {
+          "repo": "wickra-strategy-ci-site",
+          "source": "pr#16",
+          "ref": "ad1199df",
+          "message": "[404] <https://strategy-ci.wickra.org/og-card.jpg> (at 67:48) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-strategy-ci-site/actions/runs/52230106976/job/161515740227",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "[404] <https://synth.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+      "repos": [
+        "wickra-synth-site"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-synth-site",
+          "source": "pr#19",
+          "ref": "5f26170c",
+          "message": "[404] <https://synth.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-synth-site/actions/runs/52230119225/job/161515777830",
+          "path": null
+        },
+        {
+          "repo": "wickra-synth-site",
+          "source": "pr#19",
+          "ref": "5f26170c",
+          "message": "[404] <https://synth.wickra.org/og-card.jpg> (at 69:48) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-synth-site/actions/runs/52230119225/job/161515777830",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "[404] <https://timemachine.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+      "repos": [
+        "wickra-timemachine-site"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-timemachine-site",
+          "source": "pr#18",
+          "ref": "0bfbf513",
+          "message": "[404] <https://timemachine.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-timemachine-site/actions/runs/52230123897/job/161515791744",
+          "path": null
+        },
+        {
+          "repo": "wickra-timemachine-site",
+          "source": "pr#18",
+          "ref": "0bfbf513",
+          "message": "[404] <https://timemachine.wickra.org/og-card.jpg> (at 69:48) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-timemachine-site/actions/runs/52230123897/job/161515791744",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "[404] <https://verify.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+      "repos": [
+        "wickra-verify-site"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-verify-site",
+          "source": "pr#16",
+          "ref": "ab701834",
+          "message": "[404] <https://verify.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-verify-site/actions/runs/52230136444/job/161515831684",
+          "path": null
+        },
+        {
+          "repo": "wickra-verify-site",
+          "source": "pr#16",
+          "ref": "ab701834",
+          "message": "[404] <https://verify.wickra.org/og-card.jpg> (at 69:48) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-verify-site/actions/runs/52230136444/job/161515831684",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "[404] <https://wickra.org/og-card.jpg> (at 116:49) | Rejected status code: 404 Not Found",
+      "repos": [
+        "webpage"
+      ],
+      "hits": [
+        {
+          "repo": "webpage",
+          "source": "pr#95",
+          "ref": "32a70d17",
+          "message": "[404] <https://wickra.org/og-card.jpg> (at 116:49) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/webpage/actions/runs/52229737508/job/161514592197",
+          "path": null
+        },
+        {
+          "repo": "webpage",
+          "source": "pr#95",
+          "ref": "32a70d17",
+          "message": "[404] <https://wickra.org/og-card.jpg> (at 110:48) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/webpage/actions/runs/52229737508/job/161514592197",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "[404] <https://xray.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+      "repos": [
+        "wickra-xray-site"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-xray-site",
+          "source": "pr#34",
+          "ref": "35a86302",
+          "message": "[404] <https://xray.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-xray-site/actions/runs/52230137699/job/161515835603",
+          "path": null
+        },
+        {
+          "repo": "wickra-xray-site",
+          "source": "pr#34",
+          "ref": "35a86302",
+          "message": "[404] <https://xray.wickra.org/og-card.jpg> (at 69:48) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-xray-site/actions/runs/52230137699/job/161515835603",
+          "path": null
+        }
+      ]
+    },
+    {
+      "message": "[404] <https://zk.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+      "repos": [
+        "wickra-zk-site"
+      ],
+      "hits": [
+        {
+          "repo": "wickra-zk-site",
+          "source": "pr#17",
+          "ref": "e9ad7ecf",
+          "message": "[404] <https://zk.wickra.org/og-card.jpg> (at 75:49) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-zk-site/actions/runs/52230141384/job/161515846806",
+          "path": null
+        },
+        {
+          "repo": "wickra-zk-site",
+          "source": "pr#17",
+          "ref": "e9ad7ecf",
+          "message": "[404] <https://zk.wickra.org/og-card.jpg> (at 69:48) | Rejected status code: 404 Not Found",
+          "job": "External links (lychee)",
+          "url": "https://github.com/wickra-lib/wickra-zk-site/actions/runs/52230141384/job/161515846806",
           "path": null
         }
       ]
