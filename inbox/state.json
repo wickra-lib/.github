@@ -1,9 +1,19 @@
 {
-  "scanned_at": "2026-12-29T00:55:39Z",
+  "scanned_at": "2026-12-29T13:26:59Z",
   "repos": 77,
   "dependabot": [],
   "waiting": 0,
-  "people": [],
+  "people": [
+    {
+      "kind": "issue",
+      "repo": "wickra",
+      "number": 528,
+      "title": "ci: supplemental ABI regression checks",
+      "url": "https://github.com/wickra-lib/wickra/issues/528",
+      "author": "z99wE",
+      "created": "2026-12-29T04:24:39Z"
+    }
+  ],
   "alerts": [
     {
       "repo": "wickra-playground",
