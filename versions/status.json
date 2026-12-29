@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-28T22:49:50Z",
+  "scanned_at": "2026-12-29T04:47:05Z",
   "org": "wickra-lib",
   "token": "GITHUB_TOKEN",
   "skipped": [],
@@ -18,11 +18,13 @@
     {
       "repo": ".github",
       "branch": "main",
-      "sha": "b343c703",
-      "full_sha": "b343c703ab535fa0575609dc98e50681a4a4fe0e",
-      "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2026-12-28T20:06:03Z",
-      "passed": [],
+      "sha": "7ac78c25",
+      "full_sha": "7ac78c2506868187d5c3016966dc6627c4e211cd",
+      "subject": "chore: refresh inbox",
+      "committed_at": "2026-12-29T00:55:41Z",
+      "passed": [
+        "refresh"
+      ],
       "failed": [],
       "running": [
         "refresh"
@@ -38,6 +40,8 @@
       "subject": "deps(npm): bump semver from 7.8.5 to 7.8.6 (#98)",
       "committed_at": "2026-12-28T06:59:10Z",
       "passed": [
+        "refresh",
+        "Pull the counts and the released version",
         "refresh",
         "External links (lychee)",
         "Audit workflows",
@@ -329,6 +333,7 @@
       "subject": "SEO: real 404, head metadata, visible intro, robots and llms.txt (#28)",
       "committed_at": "2026-12-28T05:16:36Z",
       "passed": [
+        "Pull the released engine versions",
         "External links (lychee)",
         "Pull the released engine versions",
         "Cloudflare Pages",
@@ -349,6 +354,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T11:43:02Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "External links (lychee)",
         "Audit workflows",
@@ -496,6 +503,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T06:39:16Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "External links (lychee)",
         "Audit workflows",
@@ -646,6 +655,8 @@
       "committed_at": "2026-12-28T11:45:21Z",
       "passed": [
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -793,6 +804,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T11:43:17Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "External links (lychee)",
         "Audit workflows",
@@ -943,6 +956,8 @@
       "committed_at": "2026-12-28T08:12:14Z",
       "passed": [
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -961,6 +976,8 @@
       "subject": "deps(npm): bump semver from 7.8.5 to 7.8.6 (#134)",
       "committed_at": "2026-12-28T06:59:17Z",
       "passed": [
+        "refresh",
+        "Pull the counts and the released version",
         "refresh",
         "External links (lychee)",
         "Audit workflows",
@@ -1054,6 +1071,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T06:32:14Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "External links (lychee)",
         "Audit workflows",
@@ -1208,6 +1227,8 @@
       "committed_at": "2026-12-28T06:18:07Z",
       "passed": [
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -1359,6 +1380,8 @@
       "committed_at": "2026-12-28T08:10:40Z",
       "passed": [
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -1507,6 +1530,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T11:45:39Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "External links (lychee)",
         "Audit workflows",
@@ -1672,6 +1697,8 @@
       "committed_at": "2026-12-28T06:33:24Z",
       "passed": [
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -1821,6 +1848,8 @@
       "committed_at": "2026-12-28T08:02:59Z",
       "passed": [
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -1854,6 +1883,8 @@
       "subject": "SEO: real 404, head metadata, visible intro, robots and llms.txt (#33)",
       "committed_at": "2026-12-28T05:16:37Z",
       "passed": [
+        "refresh",
+        "Pull the released engine versions and the indicator count",
         "refresh",
         "External links (lychee)",
         "Pull the released engine versions and the indicator count",
@@ -1929,6 +1960,8 @@
       "committed_at": "2026-12-28T08:02:42Z",
       "passed": [
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -1947,6 +1980,8 @@
       "subject": "SEO: real 404, head metadata, visible intro, robots and llms.txt (#48)",
       "committed_at": "2026-12-28T05:16:37Z",
       "passed": [
+        "Build and prove the wheel",
+        "Pull the released engine versions",
         "External links (lychee)",
         "Audit workflows",
         "Build and prove the wheel",
@@ -1974,6 +2009,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T11:44:16Z",
       "passed": [
+        "refresh",
+        "Pull the indicator counts",
         "refresh",
         "External links (lychee)",
         "Audit workflows",
@@ -2125,6 +2162,8 @@
       "committed_at": "2026-12-28T06:29:36Z",
       "passed": [
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -2273,6 +2312,8 @@
       "committed_at": "2026-12-28T08:01:23Z",
       "passed": [
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -2419,6 +2460,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T06:29:56Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "External links (lychee)",
         "Audit workflows",
@@ -2568,6 +2611,8 @@
       "committed_at": "2026-12-28T06:20:05Z",
       "passed": [
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -2716,6 +2761,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T06:20:36Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "External links (lychee)",
         "Audit workflows",
@@ -2881,6 +2928,8 @@
       "committed_at": "2026-12-28T11:46:06Z",
       "passed": [
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -3035,6 +3084,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T06:13:26Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Counts match their source repositories",
         "refresh",
         "External links (lychee)",
@@ -3186,6 +3237,8 @@
       "committed_at": "2026-12-28T06:37:33Z",
       "passed": [
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -3333,6 +3386,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T09:53:36Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "External links (lychee)",
         "Audit workflows",
@@ -3489,6 +3544,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2026-12-28T06:20:07Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "External links (lychee)",
         "Audit workflows",
@@ -3647,6 +3704,8 @@
       "committed_at": "2026-12-28T11:43:31Z",
       "passed": [
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "External links (lychee)",
         "Audit workflows",
         "Pull the released version and the indicator counts",
@@ -3677,16 +3736,16 @@
     {
       "kind": "actions",
       "repo": ".github",
-      "id": 52402408731,
+      "id": 52451206679,
       "attempt": 1,
       "name": "Refresh main status",
       "title": "Refresh main status",
       "event": "schedule",
       "branch": "main",
-      "sha": "b343c703",
+      "sha": "7ac78c25",
       "status": "in_progress",
-      "started_at": "2026-12-28T22:48:47Z",
-      "url": "https://github.com/wickra-lib/.github/actions/runs/52402408731",
+      "started_at": "2026-12-29T04:46:05Z",
+      "url": "https://github.com/wickra-lib/.github/actions/runs/52451206679",
       "stranded": false
     },
     {
