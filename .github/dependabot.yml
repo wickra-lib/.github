@@ -1,36 +1,33 @@
 version: 2
+
+# One pull request a month for the whole repository: every entry below joins the group `all`. The schedule and the
+# commit message are the group's -- GitHub refuses a commit-message or a limit in an entry of a group -- and what an
+# entry leaves out is said there by its `ignore`. An entry with a limit of 0 stays outside: security updates alone.
+multi-ecosystem-groups:
+  all:
+    schedule:
+      interval: monthly
+      time: "06:00"
+      timezone: "Etc/UTC"
+    commit-message:
+      prefix: "deps(all)"
+
 updates:
   # The renderers this repository runs: sharp and resvg draw the banner, the
   # star-history charts and the badge snapshots.
   - package-ecosystem: npm
     directory: "/"
-    schedule:
-      interval: monthly
-      time: "06:00"
-      timezone: "Etc/UTC"
-    open-pull-requests-limit: 10
+    multi-ecosystem-group: all
+    patterns: ["*"]
     cooldown:
       default-days: 7
-    commit-message:
-      prefix: "deps(npm)"
-    groups:
-      site:
-        patterns: ["*"]
 
   # The 8 workflows here (banner, indicator-count, links, refresh-badges,
   # refresh-inbox, refresh-social, refresh-versions, zizmor) pin their actions
   # by full SHA, which only something watching them will ever move.
   - package-ecosystem: github-actions
     directory: "/"
-    schedule:
-      interval: monthly
-      time: "06:00"
-      timezone: "Etc/UTC"
-    open-pull-requests-limit: 10
+    multi-ecosystem-group: all
+    patterns: ["*"]
     cooldown:
       default-days: 7
-    commit-message:
-      prefix: "deps(actions)"
-    groups:
-      github-actions:
-        patterns: ["*"]
