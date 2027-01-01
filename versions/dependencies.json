@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-28T12:31:50Z",
+  "scanned_at": "2027-01-01T20:32:17Z",
   "owner": "wickra-lib",
   "stats": {
     "cargo": {
@@ -1254,8 +1254,8 @@
           "ark-ff-macros 0.5.0",
           "ark-r1cs-std 0.5.0",
           "ark-serialize 0.5.0",
-          "risc0-groth16 3.0.6",
-          "risc0-zkvm 3.1.0"
+          "risc0-groth16 3.0.7",
+          "risc0-zkvm 3.2.0"
         ]
       },
       "held": [
@@ -1264,8 +1264,8 @@
         "ark-ff-macros 0.5.0",
         "ark-r1cs-std 0.5.0",
         "ark-serialize 0.5.0",
-        "risc0-groth16 3.0.6",
-        "risc0-zkvm 3.1.0"
+        "risc0-groth16 3.0.7",
+        "risc0-zkvm 3.2.0"
       ]
     },
     {
@@ -1281,12 +1281,12 @@
         ],
         "wickra-zk": [
           "addr2line 0.24.2",
-          "risc0-zkvm 3.1.0"
+          "risc0-zkvm 3.2.0"
         ]
       },
       "held": [
         "addr2line 0.24.2",
-        "risc0-zkvm 3.1.0"
+        "risc0-zkvm 3.2.0"
       ]
     },
     {
@@ -1373,15 +1373,15 @@
           "termwiz 0.23.3"
         ],
         "wickra-zk": [
-          "risc0-circuit-recursion 4.1.0",
-          "risc0-circuit-recursion-control-zkrs 4.1.0",
-          "risc0-circuit-recursion-zkrs 4.1.0"
+          "risc0-circuit-recursion 4.2.0",
+          "risc0-circuit-recursion-control-zkrs 4.2.0",
+          "risc0-circuit-recursion-zkrs 4.2.0"
         ]
       },
       "held": [
-        "risc0-circuit-recursion 4.1.0",
-        "risc0-circuit-recursion-control-zkrs 4.1.0",
-        "risc0-circuit-recursion-zkrs 4.1.0"
+        "risc0-circuit-recursion 4.2.0",
+        "risc0-circuit-recursion-control-zkrs 4.2.0",
+        "risc0-circuit-recursion-zkrs 4.2.0"
       ],
       "family": [
         "phf",
@@ -1991,19 +1991,19 @@
         "wickra-zk": [
           "ark-crypto-primitives 0.5.1",
           "risc0-build-kernel 2.0.1",
-          "risc0-circuit-recursion 4.1.0",
+          "risc0-circuit-recursion 4.2.0",
           "risc0-zkp 3.0.6",
-          "risc0-zkvm 3.1.0",
-          "rzup 0.5.2"
+          "risc0-zkvm 3.2.0",
+          "rzup 0.6.1"
         ]
       },
       "held": [
         "ark-crypto-primitives 0.5.1",
         "risc0-build-kernel 2.0.1",
-        "risc0-circuit-recursion 4.1.0",
+        "risc0-circuit-recursion 4.2.0",
         "risc0-zkp 3.0.6",
-        "risc0-zkvm 3.1.0",
-        "rzup 0.5.2"
+        "risc0-zkvm 3.2.0",
+        "rzup 0.6.1"
       ]
     },
     {
@@ -2152,11 +2152,11 @@
           "ratatui-widgets 0.3.2"
         ],
         "wickra-zk": [
-          "rzup 0.5.2"
+          "rzup 0.6.1"
         ]
       },
       "held": [
-        "rzup 0.5.2"
+        "rzup 0.6.1"
       ]
     },
     {
@@ -75352,7 +75352,7 @@
         "name": "addr2line",
         "version": "0.24.2",
         "requiredBy": [
-          "risc0-zkvm 3.1.0"
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
@@ -75470,14 +75470,14 @@
           "prost-derive 0.13.5",
           "puffin 0.19.1",
           "risc0-binfmt 3.0.6",
-          "risc0-build 3.0.7",
-          "risc0-circuit-keccak 4.1.0",
-          "risc0-circuit-recursion 4.1.0",
-          "risc0-circuit-rv32im 4.1.0",
-          "risc0-groth16 3.0.6",
+          "risc0-build 3.0.8",
+          "risc0-circuit-keccak 4.2.0",
+          "risc0-circuit-recursion 4.2.0",
+          "risc0-circuit-rv32im 4.2.0",
+          "risc0-groth16 3.0.7",
           "risc0-sys 1.5.1",
           "risc0-zkp 3.0.6",
-          "risc0-zkvm 3.1.0"
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
@@ -75495,7 +75495,7 @@
         "name": "ark-bn254",
         "version": "0.5.0",
         "requiredBy": [
-          "risc0-groth16 3.0.6"
+          "risc0-groth16 3.0.7"
         ]
       },
       {
@@ -75526,7 +75526,7 @@
           "ark-crypto-primitives 0.5.1",
           "ark-groth16 0.5.0",
           "ark-r1cs-std 0.5.0",
-          "risc0-groth16 3.0.6"
+          "risc0-groth16 3.0.7"
         ]
       },
       {
@@ -75543,7 +75543,7 @@
           "ark-r1cs-std 0.5.0",
           "ark-relations 0.5.1",
           "ark-snark 0.5.1",
-          "risc0-groth16 3.0.6"
+          "risc0-groth16 3.0.7"
         ]
       },
       {
@@ -75570,7 +75570,7 @@
         "name": "ark-groth16",
         "version": "0.5.0",
         "requiredBy": [
-          "risc0-groth16 3.0.6"
+          "risc0-groth16 3.0.7"
         ]
       },
       {
@@ -75616,7 +75616,7 @@
           "ark-groth16 0.5.0",
           "ark-poly 0.5.0",
           "ark-snark 0.5.1",
-          "risc0-groth16 3.0.6"
+          "risc0-groth16 3.0.7"
         ]
       },
       {
@@ -75740,7 +75740,7 @@
         "name": "bincode",
         "version": "1.3.3",
         "requiredBy": [
-          "risc0-zkvm 3.1.0"
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
@@ -75758,7 +75758,7 @@
         "name": "bit-vec",
         "version": "0.8.0",
         "requiredBy": [
-          "risc0-circuit-rv32im 4.1.0"
+          "risc0-circuit-rv32im 4.2.0"
         ]
       },
       {
@@ -75848,7 +75848,7 @@
         "name": "bonsai-sdk",
         "version": "1.4.3",
         "requiredBy": [
-          "risc0-zkvm 3.1.0"
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
@@ -75860,7 +75860,7 @@
           "bit-vec 0.10.2",
           "risc0-binfmt 3.0.6",
           "risc0-zkp 3.0.6",
-          "risc0-zkvm 3.1.0",
+          "risc0-zkvm 3.2.0",
           "ruint 1.21.1"
         ]
       },
@@ -75898,13 +75898,13 @@
         "version": "1.25.2",
         "requiredBy": [
           "risc0-binfmt 3.0.6",
-          "risc0-circuit-keccak 4.1.0",
-          "risc0-circuit-recursion 4.1.0",
-          "risc0-circuit-rv32im 4.1.0",
+          "risc0-circuit-keccak 4.2.0",
+          "risc0-circuit-recursion 4.2.0",
+          "risc0-circuit-rv32im 4.2.0",
           "risc0-core 3.0.2",
-          "risc0-groth16 3.0.6",
+          "risc0-groth16 3.0.7",
           "risc0-zkp 3.0.6",
-          "risc0-zkvm 3.1.0",
+          "risc0-zkvm 3.2.0",
           "risc0-zkvm-platform 2.2.3",
           "safe_arch 0.7.4",
           "wide 0.7.33"
@@ -75929,7 +75929,7 @@
           "hash32 0.2.1",
           "merlin 3.0.0",
           "puffin 0.19.1",
-          "risc0-circuit-rv32im 4.1.0"
+          "risc0-circuit-rv32im 4.2.0"
         ]
       },
       {
@@ -75948,7 +75948,7 @@
           "quinn 0.11.12",
           "quinn-proto 0.11.19",
           "reqwest 0.12.28",
-          "risc0-zkvm 3.1.0",
+          "risc0-zkvm 3.2.0",
           "tokio 1.54.1",
           "tokio-util 0.7.20",
           "tower-http 0.6.11"
@@ -75978,7 +75978,7 @@
         "name": "cargo_metadata",
         "version": "0.19.2",
         "requiredBy": [
-          "risc0-build 3.0.7"
+          "risc0-build 3.0.8"
         ]
       },
       {
@@ -76004,8 +76004,8 @@
           "nvtx 1.3.0",
           "ring 0.17.14",
           "risc0-build-kernel 2.0.1",
-          "risc0-circuit-keccak-sys 4.1.0",
-          "risc0-circuit-rv32im-sys 4.1.0"
+          "risc0-circuit-keccak-sys 4.2.0",
+          "risc0-circuit-rv32im-sys 4.2.0"
         ]
       },
       {
@@ -76032,10 +76032,10 @@
           "parking_lot_core 0.9.12",
           "puffin 0.19.1",
           "ring 0.17.14",
-          "risc0-circuit-keccak 4.1.0",
-          "risc0-circuit-recursion 4.1.0",
-          "risc0-circuit-rv32im 4.1.0",
-          "risc0-groth16 3.0.6",
+          "risc0-circuit-keccak 4.2.0",
+          "risc0-circuit-recursion 4.2.0",
+          "risc0-circuit-rv32im 4.2.0",
+          "risc0-groth16 3.0.7",
           "risc0-zkp 3.0.6",
           "risc0-zkvm-platform 2.2.3",
           "sha2 0.10.9",
@@ -76110,7 +76110,7 @@
         "requiredBy": [
           "codspeed-criterion-compat 5.0.3",
           "codspeed-criterion-compat-walltime 5.0.3",
-          "wickra-zk 0.2.4"
+          "wickra-zk 0.2.5"
         ]
       },
       {
@@ -76165,7 +76165,7 @@
         "name": "codspeed-criterion-compat",
         "version": "5.0.3",
         "requiredBy": [
-          "wickra-zk-bench 0.2.4"
+          "wickra-zk-bench 0.2.5"
         ]
       },
       {
@@ -76467,7 +76467,7 @@
         "name": "derive_builder",
         "version": "0.20.2",
         "requiredBy": [
-          "risc0-build 3.0.7"
+          "risc0-build 3.0.8"
         ]
       },
       {
@@ -76495,10 +76495,10 @@
         "version": "2.1.1",
         "requiredBy": [
           "risc0-binfmt 3.0.6",
-          "risc0-circuit-keccak-sys 4.1.0",
-          "risc0-circuit-rv32im 4.1.0",
-          "risc0-circuit-rv32im-sys 4.1.0",
-          "risc0-zkvm 3.1.0"
+          "risc0-circuit-keccak-sys 4.2.0",
+          "risc0-circuit-rv32im 4.2.0",
+          "risc0-circuit-rv32im-sys 4.2.0",
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
@@ -76541,7 +76541,7 @@
         "name": "dirs",
         "version": "6.0.0",
         "requiredBy": [
-          "risc0-build 3.0.7"
+          "risc0-build 3.0.8"
         ]
       },
       {
@@ -76574,7 +76574,7 @@
         "name": "docker-generate",
         "version": "0.1.3",
         "requiredBy": [
-          "risc0-build 3.0.7"
+          "risc0-build 3.0.8"
         ]
       },
       {
@@ -76637,7 +76637,7 @@
         "version": "0.7.4",
         "requiredBy": [
           "risc0-binfmt 3.0.6",
-          "risc0-zkvm 3.1.0"
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
@@ -76673,8 +76673,8 @@
         "name": "enum-map",
         "version": "2.7.3",
         "requiredBy": [
-          "risc0-circuit-rv32im 4.1.0",
-          "risc0-zkvm 3.1.0"
+          "risc0-circuit-rv32im 4.2.0",
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
@@ -76977,8 +76977,8 @@
         "version": "0.7.10",
         "requiredBy": [
           "gdbstub_arch 0.3.3",
-          "risc0-circuit-rv32im 4.1.0",
-          "risc0-zkvm 3.1.0"
+          "risc0-circuit-rv32im 4.2.0",
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
@@ -76987,8 +76987,8 @@
         "name": "gdbstub_arch",
         "version": "0.3.3",
         "requiredBy": [
-          "risc0-circuit-rv32im 4.1.0",
-          "risc0-zkvm 3.1.0"
+          "risc0-circuit-rv32im 4.2.0",
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
@@ -77043,7 +77043,7 @@
         "version": "0.31.1",
         "requiredBy": [
           "addr2line 0.24.2",
-          "risc0-zkvm 3.1.0"
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
@@ -77053,9 +77053,9 @@
         "version": "0.3.4",
         "requiredBy": [
           "codspeed 5.0.3",
-          "risc0-circuit-keccak-sys 4.1.0",
-          "risc0-circuit-recursion-sys 4.1.0",
-          "risc0-circuit-rv32im-sys 4.1.0"
+          "risc0-circuit-keccak-sys 4.2.0",
+          "risc0-circuit-recursion-sys 4.2.0",
+          "risc0-circuit-rv32im-sys 4.2.0"
         ]
       },
       {
@@ -77159,12 +77159,12 @@
         "name": "hex",
         "version": "0.4.3",
         "requiredBy": [
-          "risc0-build 3.0.7",
+          "risc0-build 3.0.8",
           "risc0-build-kernel 2.0.1",
-          "risc0-groth16 3.0.6",
+          "risc0-groth16 3.0.7",
           "risc0-zkp 3.0.6",
-          "risc0-zkvm 3.1.0",
-          "rzup 0.5.2",
+          "risc0-zkvm 3.2.0",
+          "rzup 0.6.1",
           "serde_with 3.25.0"
         ]
       },
@@ -77612,8 +77612,8 @@
         "version": "0.1.6",
         "requiredBy": [
           "merlin 3.0.0",
-          "risc0-circuit-keccak 4.1.0",
-          "risc0-zkvm 3.1.0"
+          "risc0-circuit-keccak 4.2.0",
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
@@ -77622,8 +77622,8 @@
         "name": "lazy-regex",
         "version": "3.6.2",
         "requiredBy": [
-          "risc0-circuit-recursion 4.1.0",
-          "risc0-zkvm 3.1.0"
+          "risc0-circuit-recursion 4.2.0",
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
@@ -77702,10 +77702,10 @@
         "name": "liblzma",
         "version": "0.4.9",
         "requiredBy": [
-          "risc0-circuit-keccak 4.1.0",
-          "risc0-circuit-recursion 4.1.0",
-          "risc0-circuit-recursion-control-zkrs 4.1.0",
-          "risc0-circuit-recursion-zkrs 4.1.0"
+          "risc0-circuit-keccak 4.2.0",
+          "risc0-circuit-recursion 4.2.0",
+          "risc0-circuit-recursion-control-zkrs 4.2.0",
+          "risc0-circuit-recursion-zkrs 4.2.0"
         ]
       },
       {
@@ -77808,7 +77808,7 @@
         "name": "malachite",
         "version": "0.4.22",
         "requiredBy": [
-          "risc0-circuit-rv32im 4.1.0"
+          "risc0-circuit-rv32im 4.2.0"
         ]
       },
       {
@@ -77929,7 +77929,7 @@
         "name": "metal",
         "version": "0.29.0",
         "requiredBy": [
-          "risc0-circuit-recursion 4.1.0",
+          "risc0-circuit-recursion 4.2.0",
           "risc0-zkp 3.0.6"
         ]
       },
@@ -77966,7 +77966,7 @@
         "name": "napi",
         "version": "3.16.3",
         "requiredBy": [
-          "wickra-zk-node 0.2.4"
+          "wickra-zk-node 0.2.5"
         ]
       },
       {
@@ -77976,7 +77976,7 @@
         "version": "2.7.0",
         "requiredBy": [
           "napi 3.16.3",
-          "wickra-zk-node 0.2.4"
+          "wickra-zk-node 0.2.5"
         ]
       },
       {
@@ -77985,7 +77985,7 @@
         "name": "napi-derive",
         "version": "3.7.2",
         "requiredBy": [
-          "wickra-zk-node 0.2.4"
+          "wickra-zk-node 0.2.5"
         ]
       },
       {
@@ -78063,8 +78063,8 @@
           "ark-ff-macros 0.5.0",
           "ark-r1cs-std 0.5.0",
           "ark-serialize 0.5.0",
-          "risc0-groth16 3.0.6",
-          "risc0-zkvm 3.1.0"
+          "risc0-groth16 3.0.7",
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
@@ -78101,7 +78101,7 @@
         "name": "num-derive",
         "version": "0.4.2",
         "requiredBy": [
-          "risc0-circuit-rv32im 4.1.0"
+          "risc0-circuit-rv32im 4.2.0"
         ]
       },
       {
@@ -78158,9 +78158,9 @@
           "num-iter 0.1.46",
           "plotters 0.3.7",
           "proptest 1.12.0",
-          "risc0-circuit-rv32im 4.1.0",
-          "risc0-groth16 3.0.6",
-          "risc0-zkvm 3.1.0",
+          "risc0-circuit-rv32im 4.2.0",
+          "risc0-groth16 3.0.7",
+          "risc0-zkvm 3.2.0",
           "rsa 0.9.10",
           "statrs 0.18.0"
         ]
@@ -78208,7 +78208,7 @@
         "version": "0.36.7",
         "requiredBy": [
           "addr2line 0.24.2",
-          "risc0-zkvm 3.1.0"
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
@@ -78284,8 +78284,8 @@
         "requiredBy": [
           "ark-ff 0.5.0",
           "metal 0.29.0",
-          "risc0-circuit-keccak 4.1.0",
-          "risc0-circuit-rv32im 4.1.0",
+          "risc0-circuit-keccak 4.2.0",
+          "risc0-circuit-rv32im 4.2.0",
           "risc0-zkp 3.0.6",
           "risc0-zkvm-platform 2.2.3",
           "rrs-lib 0.1.0"
@@ -78327,9 +78327,9 @@
         "name": "phf",
         "version": "0.13.1",
         "requiredBy": [
-          "risc0-circuit-recursion 4.1.0",
-          "risc0-circuit-recursion-control-zkrs 4.1.0",
-          "risc0-circuit-recursion-zkrs 4.1.0"
+          "risc0-circuit-recursion 4.2.0",
+          "risc0-circuit-recursion-control-zkrs 4.2.0",
+          "risc0-circuit-recursion-zkrs 4.2.0"
         ]
       },
       {
@@ -78467,7 +78467,7 @@
         "version": "1.2.0",
         "requiredBy": [
           "risc0-binfmt 3.0.6",
-          "risc0-circuit-rv32im 4.1.0"
+          "risc0-circuit-rv32im 4.2.0"
         ]
       },
       {
@@ -78585,7 +78585,7 @@
         "version": "1.12.0",
         "requiredBy": [
           "ruint 1.21.1",
-          "wickra-zk-host 0.2.4"
+          "wickra-zk-host 0.2.5"
         ]
       },
       {
@@ -78594,7 +78594,7 @@
         "name": "prost",
         "version": "0.13.5",
         "requiredBy": [
-          "risc0-zkvm 3.1.0"
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
@@ -78621,7 +78621,7 @@
         "name": "pyo3",
         "version": "0.30.1",
         "requiredBy": [
-          "wickra-zk-python 0.2.4"
+          "wickra-zk-python 0.2.5"
         ]
       },
       {
@@ -78807,10 +78807,10 @@
         "version": "0.9.5",
         "requiredBy": [
           "risc0-binfmt 3.0.6",
-          "risc0-circuit-recursion 4.1.0",
-          "risc0-circuit-rv32im 4.1.0",
+          "risc0-circuit-recursion 4.2.0",
+          "risc0-circuit-rv32im 4.2.0",
           "risc0-zkp 3.0.6",
-          "risc0-zkvm 3.1.0",
+          "risc0-zkvm 3.2.0",
           "ruint 1.21.1"
         ]
       },
@@ -78919,11 +78919,11 @@
           "codspeed-criterion-compat-walltime 5.0.3",
           "ndarray 0.16.1",
           "risc0-build-kernel 2.0.1",
-          "risc0-circuit-keccak 4.1.0",
-          "risc0-circuit-recursion 4.1.0",
-          "risc0-circuit-rv32im 4.1.0",
+          "risc0-circuit-keccak 4.2.0",
+          "risc0-circuit-recursion 4.2.0",
+          "risc0-circuit-rv32im 4.2.0",
           "risc0-zkp 3.0.6",
-          "risc0-zkvm 3.1.0",
+          "risc0-zkvm 3.2.0",
           "wickra-core 2.2.2"
         ]
       },
@@ -79031,7 +79031,7 @@
         "name": "ringbuffer",
         "version": "0.15.0",
         "requiredBy": [
-          "risc0-circuit-rv32im 4.1.0"
+          "risc0-circuit-rv32im 4.2.0"
         ]
       },
       {
@@ -79040,20 +79040,20 @@
         "name": "risc0-binfmt",
         "version": "3.0.6",
         "requiredBy": [
-          "risc0-build 3.0.7",
-          "risc0-circuit-keccak 4.1.0",
-          "risc0-circuit-rv32im 4.1.0",
-          "risc0-groth16 3.0.6",
-          "risc0-zkvm 3.1.0"
+          "risc0-build 3.0.8",
+          "risc0-circuit-keccak 4.2.0",
+          "risc0-circuit-rv32im 4.2.0",
+          "risc0-groth16 3.0.7",
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "risc0-build",
-        "version": "3.0.7",
+        "version": "3.0.8",
         "requiredBy": [
-          "risc0-zkvm 3.1.0"
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
@@ -79062,9 +79062,9 @@
         "name": "risc0-build-kernel",
         "version": "2.0.1",
         "requiredBy": [
-          "risc0-circuit-keccak-sys 4.1.0",
-          "risc0-circuit-recursion-sys 4.1.0",
-          "risc0-circuit-rv32im-sys 4.1.0",
+          "risc0-circuit-keccak-sys 4.2.0",
+          "risc0-circuit-recursion-sys 4.2.0",
+          "risc0-circuit-rv32im-sys 4.2.0",
           "risc0-sys 1.5.1"
         ]
       },
@@ -79072,73 +79072,73 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "risc0-circuit-keccak",
-        "version": "4.1.0",
+        "version": "4.2.0",
         "requiredBy": [
-          "risc0-zkvm 3.1.0"
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "risc0-circuit-keccak-sys",
-        "version": "4.1.0",
+        "version": "4.2.0",
         "requiredBy": [
-          "risc0-circuit-keccak 4.1.0"
+          "risc0-circuit-keccak 4.2.0"
         ]
       },
       {
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "risc0-circuit-recursion",
-        "version": "4.1.0",
+        "version": "4.2.0",
         "requiredBy": [
-          "risc0-circuit-keccak 4.1.0",
-          "risc0-zkvm 3.1.0"
+          "risc0-circuit-keccak 4.2.0",
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "risc0-circuit-recursion-control-zkrs",
-        "version": "4.1.0",
+        "version": "4.2.0",
         "requiredBy": [
-          "risc0-circuit-recursion 4.1.0"
+          "risc0-circuit-recursion 4.2.0"
         ]
       },
       {
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "risc0-circuit-recursion-sys",
-        "version": "4.1.0",
+        "version": "4.2.0",
         "requiredBy": [
-          "risc0-circuit-recursion 4.1.0"
+          "risc0-circuit-recursion 4.2.0"
         ]
       },
       {
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "risc0-circuit-recursion-zkrs",
-        "version": "4.1.0",
+        "version": "4.2.0",
         "requiredBy": [
-          "risc0-circuit-recursion 4.1.0"
+          "risc0-circuit-recursion 4.2.0"
         ]
       },
       {
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "risc0-circuit-rv32im",
-        "version": "4.1.0",
+        "version": "4.2.0",
         "requiredBy": [
-          "risc0-zkvm 3.1.0"
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "risc0-circuit-rv32im-sys",
-        "version": "4.1.0",
+        "version": "4.2.0",
         "requiredBy": [
-          "risc0-circuit-rv32im 4.1.0"
+          "risc0-circuit-rv32im 4.2.0"
         ]
       },
       {
@@ -79147,24 +79147,24 @@
         "name": "risc0-core",
         "version": "3.0.2",
         "requiredBy": [
-          "risc0-circuit-keccak 4.1.0",
-          "risc0-circuit-keccak-sys 4.1.0",
-          "risc0-circuit-recursion 4.1.0",
-          "risc0-circuit-recursion-sys 4.1.0",
-          "risc0-circuit-rv32im 4.1.0",
-          "risc0-circuit-rv32im-sys 4.1.0",
-          "risc0-groth16 3.0.6",
+          "risc0-circuit-keccak 4.2.0",
+          "risc0-circuit-keccak-sys 4.2.0",
+          "risc0-circuit-recursion 4.2.0",
+          "risc0-circuit-recursion-sys 4.2.0",
+          "risc0-circuit-rv32im 4.2.0",
+          "risc0-circuit-rv32im-sys 4.2.0",
+          "risc0-groth16 3.0.7",
           "risc0-zkp 3.0.6",
-          "risc0-zkvm 3.1.0"
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "risc0-groth16",
-        "version": "3.0.6",
+        "version": "3.0.7",
         "requiredBy": [
-          "risc0-zkvm 3.1.0"
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
@@ -79173,12 +79173,12 @@
         "name": "risc0-sys",
         "version": "1.5.1",
         "requiredBy": [
-          "risc0-circuit-keccak 4.1.0",
-          "risc0-circuit-keccak-sys 4.1.0",
-          "risc0-circuit-recursion 4.1.0",
-          "risc0-circuit-recursion-sys 4.1.0",
-          "risc0-circuit-rv32im 4.1.0",
-          "risc0-circuit-rv32im-sys 4.1.0",
+          "risc0-circuit-keccak 4.2.0",
+          "risc0-circuit-keccak-sys 4.2.0",
+          "risc0-circuit-recursion 4.2.0",
+          "risc0-circuit-recursion-sys 4.2.0",
+          "risc0-circuit-rv32im 4.2.0",
+          "risc0-circuit-rv32im-sys 4.2.0",
           "risc0-zkp 3.0.6"
         ]
       },
@@ -79188,8 +79188,8 @@
         "name": "risc0-zkos-v1compat",
         "version": "2.2.3",
         "requiredBy": [
-          "risc0-build 3.0.7",
-          "risc0-zkvm 3.1.0"
+          "risc0-build 3.0.8",
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
@@ -79199,21 +79199,21 @@
         "version": "3.0.6",
         "requiredBy": [
           "risc0-binfmt 3.0.6",
-          "risc0-build 3.0.7",
-          "risc0-circuit-keccak 4.1.0",
-          "risc0-circuit-recursion 4.1.0",
-          "risc0-circuit-rv32im 4.1.0",
-          "risc0-groth16 3.0.6",
-          "risc0-zkvm 3.1.0"
+          "risc0-build 3.0.8",
+          "risc0-circuit-keccak 4.2.0",
+          "risc0-circuit-recursion 4.2.0",
+          "risc0-circuit-rv32im 4.2.0",
+          "risc0-groth16 3.0.7",
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "risc0-zkvm",
-        "version": "3.1.0",
+        "version": "3.2.0",
         "requiredBy": [
-          "wickra-zk-host 0.2.4"
+          "wickra-zk-host 0.2.5"
         ]
       },
       {
@@ -79223,10 +79223,10 @@
         "version": "2.2.3",
         "requiredBy": [
           "risc0-binfmt 3.0.6",
-          "risc0-build 3.0.7",
+          "risc0-build 3.0.8",
           "risc0-zkos-v1compat 2.2.3",
           "risc0-zkp 3.0.6",
-          "risc0-zkvm 3.1.0"
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
@@ -79235,7 +79235,7 @@
         "name": "rrs-lib",
         "version": "0.1.0",
         "requiredBy": [
-          "risc0-zkvm 3.1.0"
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
@@ -79244,7 +79244,7 @@
         "name": "rsa",
         "version": "0.9.10",
         "requiredBy": [
-          "rzup 0.5.2"
+          "rzup 0.6.1"
         ]
       },
       {
@@ -79272,7 +79272,7 @@
         "version": "0.1.28",
         "requiredBy": [
           "addr2line 0.24.2",
-          "risc0-zkvm 3.1.0"
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
@@ -79385,11 +79385,11 @@
         "ecosystem": "cargo",
         "source": "Cargo.lock",
         "name": "rzup",
-        "version": "0.5.2",
+        "version": "0.6.1",
         "requiredBy": [
-          "risc0-build 3.0.7",
-          "risc0-groth16 3.0.6",
-          "risc0-zkvm 3.1.0"
+          "risc0-build 3.0.8",
+          "risc0-groth16 3.0.7",
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
@@ -79457,10 +79457,10 @@
           "cargo_metadata 0.19.2",
           "napi-derive-backend 8.0.0",
           "risc0-binfmt 3.0.6",
-          "risc0-build 3.0.7",
-          "risc0-zkvm 3.1.0",
+          "risc0-build 3.0.8",
+          "risc0-zkvm 3.2.0",
           "rustc_version 0.4.1",
-          "rzup 0.5.2"
+          "rzup 0.6.1"
         ]
       },
       {
@@ -79487,13 +79487,13 @@
           "postcard 1.2.0",
           "reqwest 0.12.28",
           "risc0-binfmt 3.0.6",
-          "risc0-build 3.0.7",
-          "risc0-circuit-recursion 4.1.0",
-          "risc0-circuit-rv32im 4.1.0",
-          "risc0-groth16 3.0.6",
+          "risc0-build 3.0.8",
+          "risc0-circuit-recursion 4.2.0",
+          "risc0-circuit-rv32im 4.2.0",
+          "risc0-groth16 3.0.7",
           "risc0-zkp 3.0.6",
-          "risc0-zkvm 3.1.0",
-          "rzup 0.5.2",
+          "risc0-zkvm 3.2.0",
+          "rzup 0.6.1",
           "schemars 0.9.0",
           "schemars 1.2.3",
           "semver 1.0.28",
@@ -79508,7 +79508,7 @@
           "url 2.5.9",
           "wickra-backtest-core 0.2.4",
           "wickra-proof-core 0.2.4",
-          "wickra-zk-host 0.2.4"
+          "wickra-zk-host 0.2.5"
         ]
       },
       {
@@ -79564,8 +79564,8 @@
           "codspeed 5.0.3",
           "codspeed-criterion-compat-walltime 5.0.3",
           "reqwest 0.12.28",
-          "risc0-build 3.0.7",
-          "risc0-groth16 3.0.6",
+          "risc0-build 3.0.8",
+          "risc0-groth16 3.0.7",
           "schemars 0.9.0",
           "schemars 1.2.3",
           "serde_with 3.25.0",
@@ -79573,10 +79573,10 @@
           "wickra-backtest-core 0.2.4",
           "wickra-backtest-data 0.2.4",
           "wickra-proof-core 0.2.4",
-          "wickra-zk 0.2.4",
-          "wickra-zk-bench 0.2.4",
-          "wickra-zk-example 0.2.4",
-          "wickra-zk-host 0.2.4"
+          "wickra-zk 0.2.5",
+          "wickra-zk-bench 0.2.5",
+          "wickra-zk-example 0.2.5",
+          "wickra-zk-host 0.2.5"
         ]
       },
       {
@@ -79613,7 +79613,7 @@
         "name": "serde_with",
         "version": "3.25.0",
         "requiredBy": [
-          "rzup 0.5.2"
+          "rzup 0.6.1"
         ]
       },
       {
@@ -79633,10 +79633,10 @@
         "requiredBy": [
           "ark-crypto-primitives 0.5.1",
           "risc0-build-kernel 2.0.1",
-          "risc0-circuit-recursion 4.1.0",
+          "risc0-circuit-recursion 4.2.0",
           "risc0-zkp 3.0.6",
-          "risc0-zkvm 3.1.0",
-          "rzup 0.5.2"
+          "risc0-zkvm 3.2.0",
+          "rzup 0.6.1"
         ]
       },
       {
@@ -79706,7 +79706,7 @@
           "idna 1.1.0",
           "num-bigint-dig 0.8.6",
           "parking_lot_core 0.9.12",
-          "risc0-circuit-rv32im 4.1.0"
+          "risc0-circuit-rv32im 4.2.0"
         ]
       },
       {
@@ -79748,9 +79748,9 @@
         "name": "stability",
         "version": "0.2.1",
         "requiredBy": [
-          "risc0-build 3.0.7",
+          "risc0-build 3.0.8",
           "risc0-zkp 3.0.6",
-          "risc0-zkvm 3.1.0",
+          "risc0-zkvm 3.2.0",
           "risc0-zkvm-platform 2.2.3"
         ]
       },
@@ -79800,7 +79800,7 @@
         "name": "strum",
         "version": "0.27.2",
         "requiredBy": [
-          "rzup 0.5.2"
+          "rzup 0.6.1"
         ]
       },
       {
@@ -79938,8 +79938,8 @@
         "name": "tar",
         "version": "0.4.46",
         "requiredBy": [
-          "risc0-circuit-recursion-control-zkrs 4.1.0",
-          "risc0-circuit-recursion-zkrs 4.1.0"
+          "risc0-circuit-recursion-control-zkrs 4.2.0",
+          "risc0-circuit-recursion-zkrs 4.2.0"
         ]
       },
       {
@@ -79958,12 +79958,12 @@
         "version": "3.27.0",
         "requiredBy": [
           "proptest 1.12.0",
-          "risc0-build 3.0.7",
+          "risc0-build 3.0.8",
           "risc0-build-kernel 2.0.1",
-          "risc0-groth16 3.0.6",
-          "risc0-zkvm 3.1.0",
+          "risc0-groth16 3.0.7",
+          "risc0-zkvm 3.2.0",
           "rusty-fork 0.3.1",
-          "rzup 0.5.2"
+          "rzup 0.6.1"
         ]
       },
       {
@@ -79978,11 +79978,11 @@
           "quinn 0.11.12",
           "quinn-proto 0.11.19",
           "redox_users 0.5.3",
-          "rzup 0.5.2",
+          "rzup 0.6.1",
           "wickra-backtest-core 0.2.4",
           "wickra-core 2.2.2",
           "wickra-proof-core 0.2.4",
-          "wickra-zk-host 0.2.4"
+          "wickra-zk-host 0.2.5"
         ]
       },
       {
@@ -80092,7 +80092,7 @@
         "name": "toml",
         "version": "0.8.23",
         "requiredBy": [
-          "rzup 0.5.2"
+          "rzup 0.6.1"
         ]
       },
       {
@@ -80225,12 +80225,12 @@
           "quinn-proto 0.11.19",
           "quinn-udp 0.5.16",
           "risc0-binfmt 3.0.6",
-          "risc0-circuit-keccak 4.1.0",
-          "risc0-circuit-recursion 4.1.0",
-          "risc0-circuit-rv32im 4.1.0",
-          "risc0-groth16 3.0.6",
+          "risc0-circuit-keccak 4.2.0",
+          "risc0-circuit-recursion 4.2.0",
+          "risc0-circuit-rv32im 4.2.0",
+          "risc0-groth16 3.0.7",
           "risc0-zkp 3.0.6",
-          "risc0-zkvm 3.1.0"
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
@@ -80313,7 +80313,7 @@
         "name": "typetag",
         "version": "0.2.23",
         "requiredBy": [
-          "risc0-zkvm 3.1.0"
+          "risc0-zkvm 3.2.0"
         ]
       },
       {
@@ -80585,7 +80585,7 @@
         "name": "wide",
         "version": "0.7.33",
         "requiredBy": [
-          "risc0-circuit-rv32im 4.1.0"
+          "risc0-circuit-rv32im 4.2.0"
         ]
       },
       {
@@ -80834,7 +80834,7 @@
         "name": "yaml-rust2",
         "version": "0.10.4",
         "requiredBy": [
-          "rzup 0.5.2"
+          "rzup 0.6.1"
         ]
       },
       {
