@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2027-01-02T01:23:39Z",
+  "scanned_at": "2027-01-02T08:00:01Z",
   "org": "wickra-lib",
   "token": "GITHUB_TOKEN",
   "skipped": [],
@@ -14,10 +14,10 @@
     {
       "repo": ".github",
       "branch": "main",
-      "sha": "6b016853",
-      "full_sha": "6b0168531357ef13cc80cbb0748aafe3aff25563",
+      "sha": "75c44da5",
+      "full_sha": "75c44da57d7e393d12185fbde78206f06c5736ae",
       "subject": "chore: refresh status badge snapshots",
-      "committed_at": "2027-01-01T23:46:42Z",
+      "committed_at": "2027-01-02T06:33:48Z",
       "passed": [],
       "failed": [],
       "running": [
@@ -34,6 +34,8 @@
       "subject": "ci: one Dependabot pull request a month for the whole repository",
       "committed_at": "2027-01-01T10:46:12Z",
       "passed": [
+        "refresh",
+        "Pull the counts and the released version",
         "refresh",
         "Pull the counts and the released version",
         "refresh",
@@ -249,6 +251,7 @@
       "passed": [
         "Pull the released engine versions",
         "Pull the released engine versions",
+        "Pull the released engine versions",
         "Cloudflare Pages",
         "Dependabot",
         "Dependabot",
@@ -269,6 +272,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2027-01-02T00:45:47Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -378,6 +383,8 @@
       "subject": "ci: one Dependabot pull request a month for the whole repository",
       "committed_at": "2027-01-01T10:47:34Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -499,6 +506,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages",
         "Dependabot",
         "Dependabot",
@@ -609,6 +618,8 @@
       "subject": "ci: one Dependabot pull request a month for the whole repository",
       "committed_at": "2027-01-01T10:46:38Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -727,6 +738,8 @@
       "committed_at": "2027-01-01T23:43:11Z",
       "passed": [
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -742,6 +755,8 @@
       "subject": "ci: one Dependabot pull request a month for the whole repository",
       "committed_at": "2027-01-01T10:46:16Z",
       "passed": [
+        "refresh",
+        "Pull the counts and the released version",
         "refresh",
         "Pull the counts and the released version",
         "refresh",
@@ -822,6 +837,8 @@
       "subject": "ci: one Dependabot pull request a month for the whole repository",
       "committed_at": "2027-01-01T10:47:23Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -953,6 +970,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages",
         "Dependabot",
         "Dependabot",
@@ -1064,6 +1083,8 @@
       "subject": "ci: one Dependabot pull request a month for the whole repository",
       "committed_at": "2027-01-01T10:46:58Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -1180,6 +1201,8 @@
       "subject": "ci: one Dependabot pull request a month for the whole repository",
       "committed_at": "2027-01-01T10:47:20Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -1317,6 +1340,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages",
         "Dependabot",
         "Dependabot",
@@ -1433,6 +1458,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages",
         "Dependabot",
         "Dependabot",
@@ -1467,6 +1494,8 @@
       "subject": "ci: one Dependabot pull request a month for the whole repository",
       "committed_at": "2027-01-01T10:46:19Z",
       "passed": [
+        "refresh",
+        "Pull the released engine versions and the indicator count",
         "refresh",
         "Pull the released engine versions and the indicator count",
         "refresh",
@@ -1538,6 +1567,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages",
         "Dependabot",
         "Dependabot",
@@ -1557,6 +1588,8 @@
       "subject": "ci: the quotes of dependabot.yml as prettier wants them",
       "committed_at": "2027-01-01T10:56:10Z",
       "passed": [
+        "Build and prove the wheel",
+        "Pull the released engine versions",
         "Build and prove the wheel",
         "Pull the released engine versions",
         "Build and prove the wheel",
@@ -1590,6 +1623,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2027-01-01T19:57:06Z",
       "passed": [
+        "refresh",
+        "Pull the indicator counts",
         "refresh",
         "Pull the indicator counts",
         "Cloudflare Pages"
@@ -1706,6 +1741,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages",
         "Dependabot",
         "Dependabot",
@@ -1816,6 +1853,8 @@
       "subject": "ci: one Dependabot pull request a month for the whole repository",
       "committed_at": "2027-01-01T10:46:34Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -1935,6 +1974,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages",
         "Dependabot",
         "Dependabot",
@@ -2045,6 +2086,8 @@
       "subject": "ci: one Dependabot pull request a month for the whole repository",
       "committed_at": "2027-01-01T10:46:41Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -2162,6 +2205,8 @@
       "subject": "ci: one Dependabot pull request a month for the whole repository",
       "committed_at": "2027-01-01T10:47:30Z",
       "passed": [
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
@@ -2296,6 +2341,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages",
         "Dependabot",
         "Dependabot",
@@ -2415,6 +2462,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages",
         "Dependabot",
         "Dependabot",
@@ -2528,6 +2577,8 @@
       "subject": "ci: one Dependabot pull request a month for the whole repository",
       "committed_at": "2027-01-01T10:47:12Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
@@ -2651,6 +2702,8 @@
         "refresh",
         "Pull the released version and the indicator counts",
         "refresh",
+        "Pull the released version and the indicator counts",
+        "refresh",
         "Cloudflare Pages",
         "Dependabot",
         "Dependabot",
@@ -2767,6 +2820,8 @@
         "Pull the released version and the indicator counts",
         "refresh",
         "Pull the released version and the indicator counts",
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages",
         "Dependabot",
         "Dependabot",
@@ -2873,6 +2928,8 @@
       "subject": "chore: refresh status badge snapshots",
       "committed_at": "2027-01-02T00:46:10Z",
       "passed": [
+        "refresh",
+        "Pull the released version and the indicator counts",
         "Cloudflare Pages"
       ],
       "failed": [],
@@ -2900,16 +2957,16 @@
     {
       "kind": "actions",
       "repo": ".github",
-      "id": 53228994087,
+      "id": 53269260602,
       "attempt": 1,
       "name": "Refresh main status",
       "title": "Refresh main status",
       "event": "schedule",
       "branch": "main",
-      "sha": "6b016853",
+      "sha": "75c44da5",
       "status": "in_progress",
-      "started_at": "2027-01-02T01:23:02Z",
-      "url": "https://github.com/wickra-lib/.github/actions/runs/53228994087",
+      "started_at": "2027-01-02T07:58:55Z",
+      "url": "https://github.com/wickra-lib/.github/actions/runs/53269260602",
       "stranded": false
     },
     {
